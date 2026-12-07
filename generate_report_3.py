@@ -238,28 +238,6 @@ def generate_pdf(output_path):
         ('VALIGN', (0, 0), (-1, -1), 'TOP'),
     ]))
     story.append(t3)
-    story.append(Spacer(1, 6))
-
-    story.append(Paragraph("8. Three LinkedIn thought leaders I follow", h1_style))
-    leader_data = [
-        [Paragraph("Person", th_style), Paragraph("Profile", th_style), Paragraph("How I used their approach", th_style)],
-        [Paragraph("Eugene Yan", td_bold), Paragraph("linkedin.com/in/eugeneyan", td_style),
-         Paragraph("Measured real query latency (220.1 ms vs. 252.3 ms) and inspected actual broken outputs rather than stopping at averages.", td_style)],
-        [Paragraph("Chip Huyen", td_bold), Paragraph("linkedin.com/in/chiphuyen", td_style),
-         Paragraph("Kept DuckDB, ChromaDB, the router, and Streamlit cleanly separated so debugging each part stays simple.", td_style)],
-        [Paragraph("Hamel Husain", td_bold), Paragraph("linkedin.com/in/hamelhusain", td_style),
-         Paragraph("Checked the 45 test cases against real records before scoring and traced every non-100% question (Q30, Q38, Q40).", td_style)],
-    ]
-    t4 = Table(leader_data, colWidths=[1.3 * inch, 1.7 * inch, 4.0 * inch])
-    t4.setStyle(TableStyle([
-        ('BACKGROUND', (0, 0), (-1, 0), colors.HexColor('#f1f5f9')),
-        ('BOX', (0, 0), (-1, -1), 0.5, colors.HexColor('#cbd5e1')),
-        ('INNERGRID', (0, 0), (-1, -1), 0.5, colors.HexColor('#e2e8f0')),
-        ('TOPPADDING', (0, 0), (-1, -1), 3),
-        ('BOTTOMPADDING', (0, 0), (-1, -1), 3),
-        ('VALIGN', (0, 0), (-1, -1), 'TOP'),
-    ]))
-    story.append(t4)
 
     doc.build(story, canvasmaker=NumberedCanvas)
     print(f"PDF successfully generated at: {output_path}")
@@ -424,13 +402,6 @@ def generate_docx(output_path):
         ("Robert Bosch GmbH", "Supplies motorcycle ABS and stability control units.", "Lets engineers filter by OEM and part to compare defect reports across multiple brands."),
         ("NHTSA ODI (USA)", "Handles massive yearly complaint volumes alongside recalls.", "Runs mixed count-and-symptom checks in ~220 ms while verifying CMPLID and CAMPNO keys."),
         ("Continental AG", "Builds brake actuators and radar collision-avoidance units.", "Pulls symptom descriptions (like VW Atlas phantom braking, Recall 22V152000) alongside exact counts."),
-    ])
-
-    add_sec("8. Three LinkedIn thought leaders I follow")
-    add_styled_table(doc, ["Person", "Profile", "How I used their approach"], [
-        ("Eugene Yan", "linkedin.com/in/eugeneyan", "Measured real query latency (220.1 ms vs. 252.3 ms) and inspected actual broken outputs rather than stopping at averages."),
-        ("Chip Huyen", "linkedin.com/in/chiphuyen", "Kept DuckDB, ChromaDB, the router, and Streamlit cleanly separated so debugging each part stays simple."),
-        ("Hamel Husain", "linkedin.com/in/hamelhusain", "Checked the 45 test cases against real records before scoring and traced every non-100% question (Q30, Q38, Q40)."),
     ])
 
     doc.save(output_path)

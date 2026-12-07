@@ -87,13 +87,3 @@ Submitting Report 1 late on 22 November was my own poor time planning, so I push
 | **Robert Bosch GmbH** | Builds motorcycle ABS and stability units for multiple brands. | Makes it easier to see if brake complaints point to a shared part or one bike model. |
 | **NHTSA ODI (USA)** | Reviews tens of thousands of owner filings every year. | Combines exact failure counts with symptom text in one place. |
 | **Continental AG** | Supplies brake actuators and electronic rider-aid sensors. | Tracks field complaints across OEMs to catch hardware issues sooner. |
-
----
-
-## 8. Three LinkedIn Thought Leaders I Follow
-
-| Person | Profile | What I took from them |
-| :--- | :--- | :--- |
-| **Eugene Yan** | `linkedin.com/in/eugeneyan` | Explains RAG trade-offs and latency clearly instead of hiding behind hype. |
-| **Chip Huyen** | `linkedin.com/in/chiphuyen` | Shows why boring storage decisions (like SQL alongside vectors) matter in real ML systems. |
-| **Hamel Husain** | `linkedin.com/in/hamelhusain` | Pushes building custom benchmarks and reading actual failure cases instead of trusting generic leaderboards. |

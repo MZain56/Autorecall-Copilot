@@ -91,13 +91,3 @@ I also hit a subtle parsing bug on mixed questions like *"How many complaints we
 | **Robert Bosch GmbH** | Supplies motorcycle ABS and stability control units. | Lets engineers filter by OEM and part to compare defect reports across multiple brands. |
 | **NHTSA ODI (USA)** | Handles massive yearly complaint volumes alongside recalls. | Runs mixed count-and-symptom checks in ~220 ms while verifying `CMPLID` and `CAMPNO` keys. |
 | **Continental AG** | Builds brake actuators and radar collision-avoidance units. | Pulls symptom descriptions (like VW Atlas phantom braking, Recall `22V152000`) alongside exact counts. |
-
----
-
-## 8. Three LinkedIn Thought Leaders I Follow
-
-| Person | Profile | How I used their approach |
-| :--- | :--- | :--- |
-| **Eugene Yan** | `linkedin.com/in/eugeneyan` | Measured real query latency (`220.1 ms` vs. `252.3 ms`) and inspected actual broken outputs rather than stopping at averages. |
-| **Chip Huyen** | `linkedin.com/in/chiphuyen` | Kept DuckDB, ChromaDB, the router, and Streamlit cleanly separated so debugging each part stays simple. |
-| **Hamel Husain** | `linkedin.com/in/hamelhusain` | Checked the 45 test cases against real records before scoring and traced every non-100% question (`Q30`, `Q38`, `Q40`). |

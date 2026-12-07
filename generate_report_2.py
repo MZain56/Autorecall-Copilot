@@ -234,28 +234,6 @@ def generate_pdf(output_path):
         ('VALIGN', (0, 0), (-1, -1), 'TOP'),
     ]))
     story.append(t3)
-    story.append(Spacer(1, 6))
-
-    story.append(Paragraph("8. Three LinkedIn thought leaders I follow", h1_style))
-    leader_data = [
-        [Paragraph("Person", th_style), Paragraph("Profile", th_style), Paragraph("What I took from them", th_style)],
-        [Paragraph("Eugene Yan", td_bold), Paragraph("linkedin.com/in/eugeneyan", td_style),
-         Paragraph("Explains RAG trade-offs and latency clearly instead of hiding behind hype.", td_style)],
-        [Paragraph("Chip Huyen", td_bold), Paragraph("linkedin.com/in/chiphuyen", td_style),
-         Paragraph("Shows why boring storage decisions (like SQL alongside vectors) matter in real ML systems.", td_style)],
-        [Paragraph("Hamel Husain", td_bold), Paragraph("linkedin.com/in/hamelhusain", td_style),
-         Paragraph("Pushes building custom benchmarks and reading actual failure cases instead of trusting generic leaderboards.", td_style)],
-    ]
-    t4 = Table(leader_data, colWidths=[1.4 * inch, 1.8 * inch, 3.8 * inch])
-    t4.setStyle(TableStyle([
-        ('BACKGROUND', (0, 0), (-1, 0), colors.HexColor('#f1f5f9')),
-        ('BOX', (0, 0), (-1, -1), 0.5, colors.HexColor('#cbd5e1')),
-        ('INNERGRID', (0, 0), (-1, -1), 0.5, colors.HexColor('#e2e8f0')),
-        ('TOPPADDING', (0, 0), (-1, -1), 3),
-        ('BOTTOMPADDING', (0, 0), (-1, -1), 3),
-        ('VALIGN', (0, 0), (-1, -1), 'TOP'),
-    ]))
-    story.append(t4)
 
     doc.build(story, canvasmaker=NumberedCanvas)
     print(f"PDF successfully generated at: {output_path}")
@@ -418,13 +396,6 @@ def generate_docx(output_path):
         ("Robert Bosch GmbH", "Builds motorcycle ABS and stability units for multiple brands.", "Makes it easier to see if brake complaints point to a shared part or one bike model."),
         ("NHTSA ODI (USA)", "Reviews tens of thousands of owner filings every year.", "Combines exact failure counts with symptom text in one place."),
         ("Continental AG", "Supplies brake actuators and electronic rider-aid sensors.", "Tracks field complaints across OEMs to catch hardware issues sooner."),
-    ])
-
-    add_sec("8. Three LinkedIn thought leaders I follow")
-    add_styled_table(doc, ["Person", "Profile", "What I took from them"], [
-        ("Eugene Yan", "linkedin.com/in/eugeneyan", "Explains RAG trade-offs and latency clearly instead of hiding behind hype."),
-        ("Chip Huyen", "linkedin.com/in/chiphuyen", "Shows why boring storage decisions (like SQL alongside vectors) matter in real ML systems."),
-        ("Hamel Husain", "linkedin.com/in/hamelhusain", "Pushes building custom benchmarks and reading actual failure cases instead of trusting generic leaderboards."),
     ])
 
     doc.save(output_path)
