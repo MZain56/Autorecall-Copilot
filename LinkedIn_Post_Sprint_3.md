@@ -1,28 +1,43 @@
-# LinkedIn Post 3 (Sprint 3 Deliverable — Concise Version)
-**Topic:** Turning 0.0% Exact-Count RAG into 96.7% with an Agentic SQL Router  
-**Author:** Mohammed Zain  
-**Context:** Capstone Project — AutoRecall Copilot (MSc Data Science, University of Europe for Applied Sciences)  
-**Date:** 7 December 2026  
+# LinkedIn Post 3 (Profile-Ready Final Copy)
+**Topic:** Routing SQL vs. Vector Search in AutoRecall Copilot  
+**Attachment:** Upload `LinkedIn_Post_3_Carousel.pdf` (via LinkedIn **"Add a document"** button) — or use `LinkedIn_Post_3_Graphic.png`
 
 ---
 
-### Copy-Paste Text for LinkedIn Post:
+### Copy-Paste Post Body:
 
-Routing counting queries to DuckDB SQL pushed mixed-query accuracy in AutoRecall Copilot from 40.0% to 98.0%, and cut average latency from 252 ms to 220 ms.
+Adding a SQL router + vehicle-type filter lifted our automotive safety assistant from 40% to 98% on mixed questions—and cut average latency from 252 ms to 220 ms.
 
-Over 1,006,636 official NHTSA complaints and 209,408 recall entries, I compared three setups on 45 verified safety questions:
+Most RAG demos fail the moment a user asks a counting question like:
+"How many brake complaints exist for 2018–2022 BMW motorcycles, and was a recall issued?"
 
-- Plain LLM: 26.7% overall (0.0% exact counts, 0.0% citations)
-- Basic RAG (top-5 ChromaDB): 41.7% overall (0.0% exact counts, 252 ms)
-- Agentic RAG (SQL + filtered ChromaDB): 95.4% overall (96.7% exact counts, 100% verified citations, 220 ms)
+A standard vector database pulls the top 5 matching chunks and guesses the total from those 5 snippets. Across 1,006,636 official NHTSA consumer complaints and 209,408 recall entries, that gave 0.0% exact count accuracy.
 
-Best part: testing against real records caught 3 genuine bugs before feature freeze:
-1. A silent 'car' vs 'passenger_car' filter typo that left 0 cars in ChromaDB (rebuilt cleanly to 10,960 complaints).
-2. A dropped recall count on Q30 in the final text formatter.
-3. Newest-first SQL sorting (LIMIT 8) hiding older Ford and Hyundai recalls behind 2025 filings.
+So I paired two engines behind a simple intent router in AutoRecall Copilot:
+-> DuckDB SQL for counts, crashes, and recall lookups
+-> Filtered ChromaDB (all-MiniLM-L6-v2) for complaint narratives
+-> A database check verifying every cited Complaint ID and Recall Campaign Number
 
-Benchmarking early doesn't just measure accuracy—it points straight to where your pipeline breaks.
+45-Question Benchmark Results:
+• Plain LLM: 26.7% overall | 0.0% exact counts
+• Basic RAG (top-5 ChromaDB): 41.7% overall | 0.0% exact counts | 252 ms
+• Agentic RAG (SQL + filtered vectors): 95.4% overall | 96.7% exact counts | 100% verified IDs | 220 ms
 
-How do you catch silent retrieval or SQL ranking bugs in your RAG apps?
+Why did the agent finish FASTER than Basic RAG? Pure counting questions bypass vector embedding completely and run straight in DuckDB.
 
-#DataScience #RAG #DuckDB #ChromaDB #MachineLearning #VehicleSafety
+Even better, running the benchmark on real records exposed 3 silent bugs before shipping:
+1. A 'car' vs 'passenger_car' filter typo that left zero cars in ChromaDB (rebuilt cleanly to 10,960 complaints).
+2. A formatting condition that dropped the recall count on compound count queries.
+3. Newest-first SQL sorting (LIMIT 8) pushing older Ford F-150 and Hyundai recalls out of view behind 2025 filings.
+
+Evaluating on real messy data doesn't just give you a score—it shows the exact seams where search, SQL, and prompt formatting break.
+
+How does your team test hybrid SQL + vector search pipelines before shipping?
+
+#MachineLearning #RAG #DuckDB #DataScience #VehicleSafety
+
+---
+
+### Paste This Immediately as the First Comment:
+
+Code, DuckDB pipeline, Streamlit app, and the 45-question verified NHTSA benchmark JSON are open on GitHub: https://github.com/MZain56/Autorecall-Copilot
