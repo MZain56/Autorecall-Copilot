@@ -81,7 +81,7 @@ def make_slide_1():
         ax.text(mx + 0.03, 0.295, mval, fontsize=14, weight='bold', color=mc, va='top', transform=ax.transAxes)
         ax.text(mx + 0.03, 0.225, mlbl, fontsize=8.8, color='#cbd5e1', va='top', linespacing=1.25, transform=ax.transAxes)
 
-    add_pill(ax, 0.01, 0.02, 0.98, 0.065, "SWIPE TO SEE BENCHMARK, ARCHITECTURE & 3 REAL BUGS  ->",
+    add_pill(ax, 0.01, 0.02, 0.98, 0.065, "SWIPE TO SEE BENCHMARK, ARCHITECTURE & 3 REAL BUGS",
              "#1e293b", "#334155", "#e2e8f0", fs=8.8)
 
     p = os.path.join(ASSETS_DIR, 'carousel_slide_1.png')
@@ -194,20 +194,17 @@ def make_slide_4():
             fontsize=9.5, color='#94a3b8', va='top', linespacing=1.35, transform=ax.transAxes)
 
     bugs = [
-        (0.49, 0.145, "#ef4444", "#fca5a5", "Bug 1: Silent Filter Typo Left 0 Cars in ChromaDB",
+        (0.46, 0.175, "#ef4444", "#fca5a5", "Bug 1: Silent Filter Typo Left 0 Cars in ChromaDB",
          "My indexing script filtered on 'car' while DuckDB stored 'passenger_car'.\nChecking counts per category caught it before evaluation—fixed & rebuilt\nto 10,960 real narratives (5,560 bikes + 5,400 cars)."),
-        (0.305, 0.145, "#f59e0b", "#fde68a", "Bug 2: Dropped Recall Count on Compound Queries",
+        (0.245, 0.175, "#f59e0b", "#fde68a", "Bug 2: Dropped Recall Count on Compound Queries",
          "When asked for BOTH KTM complaints and recalls, SQL computed 285 and 18,\nbut the answer formatter missed the phrasing and omitted the 18.\nCaught directly in evaluation logs (0.0% on that test item)."),
-        (0.12, 0.145, "#38bdf8", "#7dd3fc", "Bug 3: Newest-First Sorting Hiding Landmark Recalls",
+        (0.03, 0.175, "#38bdf8", "#7dd3fc", "Bug 3: Newest-First Sorting Hiding Landmark Recalls",
          "Sorting recalls strictly by ORDER BY CAMPNO DESC LIMIT 8 filled the prompt\nwith 2024-2025 filings on Ford F-150 & Hyundai, hiding iconic earlier\ncampaigns (like 20V332000 & 15V568000)."),
     ]
     for by, bh, edge, tc, title, body in bugs:
         add_card(ax, 0.01, by, 0.98, bh, edge=edge, bg=CARD, lw=1.2)
-        ax.text(0.045, by + bh - 0.022, title, fontsize=10, weight='bold', color=tc, va='top', transform=ax.transAxes)
-        ax.text(0.045, by + bh - 0.056, body, fontsize=8.3, color='#cbd5e1', va='top', linespacing=1.32, transform=ax.transAxes)
-
-    add_pill(ax, 0.01, 0.02, 0.98, 0.072, "FULL CODE, STREAMLIT APP & 45Q BENCHMARK IN COMMENTS  ->",
-             "#064e3b", "#10b981", "#6ee7b7", fs=8.8)
+        ax.text(0.045, by + bh - 0.028, title, fontsize=10.2, weight='bold', color=tc, va='top', transform=ax.transAxes)
+        ax.text(0.045, by + bh - 0.068, body, fontsize=8.5, color='#cbd5e1', va='top', linespacing=1.38, transform=ax.transAxes)
 
     p = os.path.join(ASSETS_DIR, 'carousel_slide_4.png')
     plt.savefig(p, dpi=DPI, facecolor=BG)
