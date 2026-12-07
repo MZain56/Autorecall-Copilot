@@ -8,41 +8,40 @@ Program: MSc Data Science, University of Europe for Applied Sciences | Reporting
 
 ## 1. Summary
 
-In Sprint 3 (24 November to 7 December 2026), I built the working Agentic RAG system, ran the first full three-way comparison across all 45 test questions, and put together the Streamlit demo app. While checking my files before running the full evaluation, I spotted a bug in `src/retrieval/vector_store.py` where the car query checked for `'car'` instead of `'passenger_car'`, which meant zero passenger car complaints had been added to ChromaDB in Sprint 2. I fixed that, verified all 45 benchmark questions directly against `autorecall.duckdb`, and rebuilt the ChromaDB index with `10,960` real NHTSA complaints (`5,560` motorcycles and `5,400` cars).
+During Sprint 3 (24 November to 7 December 2026), I got the Agentic RAG prototype working, ran the full three-way comparison on all 45 test questions, and put together the Streamlit demo app. Right before running the evaluation, I did a quick sanity check on my data and caught an annoying bug in `src/retrieval/vector_store.py`. My car query was filtering on `'car'` instead of `'passenger_car'`, so zero car complaints had actually been indexed into ChromaDB back in Sprint 2. I fixed that, checked all 45 test questions directly against `autorecall.duckdb`, and rebuilt ChromaDB cleanly with 10,960 real NHTSA complaints (5,560 motorcycles and 5,400 cars).
 
-With everything cleaned up, the Agentic RAG MVP scored **95.4%** overall across the 45 questions, compared to **41.7%** for Basic RAG and **26.7%** for Plain LLM. Exact count accuracy went from **0.0%** in both baselines to **96.7%**. On mixed questions—where the system has to count complaints, explain symptoms, and look up recalls—Agentic RAG reached **98.0%** versus **40.0%** for Basic RAG (**+58.0 percentage points**, well above the +10 point goal in my proposal). Every cited `CMPLID` and `CAMPNO` is checked against DuckDB before the answer is printed. I also caught 3 specific bugs in this run (`Q30`, `Q38`, and `Q40`) that I will fix in Sprint 4.
+Once the index was rebuilt, the Agentic RAG prototype scored **95.4%** overall across the 45 questions. Basic RAG got **41.7%** and Plain LLM got **26.7%**. Exact count accuracy jumped from **0.0%** in both baselines up to **96.7%**. On the 15 mixed questions, Agentic RAG hit **98.0%** compared to **40.0%** for Basic RAG, which is a **+58.0 percentage point** improvement (well past the +10 point goal from my proposal). Every cited `CMPLID` and `CAMPNO` is also verified in DuckDB before being shown. I did still run into 3 specific bugs (`Q30`, `Q38`, and `Q40`) that I'll clean up in Sprint 4.
 
-**Overall status:** On track and submitted on time on 7 December 2026.
-
----
-
-## 2. The Project in Brief
-
-AutoRecall Copilot lets an engineer ask plain-English questions over 1,006,636 official US NHTSA complaints and 209,408 recall entries from 2015–2025, and gives back answers with real Complaint IDs (`CMPLID`) and Recall Campaign Numbers (`CAMPNO`).
-
-I am testing three setups on the exact same 45 questions (`eval/benchmark_45q.json`):
-1. **Plain LLM:** Answers from the model's own memory with no access to the database or search index.
-2. **Basic RAG:** Pulls the top 5 matching complaint texts from ChromaDB without filtering by vehicle type and without running SQL.
-3. **Agentic RAG (MVP):** Looks at the question in `src/agent/agent_router.py`, picks the right path (`sql`, `text`, or `hybrid`), runs DuckDB queries and/or filtered ChromaDB searches (`motorcycle` vs. `passenger_car`), verifies every record ID against DuckDB, and displays everything inside a Streamlit web app.
+Overall status: on track technically and submitted on time on 7 December 2026.
 
 ---
 
-## 3. Status Against the Project Plan
+## 2. Project Overview
 
-| Planned in Sprint 3 | Status | Details |
+AutoRecall Copilot lets an engineer query 1,006,636 US NHTSA complaints and 209,408 recall entries (2015–2025) in plain English, returning answers backed by real Complaint IDs (`CMPLID`) and Recall Campaign Numbers (`CAMPNO`).
+
+I'm comparing three systems on the same 45 questions (`eval/benchmark_45q.json`):
+1. **Plain LLM:** Answers straight from model memory without external lookup.
+2. **Basic RAG:** Grabs the top 5 complaint descriptions from ChromaDB with no vehicle filtering and no SQL.
+3. **Agentic RAG (MVP):** Checks the query intent in `src/agent/agent_router.py`, picks SQL, vector search, or both, runs the query against DuckDB and/or filtered ChromaDB, checks every cited ID in DuckDB, and displays everything inside Streamlit.
+
+---
+
+## 3. Sprint 3 Plan vs. Actual Progress
+
+| Planned Task | Status | Notes |
 | :--- | :---: | :--- |
-| **Fix vector index & audit benchmark** | **Done** | Fixed the `'passenger_car'` filter bug in `src/retrieval/vector_store.py`, rebuilt ChromaDB with `10,960` real complaints (`5,560` motorcycles, `5,400` cars), and verified all 45 test IDs and SQL counts in DuckDB. |
-| **Build the Agent Router & tools** | **Done** | Wrote `src/agent/agent_router.py` with intent routing (`sql`, `text`, `hybrid`), entity/year parsing, DuckDB SQL queries, vehicle-filtered ChromaDB search, and citation checking. |
-| **First full 3-way evaluation** | **Done** | Ran `eval/evaluate_models.py` across all 45 questions and saved the full per-question results to `eval/evaluation_results_3way.json`. |
-| **Build the Streamlit app** | **Done** | Built `src/app/streamlit_app.py` with a live question tab (showing route, SQL, retrieved complaints, and verified IDs) and a benchmark comparison tab. Tested that the server starts cleanly. |
-| **Progress Report 3 & LinkedIn post** | **Done on time** | Submitted on Monday, 7 December 2026 along with the Sprint 3 chart graphic, AI chat log, and updated GitHub repository. |
+| **Fix vector index & verify benchmark** | **Done** | Fixed the `'passenger_car'` filter in `src/retrieval/vector_store.py`, rebuilt ChromaDB (10,960 records: 5,560 motorcycles, 5,400 cars), and verified all 45 test IDs and counts in DuckDB. |
+| **Build the Agent Router** | **Done** | Added intent classification (`sql`, `text`, `hybrid`), entity/year parsing, DuckDB SQL queries, filtered ChromaDB search, and ID verification in `src/agent/agent_router.py`. |
+| **Run 3-way evaluation** | **Done** | Executed `eval/evaluate_models.py` on all 45 questions and saved per-question results to `eval/evaluation_results_3way.json`. |
+| **Build Streamlit app** | **Done** | Created `src/app/streamlit_app.py` with a live query view (showing route, SQL, complaints, and verified IDs) plus a benchmark comparison tab. Confirmed the server starts fine. |
+| **Progress Report 3 & LinkedIn post** | **Done** | Ready on Monday, 7 December 2026 with the chart graphic, AI chat log, and updated GitHub repo. |
 
 ---
 
-## 4. What the First 3-Way Evaluation Showed
+## 4. First Full Evaluation Results
 
-### 4.1 Results Across All 45 Questions
-All numbers below come directly from running `eval/evaluate_models.py` on the verified benchmark:
+### Three-Way Comparison Across 45 Questions (`eval/evaluate_models.py`)
 
 | Metric | Plain LLM | Basic RAG (Top-5) | Agentic RAG (MVP) |
 | :--- | :---: | :---: | :---: |
@@ -50,57 +49,55 @@ All numbers below come directly from running `eval/evaluate_models.py` on the ve
 | **Text Questions (15Q)** | 55.0% | 85.0% | **95.0%** |
 | **SQL Count Questions (15Q)** | 0.0% | 0.0% | **93.3%** |
 | **Mixed Questions (15Q)** | 25.0% | 40.0% | **98.0%** (+58.0 pp) |
-| **Motorcycle Questions (18Q)** | 26.7% | 41.7% | **92.8%** |
-| **Passenger Car Questions (27Q)** | 26.7% | 41.7% | **97.2%** |
+| **Motorcycle Subset (18Q)** | 26.7% | 41.7% | **92.8%** |
+| **Passenger Car Subset (27Q)** | 26.7% | 41.7% | **97.2%** |
 | **Exact Count Accuracy** | 0.0% | 0.0% | **96.7%** |
-| **Retrieval Hit Rate @ 5** | N/A | 97.8% | **100.0%** |
-| **Verified Citation Faithfulness** | 0.0% | 100.0% | **100.0%** |
+| **Hit Rate @ 5** | N/A | 97.8% | **100.0%** |
+| **Verified Citations** | 0.0% | 100.0% | **100.0%** |
 | **Average Latency** | 1.0 ms | 252.3 ms | **220.1 ms** |
 
-### 4.2 Why the Agent Beat Both Baselines
-- All 45 questions were routed cleanly before scoring (15 `text`, 15 `sql`, 15 `hybrid`) and all 30 counting queries pulled the exact matching count in DuckDB pre-checks.
-- Agentic RAG actually ran faster on average (220.1 ms) than Basic RAG (252.3 ms), because pure counting questions skip vector embedding and run straight in DuckDB.
-- Detecting motorcycle models (`R1200`, `R1250`, `SCRAMBLER`, `1290`, `CBR1000`, `STREET TRIPLE`) and filtering ChromaDB by `vehicle_category = 'motorcycle'` pushed motorcycle retrieval Hit@5 to 100.0% and motorcycle correctness from 41.7% to 92.8%.
+### Why It Worked Better (and Faster)
+Before running the full benchmark, I tested routing alone and got 45/45 exact route matches plus 30/30 exact DuckDB count extractions. One nice surprise was speed. Agentic RAG actually averaged **220.1 ms** per question, which was faster than Basic RAG (**252.3 ms**). That happened because pure counting questions go straight to DuckDB SQL and skip embedding the query for ChromaDB. Filtering ChromaDB by `vehicle_category = 'motorcycle'` whenever motorcycle models show up also pushed motorcycle Hit@5 to 100.0% and motorcycle correctness from 41.7% up to 92.8%.
 
-### 4.3 Three Bugs I Found in This First Run
-Looking closely at the questions that did not score 100%, I found two clear bugs to fix next sprint:
-- On `Q30` (*"How many total consumer complaints and distinct recall campaigns exist for KTM motorcycles?"*), SQL returned both `285` complaints and `18` recalls, so the database step worked fine. However, my answer formatter only looked for the phrase `"AND HOW MANY"` and skipped printing the `18` recalls in the text reply, giving 0.0% on `Q30`.
-- On `Q38` (Ford F-150 brake master cylinder) and `Q40` (Hyundai Sonata/Santa Fe engine wear), my recall SQL sorted strictly newest-first (`ORDER BY CAMPNO DESC LIMIT 8`). Because Ford and Hyundai have lots of 2024–2025 recalls, older well-known campaigns like `20V332000`, `15V568000`, and `17V226000` got cut off past the top 8 rows, dropping both questions to 85.0%.
+### Three Bugs Caught in This Run
+Checking the questions that didn't hit 100% turned up two concrete issues to fix next sprint:
+- **Dropped count on `Q30`:** Asking *"How many total consumer complaints and distinct recall campaigns exist for KTM motorcycles?"* actually computed both numbers right in DuckDB (`285` complaints and `18` recalls). The problem was my answer formatter. It looked only for `"AND HOW MANY"` instead of `"AND DISTINCT RECALL"`, so the `18` didn't get printed in the final text (`0.0%` on `Q30`).
+- **Newer recalls pushing out older ones (`Q38` and `Q40`):** On busy car models like the Ford F-150 (`Q38`) and Hyundai Sonata/Santa Fe (`Q40`), my recall SQL sorted newest-first (`ORDER BY CAMPNO DESC LIMIT 8`). Since those brands have plenty of 2024 and 2025 campaigns, older landmark recalls like `20V332000` (F-150 master cylinder) and `15V568000` / `17V226000` (Hyundai Theta II engines) got pushed past the top 8 rows, dropping both questions to `85.0%`.
 
 ---
 
-## 5. Problems I Ran Into and What I Learned
+## 5. Problems I Ran Into
 
-- **Checking the data before trusting the score:** Auditing `benchmark_45q.json` against DuckDB caught the `'car'` vs. `'passenger_car'` mismatch in `vector_store.py` as well as a couple of wrong recall codes from earlier notes (for example, `16V456000` actually belonged to Mack Trucks, not KTM). Rebuilding the benchmark from DuckDB queries fixed that cleanly.
-- **Stopping multi-part questions from over-filtering SQL:** On mixed questions like *"How many complaints were filed on Honda CBR1000RR..., what fuel pump symptoms occur..."*, my parser initially picked up `"fuel"` from the second half of the sentence and filtered the complaint count down from `19` to `6`. Restricting component filters only to the counting clause fixed that immediately.
-- **What I learned:** Running the full 45-question test early is worth the effort even when scores aren't 100%, because it shows the exact string formatting and SQL ranking issues (`Q30`, `Q38`, `Q40`) before the project freezes.
+Auditing `benchmark_45q.json` against DuckDB early saved me from bad numbers later. Aside from the `'car'` vs. `'passenger_car'` typo in `vector_store.py`, a few early draft recall codes didn't match the real NHTSA table (for example, `16V456000` belongs to Mack Trucks, not KTM). Pulling every ID straight from `autorecall.duckdb` fixed that.
 
----
-
-## 6. Next Steps (Sprint 4: 8 to 21 December 2026)
-
-- Fix the answer formatter bug on `Q30` so compound counts always print both numbers, and adjust recall sorting so older relevant campaigns (`20V332000`, `15V568000`) are not pushed out by newer 2025 recalls on `Q38` and `Q40`.
-- Write automated `pytest` checks for routing, entity parsing, SQL queries, and citation checking.
-- Record a quick 5-question walkthrough of the Streamlit app and clean up `README.md` before feature freeze on Monday, 21 December 2026.
+I also hit a subtle parsing bug on mixed questions like *"How many complaints were filed on Honda CBR1000RR..., what fuel pump symptoms occur..."*. My entity extractor saw the word `"fuel"` in the second half of the sentence and applied it to the complaint count too, shrinking the answer from `19` down to `6`. Limiting SQL component filters strictly to the counting clause fixed that issue right away.
 
 ---
 
-## 7. Five Organisations That Need This Use Case
+## 6. Next Steps for Sprint 4 (8 to 21 December 2026)
 
-| Organisation | Why it matters to them | How the Sprint 3 MVP helps |
+- Fix the answer formatter for compound counts (`Q30`) so it always prints both SQL metrics, and improve recall ranking so older landmark recalls (`20V332000`, `15V568000`) stay visible alongside newer ones (`Q38`, `Q40`).
+- Add `pytest` tests covering intent routing, entity parsing, SQL queries, and citation checking.
+- Record the 5-question Streamlit demo walkthrough and clean up `README.md` before feature freeze on Monday, 21 December 2026.
+
+---
+
+## 7. Five Organisations That Need This
+
+| Organisation | Why it matters to them | How Sprint 3 helps |
 | :--- | :--- | :--- |
-| **BMW Group (Munich)** | Builds both cars and motorcycles under the `BMW` make. | Motorcycle filtering isolated 43 BMW bike brake complaints (2018–2022) and pulled Recall `20V166000`. |
-| **KTM AG (Mattighofen)** | Motorcycle manufacturer dealing with engine stalling and fuel hose recalls. | Indexed all 285 KTM NHTSA complaints and linked Recalls `17V194000` and `16V854000` inside Streamlit. |
-| **Robert Bosch GmbH** | Supplies motorcycle ABS hardware and stability control sensors. | Lets engineers filter by OEM and component to check whether issues repeat across multiple bike brands. |
-| **NHTSA ODI (USA)** | Reviews tens of thousands of complaints each year alongside recall files. | Answers mixed count-and-symptom queries in ~220 ms while verifying `CMPLID` and `CAMPNO` numbers. |
-| **Continental AG** | Supplies brake actuators and collision-avoidance radar units. | Pulls symptom descriptions like phantom AEB braking (VW Atlas Recall `22V152000`) next to exact counts. |
+| **BMW Group (Munich)** | Sells both cars and bikes under `BMW`. | Motorcycle filtering isolated 43 BMW bike brake complaints (2018–2022) and linked Recall `20V166000`. |
+| **KTM AG (Mattighofen)** | Motorcycle maker dealing with stalling and fuel hose recalls. | Indexed all 285 KTM NHTSA filings and pulled Recalls `17V194000` and `16V854000` in Streamlit. |
+| **Robert Bosch GmbH** | Supplies motorcycle ABS and stability control units. | Lets engineers filter by OEM and part to compare defect reports across multiple brands. |
+| **NHTSA ODI (USA)** | Handles massive yearly complaint volumes alongside recalls. | Runs mixed count-and-symptom checks in ~220 ms while verifying `CMPLID` and `CAMPNO` keys. |
+| **Continental AG** | Builds brake actuators and radar collision-avoidance units. | Pulls symptom descriptions (like VW Atlas phantom braking, Recall `22V152000`) alongside exact counts. |
 
 ---
 
 ## 8. Three LinkedIn Thought Leaders I Follow
 
-| Person | LinkedIn Profile | How I used their approach in Sprint 3 |
+| Person | Profile | How I used their approach |
 | :--- | :--- | :--- |
-| **Eugene Yan** | `linkedin.com/in/eugeneyan` | Tracked real latency (`220.1 ms` vs. `252.3 ms`), looked at individual errors instead of just averages, and kept the pipeline simple. |
-| **Chip Huyen** | `linkedin.com/in/chiphuyen` | Kept the SQL store, vector index, router, and Streamlit frontend separated cleanly so each piece is easy to debug. |
-| **Hamel Husain** | `linkedin.com/in/hamelhusain` | Audited the test questions against ground-truth data before trusting metrics and did proper error analysis on `Q30`, `Q38`, and `Q40`. |
+| **Eugene Yan** | `linkedin.com/in/eugeneyan` | Measured real query latency (`220.1 ms` vs. `252.3 ms`) and inspected actual broken outputs rather than stopping at averages. |
+| **Chip Huyen** | `linkedin.com/in/chiphuyen` | Kept DuckDB, ChromaDB, the router, and Streamlit cleanly separated so debugging each part stays simple. |
+| **Hamel Husain** | `linkedin.com/in/hamelhusain` | Checked the 45 test cases against real records before scoring and traced every non-100% question (`Q30`, `Q38`, `Q40`). |
