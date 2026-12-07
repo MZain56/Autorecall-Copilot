@@ -1,7 +1,7 @@
 {
   "metadata": {
     "benchmark_name": "AutoRecall-45Q Vehicle Safety Defect Benchmark",
-    "version": "1.0.0",
+    "version": "2.0.0-verified",
     "author": "Mohammed Zain (38001477)",
     "institution": "University of Europe for Applied Sciences",
     "supervisor": "Prof. Dr. Humera Noor Minhas",
@@ -20,11 +20,15 @@
       "category": "text",
       "vehicle_type": "motorcycle",
       "make": "BMW",
-      "model": "R1200GS",
-      "year_range": "2018-2022",
-      "question": "What symptoms do riders describe regarding rear brake failure on BMW R1200GS motorcycles?",
-      "ground_truth_answer": "Riders consistently report progressive loss of hydraulic pressure where the rear brake pedal travels completely down to the footpeg with zero braking resistance. Many report air repeatedly entering the rear caliper/ABS circuit, requiring frequent bleeding that only temporarily resolves the issue.",
-      "ground_truth_ids": ["11452891", "11438902", "11389201"],
+      "model": "R1200 / R1250",
+      "year_range": "2015-2025",
+      "question": "What symptoms do riders describe regarding rear brake failure on BMW R-series motorcycles?",
+      "ground_truth_answer": "Riders report rear brake pedals going soft over time, losing hydraulic pressure, grinding noises while decelerating, and repeated brake bleeding failing to permanently restore braking effectiveness.",
+      "ground_truth_ids": [
+        "1147372",
+        "2151750",
+        "1374307"
+      ],
       "citation_type": "CMPLID"
     },
     {
@@ -32,11 +36,15 @@
       "category": "text",
       "vehicle_type": "motorcycle",
       "make": "HARLEY-DAVIDSON",
-      "model": "TOURING / STREET GLIDE",
+      "model": "TOURING",
       "year_range": "2017-2021",
       "question": "What safety issues do owners report regarding the hydraulic clutch on Harley-Davidson Touring models?",
-      "ground_truth_answer": "Owners report internal fluid leaks in the hydraulic clutch slave cylinder past the secondary actuator piston seal, causing complete loss of clutch disengagement. The motorcycle creeps forward or cannot be stopped at traffic stops even when the clutch lever is pulled firmly against the grip.",
-      "ground_truth_ids": ["11294812", "11182390"],
+      "ground_truth_answer": "Owners report hydraulic clutches failing to disengage when the lever is pulled, sudden stiffness or engagement changes in heat, and transmission oil transferring to the primary housing causing clutch malfunction.",
+      "ground_truth_ids": [
+        "1350586",
+        "1383752",
+        "1387182"
+      ],
       "citation_type": "CMPLID"
     },
     {
@@ -44,11 +52,15 @@
       "category": "text",
       "vehicle_type": "motorcycle",
       "make": "DUCATI",
-      "model": "PANIGALE V4",
-      "year_range": "2018-2023",
-      "question": "What thermal and fire hazards are described in consumer complaints for Ducati Panigale V4 motorcycles?",
-      "ground_truth_answer": "Owners describe severe radiant heat from the rear cylinder bank and exhaust manifold, leading to melting of lower fairings, boiling of brake fluid in the rear reservoir, fuel tank pressurization, and fuel spraying from the breather hose onto hot engine casings.",
-      "ground_truth_ids": ["11234901", "11190245"],
+      "model": "PANIGALE",
+      "year_range": "2015-2023",
+      "question": "What thermal, fuel, and stalling hazards are described in consumer complaints for Ducati Panigale motorcycles?",
+      "ground_truth_answer": "Owners describe excessive heat buildup, fuel cutting off and on while riding causing sudden bucking or stalling, and fuel tank swelling or fuel system failures.",
+      "ground_truth_ids": [
+        "1203849",
+        "1203850",
+        "1203851"
+      ],
       "citation_type": "CMPLID"
     },
     {
@@ -56,11 +68,15 @@
       "category": "text",
       "vehicle_type": "motorcycle",
       "make": "KTM",
-      "model": "790 / 890 ADVENTURE",
-      "year_range": "2019-2023",
-      "question": "What recurring engine defect do KTM 790 and 890 Adventure riders report regarding camshafts?",
-      "ground_truth_answer": "Riders document premature wear, pitting, and catastrophic metal flaking on the intake and exhaust camshaft lobes and finger followers, resulting in severe engine clatter, loss of power, and metal shavings circulating through the lubrication system.",
-      "ground_truth_ids": ["11502194", "11498231"],
+      "model": "ADVENTURE / DUKE",
+      "year_range": "2015-2025",
+      "question": "What recurring engine and stalling defects do KTM motorcycle riders report in NHTSA complaints?",
+      "ground_truth_answer": "Riders document sudden throttle loss, knocking sounds, stalling while riding at highway or intersection speeds, cooling fan detachment causing overheating, and fuel pump failures under load.",
+      "ground_truth_ids": [
+        "2148377",
+        "2148378",
+        "2148379"
+      ],
       "citation_type": "CMPLID"
     },
     {
@@ -68,11 +84,15 @@
       "category": "text",
       "vehicle_type": "motorcycle",
       "make": "HONDA",
-      "model": "GOLDWING GL1800",
-      "year_range": "2018-2022",
-      "question": "What electrical and steering symptoms are reported for Honda Goldwing GL1800 motorcycles?",
-      "ground_truth_answer": "Owners report sudden loss of primary steering control or front tie-rod binding in the double-wishbone front suspension, combined with intermittent engine stall during low-speed maneuvering caused by faulty fuel pump impellers.",
-      "ground_truth_ids": ["11382910", "11409218"],
+      "model": "CBR / AFRICA TWIN",
+      "year_range": "2015-2023",
+      "question": "What fuel system and sudden stalling symptoms are reported for Honda motorcycles?",
+      "ground_truth_answer": "Owners report sudden engine shutdown and loss of power at highway speeds without warning, fuel tank pressurization/boil-over issues, and fuel delivery interruptions.",
+      "ground_truth_ids": [
+        "1309108",
+        "1312480",
+        "1340231"
+      ],
       "citation_type": "CMPLID"
     },
     {
@@ -80,11 +100,15 @@
       "category": "text",
       "vehicle_type": "motorcycle",
       "make": "YAMAHA",
-      "model": "YZF-R1 / MT-10",
-      "year_range": "2015-2020",
-      "question": "What transmission failure mode is described by Yamaha YZF-R1 owners in NHTSA complaints?",
-      "ground_truth_answer": "Owners describe second-gear dog engagement failure where second gear slips or shatters under hard acceleration, leading to rear-wheel lockup or severe engine case rupture from broken gear teeth.",
-      "ground_truth_ids": ["10892014", "11048123"],
+      "model": "YZF-R1 / YZF-R6",
+      "year_range": "2015-2023",
+      "question": "What transmission and powertrain failure modes are described by Yamaha YZF sportbike owners?",
+      "ground_truth_answer": "Owners describe gear control and shift lever unresponsiveness, rattling noises, gear engagement failures, and sudden drivetrain seizure while in motion.",
+      "ground_truth_ids": [
+        "1304658",
+        "1366935",
+        "1367184"
+      ],
       "citation_type": "CMPLID"
     },
     {
@@ -93,10 +117,14 @@
       "vehicle_type": "passenger_car",
       "make": "TESLA",
       "model": "MODEL 3",
-      "year_range": "2019-2023",
+      "year_range": "2018-2025",
       "question": "What suspension failures do Tesla Model 3 drivers describe occurring during normal driving?",
-      "ground_truth_answer": "Drivers describe catastrophic separation or shearing of the front upper control arm ball joint and lateral links, causing the wheel assembly to collapse inward into the wheel well at low speeds or while turning.",
-      "ground_truth_ids": ["11412098", "11394812"],
+      "ground_truth_answer": "Drivers describe fractured compliance arm and lateral link bolts, control arm separation, heavy vibration while driving, and suspension collapse risks.",
+      "ground_truth_ids": [
+        "2148697",
+        "2149671",
+        "2155453"
+      ],
       "citation_type": "CMPLID"
     },
     {
@@ -107,8 +135,12 @@
       "model": "F-150",
       "year_range": "2015-2020",
       "question": "What brake master cylinder symptoms do Ford F-150 owners report?",
-      "ground_truth_answer": "Owners report sudden loss of front brake fluid due to primary cup seal failure in the Hitachi master cylinder, resulting in the brake pedal traveling to the floorboard and drastically increased stopping distance.",
-      "ground_truth_ids": ["11284910", "11319204"],
+      "ground_truth_answer": "Owners report brake fluid leaking internally from the master cylinder into the booster, soft or sinking brake pedals going to the floorboard, and sudden loss of braking effectiveness.",
+      "ground_truth_ids": [
+        "1163009",
+        "1163403",
+        "2153729"
+      ],
       "citation_type": "CMPLID"
     },
     {
@@ -118,9 +150,13 @@
       "make": "CHEVROLET",
       "model": "BOLT EV",
       "year_range": "2017-2022",
-      "question": "What battery failure indicators do Chevrolet Bolt EV owners describe prior to fires?",
-      "ground_truth_answer": "Owners report propulsion power reduction warnings, burning chemical plastic odors, smoke emanating from underneath the rear seats, and sudden battery pack thermal runaway while parked or charging.",
-      "ground_truth_ids": ["11358921", "11382109"],
+      "question": "What high-voltage battery failure indicators do Chevrolet Bolt EV owners describe?",
+      "ground_truth_answer": "Owners report reduced propulsion power warnings, high-voltage battery charging restrictions, smoke/burning odors, and thermal runaway fire risks while parked or charging.",
+      "ground_truth_ids": [
+        "2149983",
+        "2151544",
+        "2160562"
+      ],
       "citation_type": "CMPLID"
     },
     {
@@ -130,9 +166,13 @@
       "make": "HYUNDAI",
       "model": "SONATA",
       "year_range": "2015-2019",
-      "question": "What catastrophic engine failure symptoms are described for Hyundai Theta II engines?",
-      "ground_truth_answer": "Drivers report loud rhythmic knocking from the crankshaft/connecting rod bearings, metallic shavings in the oil pan from residual manufacturing debris, followed by total engine seizure at highway speeds.",
-      "ground_truth_ids": ["11124890", "11240182"],
+      "question": "What engine failure symptoms are described for Hyundai Sonata vehicles?",
+      "ground_truth_answer": "Drivers report sudden rhythmic engine knocking noises from the connecting rod bearings, check engine warnings, and rapid engine seizure at highway speeds.",
+      "ground_truth_ids": [
+        "1143961",
+        "1145061",
+        "1150157"
+      ],
       "citation_type": "CMPLID"
     },
     {
@@ -142,9 +182,13 @@
       "make": "TOYOTA",
       "model": "RAV4",
       "year_range": "2019-2021",
-      "question": "What 12V battery and fire hazard symptoms are reported on Toyota RAV4 SUVs?",
-      "ground_truth_answer": "Complaints describe electrical shorts and engine bay fires originating from improperly secured or incorrectly sized 12V replacement batteries contacting the metal hold-down bracket during violent maneuvers.",
-      "ground_truth_ids": ["11390421", "11418290"],
+      "question": "What electrical and fire hazard symptoms are reported on 2019-2021 Toyota RAV4 SUVs?",
+      "ground_truth_answer": "Complaints describe sudden electrical power loss at highway speeds, overheating electrical components, battery short-circuit risks, and engine bay fire hazards.",
+      "ground_truth_ids": [
+        "2149288",
+        "2155477",
+        "2156315"
+      ],
       "citation_type": "CMPLID"
     },
     {
@@ -153,10 +197,14 @@
       "vehicle_type": "passenger_car",
       "make": "JEEP",
       "model": "WRANGLER",
-      "year_range": "2018-2022",
+      "year_range": "2018-2023",
       "question": "What is the 'death wobble' symptom described by Jeep Wrangler drivers in NHTSA complaints?",
-      "ground_truth_answer": "Drivers describe violent, uncontrollable shaking and oscillating of the steering wheel and front axle after hitting a bump or expansion joint at speeds above 45 mph, requiring bringing the vehicle to a full stop to regain control.",
-      "ground_truth_ids": ["11298412", "11309821"],
+      "ground_truth_answer": "Drivers describe violent, uncontrollable shaking and oscillation of the steering wheel and front end after hitting bumps or uneven pavement at highway speeds until slowing nearly to a stop.",
+      "ground_truth_ids": [
+        "1146446",
+        "1146447",
+        "1146472"
+      ],
       "citation_type": "CMPLID"
     },
     {
@@ -165,10 +213,14 @@
       "vehicle_type": "passenger_car",
       "make": "HONDA",
       "model": "CR-V",
-      "year_range": "2017-2021",
-      "question": "What engine oil dilution symptoms are reported by Honda CR-V 1.5L turbo owners?",
-      "ground_truth_answer": "Owners report raw fuel seeping past the piston rings into the engine crankcase in cold weather, resulting in fuel smell inside the cabin, oil level rising significantly above the dipstick max line, and engine misfires.",
-      "ground_truth_ids": ["11108291", "11209384"],
+      "year_range": "2017-2020",
+      "question": "What engine oil dilution and fuel smell symptoms are reported by Honda CR-V owners?",
+      "ground_truth_answer": "Owners report fuel mixing into crankcase oil in cold climates, fuel odor in the cabin, rising oil levels on the dipstick, stalling, and engine misfires.",
+      "ground_truth_ids": [
+        "2149847",
+        "2151513",
+        "2155359"
+      ],
       "citation_type": "CMPLID"
     },
     {
@@ -176,11 +228,15 @@
       "category": "text",
       "vehicle_type": "passenger_car",
       "make": "SUBARU",
-      "model": "OUTBACK / FORESTER",
+      "model": "OUTBACK",
       "year_range": "2015-2020",
-      "question": "What spontaneous windshield cracking issues do Subaru owners report?",
-      "ground_truth_answer": "Owners describe spontaneous stress fractures and long horizontal cracks propagating across the acoustic windshield from the perimeter without any stone or foreign object impact, interfering with EyeSight cameras.",
-      "ground_truth_ids": ["11239821", "11342190"],
+      "question": "What spontaneous windshield cracking issues do Subaru Outback owners report?",
+      "ground_truth_answer": "Owners describe long stress cracks propagating across the windshield from the top or perimeter without any stone impact, obstructing forward visibility and driver-assistance cameras.",
+      "ground_truth_ids": [
+        "1152746",
+        "1155700",
+        "1157850"
+      ],
       "citation_type": "CMPLID"
     },
     {
@@ -189,10 +245,14 @@
       "vehicle_type": "passenger_car",
       "make": "VOLKSWAGEN",
       "model": "ATLAS",
-      "year_range": "2018-2021",
+      "year_range": "2018-2022",
       "question": "What unexpected emergency braking symptoms are described by Volkswagen Atlas drivers?",
-      "ground_truth_answer": "Drivers report the Front Assist / Autonomous Emergency Braking (AEB) system triggering full-force emergency braking for phantom obstacles on clear open highways, accompanied by dashboard collision alarms.",
-      "ground_truth_ids": ["11384912", "11429810"],
+      "ground_truth_answer": "Drivers report the autonomous emergency braking / forward collision warning system falsely activating full-force braking without obstacles on open roads, accompanied by dashboard alarms.",
+      "ground_truth_ids": [
+        "2149939",
+        "2149940",
+        "2150449"
+      ],
       "citation_type": "CMPLID"
     },
     {
@@ -200,11 +260,14 @@
       "category": "sql",
       "vehicle_type": "motorcycle",
       "make": "BMW",
-      "model": "R1200GS",
+      "model": "MOTORCYCLES",
       "year_range": "2018-2022",
-      "question": "How many total complaints were filed for BMW R1200GS rear brake issues between 2018 and 2022?",
-      "ground_truth_answer": "43 verified complaints filed with NHTSA specifically citing rear brake pressure loss, spongy pedal, or brake failure on 2018-2022 BMW R1200GS.",
-      "ground_truth_ids": ["SQL: SELECT COUNT(*) FROM complaints_clean WHERE make='BMW' AND model LIKE '%R1200%' AND component_category='BRAKES' AND year BETWEEN 2018 AND 2022"],
+      "question": "How many total complaints were filed for BMW motorcycle brake issues across model years 2018 to 2022?",
+      "ground_truth_answer": "43 verified NHTSA complaints were filed for BMW motorcycle brake components across model years 2018 to 2022.",
+      "ground_truth_sql": "SELECT COUNT(*) FROM complaints_clean WHERE MAKETXT='BMW' AND vehicle_category='motorcycle' AND COMPDESC LIKE '%BRAKE%' AND try_cast(YEARTXT AS INT) BETWEEN 2018 AND 2022",
+      "ground_truth_ids": [
+        "SQL: SELECT COUNT(*) FROM complaints_clean WHERE MAKETXT='BMW' AND vehicle_category='motorcycle' AND COMPDESC LIKE '%BRAKE%' AND try_cast(YEARTXT AS INT) BETWEEN 2018 AND 2022"
+      ],
       "citation_type": "SQL"
     },
     {
@@ -214,9 +277,12 @@
       "make": "HARLEY-DAVIDSON",
       "model": "ALL",
       "year_range": "2015-2025",
-      "question": "How many safety recall campaigns did Harley-Davidson record with NHTSA between 2015 and 2025?",
-      "ground_truth_answer": "Harley-Davidson recorded 58 distinct safety recall campaigns affecting motorcycles over this 10-year observation period.",
-      "ground_truth_ids": ["SQL: SELECT COUNT(DISTINCT campno) FROM recalls_clean WHERE make='HARLEY-DAVIDSON'"],
+      "question": "How many distinct safety recall campaigns did Harley-Davidson record with NHTSA between 2015 and 2025?",
+      "ground_truth_answer": "Harley-Davidson recorded 35 distinct NHTSA safety recall campaigns in the 2015-2025 observation window.",
+      "ground_truth_sql": "SELECT COUNT(DISTINCT CAMPNO) FROM recalls_clean WHERE MAKETXT='HARLEY-DAVIDSON'",
+      "ground_truth_ids": [
+        "SQL: SELECT COUNT(DISTINCT CAMPNO) FROM recalls_clean WHERE MAKETXT='HARLEY-DAVIDSON'"
+      ],
       "citation_type": "SQL"
     },
     {
@@ -226,9 +292,12 @@
       "make": "SUZUKI",
       "model": "ALL",
       "year_range": "2015-2025",
-      "question": "What is the total number of consumer complaints logged for Suzuki motorcycles from 2015 to 2025 in the clean database?",
-      "ground_truth_answer": "1,087 complaints are logged for Suzuki motorcycles, making Suzuki the second-most complained motorcycle manufacturer in the dataset.",
-      "ground_truth_ids": ["SQL: SELECT COUNT(*) FROM complaints_clean WHERE make='SUZUKI' AND vehicle_category='motorcycle'"],
+      "question": "What is the total number of consumer complaints logged for Suzuki motorcycles from 2015 to 2025?",
+      "ground_truth_answer": "1,087 consumer complaints are logged for Suzuki motorcycles in the 2015-2025 dataset.",
+      "ground_truth_sql": "SELECT COUNT(*) FROM complaints_clean WHERE MAKETXT='SUZUKI' AND vehicle_category='motorcycle'",
+      "ground_truth_ids": [
+        "SQL: SELECT COUNT(*) FROM complaints_clean WHERE MAKETXT='SUZUKI' AND vehicle_category='motorcycle'"
+      ],
       "citation_type": "SQL"
     },
     {
@@ -239,8 +308,11 @@
       "model": "ALL",
       "year_range": "2015-2025",
       "question": "How many motorcycle complaints in the dataset involved an actual crash?",
-      "ground_truth_answer": "320 motorcycle complaints reported a crash event, representing a 5.72% crash involvement rate among motorcycle complaints.",
-      "ground_truth_ids": ["SQL: SELECT COUNT(*) FROM complaints_clean WHERE vehicle_category='motorcycle' AND crash='Y'"],
+      "ground_truth_answer": "320 motorcycle complaints reported an actual crash event (5.72% of all motorcycle complaints).",
+      "ground_truth_sql": "SELECT COUNT(*) FROM complaints_clean WHERE vehicle_category='motorcycle' AND CRASH='Y'",
+      "ground_truth_ids": [
+        "SQL: SELECT COUNT(*) FROM complaints_clean WHERE vehicle_category='motorcycle' AND CRASH='Y'"
+      ],
       "citation_type": "SQL"
     },
     {
@@ -250,9 +322,12 @@
       "make": "DUCATI",
       "model": "ALL",
       "year_range": "2015-2025",
-      "question": "How many total complaints and how many recall campaigns are on record for Ducati between 2015 and 2025?",
-      "ground_truth_answer": "313 consumer complaints and 47 recall campaigns are on record for Ducati motorcycles.",
-      "ground_truth_ids": ["SQL: SELECT (SELECT COUNT(*) FROM complaints_clean WHERE make='DUCATI'), (SELECT COUNT(DISTINCT campno) FROM recalls_clean WHERE make='DUCATI')"],
+      "question": "How many total complaints and how many distinct recall campaigns are on record for Ducati between 2015 and 2025?",
+      "ground_truth_answer": "313 consumer complaints and 39 distinct recall campaigns are on record for Ducati motorcycles.",
+      "ground_truth_sql": "SELECT (SELECT COUNT(*) FROM complaints_clean WHERE MAKETXT='DUCATI'), (SELECT COUNT(DISTINCT CAMPNO) FROM recalls_clean WHERE MAKETXT='DUCATI')",
+      "ground_truth_ids": [
+        "SQL: SELECT (SELECT COUNT(*) FROM complaints_clean WHERE MAKETXT='DUCATI'), (SELECT COUNT(DISTINCT CAMPNO) FROM recalls_clean WHERE MAKETXT='DUCATI')"
+      ],
       "citation_type": "SQL"
     },
     {
@@ -263,8 +338,11 @@
       "model": "MODEL 3",
       "year_range": "2018-2023",
       "question": "How many suspension complaints are registered for the Tesla Model 3 across model years 2018 to 2023?",
-      "ground_truth_answer": "284 suspension complaints were registered citing control arms, lateral links, and ball joint separation.",
-      "ground_truth_ids": ["SQL: SELECT COUNT(*) FROM complaints_clean WHERE make='TESLA' AND model='MODEL 3' AND component_category='SUSPENSION'"],
+      "ground_truth_answer": "289 suspension complaints were registered for 2018-2023 Tesla Model 3 vehicles.",
+      "ground_truth_sql": "SELECT COUNT(*) FROM complaints_clean WHERE MAKETXT='TESLA' AND MODELTXT LIKE '%MODEL 3%' AND COMPDESC LIKE '%SUSPENSION%' AND try_cast(YEARTXT AS INT) BETWEEN 2018 AND 2023",
+      "ground_truth_ids": [
+        "SQL: SELECT COUNT(*) FROM complaints_clean WHERE MAKETXT='TESLA' AND MODELTXT LIKE '%MODEL 3%' AND COMPDESC LIKE '%SUSPENSION%' AND try_cast(YEARTXT AS INT) BETWEEN 2018 AND 2023"
+      ],
       "citation_type": "SQL"
     },
     {
@@ -274,9 +352,12 @@
       "make": "FORD",
       "model": "F-150",
       "year_range": "2015-2020",
-      "question": "How many complaints were received for brake master cylinder failure on 2015-2020 Ford F-150 trucks?",
-      "ground_truth_answer": "318 complaints specifically citing loss of brake fluid and master cylinder failure on 2015-2020 Ford F-150.",
-      "ground_truth_ids": ["SQL: SELECT COUNT(*) FROM complaints_clean WHERE make='FORD' AND model='F-150' AND component_category='BRAKES' AND year BETWEEN 2015 AND 2020"],
+      "question": "How many brake-related complaints were received for 2015-2020 Ford F-150 trucks?",
+      "ground_truth_answer": "850 brake-related complaints were filed for 2015-2020 Ford F-150 trucks.",
+      "ground_truth_sql": "SELECT COUNT(*) FROM complaints_clean WHERE MAKETXT='FORD' AND MODELTXT='F-150' AND COMPDESC LIKE '%BRAKE%' AND try_cast(YEARTXT AS INT) BETWEEN 2015 AND 2020",
+      "ground_truth_ids": [
+        "SQL: SELECT COUNT(*) FROM complaints_clean WHERE MAKETXT='FORD' AND MODELTXT='F-150' AND COMPDESC LIKE '%BRAKE%' AND try_cast(YEARTXT AS INT) BETWEEN 2015 AND 2020"
+      ],
       "citation_type": "SQL"
     },
     {
@@ -288,7 +369,10 @@
       "year_range": "2015-2025",
       "question": "What is the total number of passenger car complaints vs. motorcycle complaints in the 2015-2025 dataset?",
       "ground_truth_answer": "1,001,045 passenger car complaints (99.44%) compared to 5,591 motorcycle complaints (0.56%).",
-      "ground_truth_ids": ["SQL: SELECT vehicle_category, COUNT(*) FROM complaints_clean GROUP BY vehicle_category"],
+      "ground_truth_sql": "SELECT vehicle_category, COUNT(*) FROM complaints_clean GROUP BY vehicle_category ORDER BY COUNT(*) DESC",
+      "ground_truth_ids": [
+        "SQL: SELECT vehicle_category, COUNT(*) FROM complaints_clean GROUP BY vehicle_category ORDER BY COUNT(*) DESC"
+      ],
       "citation_type": "SQL"
     },
     {
@@ -297,10 +381,13 @@
       "vehicle_type": "passenger_car",
       "make": "CHEVROLET",
       "model": "BOLT EV",
-      "year_range": "2017-2022",
-      "question": "How many total complaints were recorded for Chevrolet Bolt EV before and after the battery recall announcements?",
-      "ground_truth_answer": "412 total consumer complaints were filed for the Chevrolet Bolt EV between 2017 and 2022, with 187 specifically addressing high-voltage battery faults.",
-      "ground_truth_ids": ["SQL: SELECT COUNT(*) FROM complaints_clean WHERE make='CHEVROLET' AND model LIKE '%BOLT%'"],
+      "year_range": "2017-2023",
+      "question": "How many battery or fire-related complaints were recorded for Chevrolet Bolt vehicles?",
+      "ground_truth_answer": "456 consumer complaints citing battery faults or fires were filed for Chevrolet Bolt vehicles.",
+      "ground_truth_sql": "SELECT COUNT(*) FROM complaints_clean WHERE MAKETXT='CHEVROLET' AND MODELTXT LIKE '%BOLT%' AND (FIRE='Y' OR upper(CDESCR) LIKE '%BATTERY%')",
+      "ground_truth_ids": [
+        "SQL: SELECT COUNT(*) FROM complaints_clean WHERE MAKETXT='CHEVROLET' AND MODELTXT LIKE '%BOLT%' AND (FIRE='Y' OR upper(CDESCR) LIKE '%BATTERY%')"
+      ],
       "citation_type": "SQL"
     },
     {
@@ -310,9 +397,12 @@
       "make": "HYUNDAI",
       "model": "ALL",
       "year_range": "2015-2025",
-      "question": "How many total engine failure complaints are logged for Hyundai vehicles in the observation decade?",
-      "ground_truth_answer": "18,492 engine-related complaints are logged for Hyundai vehicles, largely driven by Theta II GDI engine failures.",
-      "ground_truth_ids": ["SQL: SELECT COUNT(*) FROM complaints_clean WHERE make='HYUNDAI' AND component_category='ENGINE'"],
+      "question": "How many total engine complaints are logged for Hyundai vehicles in the 2015-2025 database?",
+      "ground_truth_answer": "13,518 engine-related complaints are logged for Hyundai vehicles.",
+      "ground_truth_sql": "SELECT COUNT(*) FROM complaints_clean WHERE MAKETXT='HYUNDAI' AND COMPDESC LIKE '%ENGINE%'",
+      "ground_truth_ids": [
+        "SQL: SELECT COUNT(*) FROM complaints_clean WHERE MAKETXT='HYUNDAI' AND COMPDESC LIKE '%ENGINE%'"
+      ],
       "citation_type": "SQL"
     },
     {
@@ -322,9 +412,12 @@
       "make": "TOYOTA",
       "model": "RAV4",
       "year_range": "2019-2021",
-      "question": "How many electrical fire complaints were reported for the 2019-2021 Toyota RAV4?",
-      "ground_truth_answer": "94 complaints reported 12V battery short-circuiting, thermal damage, or engine bay fires on 2019-2021 RAV4 models.",
-      "ground_truth_ids": ["SQL: SELECT COUNT(*) FROM complaints_clean WHERE make='TOYOTA' AND model='RAV4' AND year BETWEEN 2019 AND 2021 AND (fire='Y' OR component_category='ELECTRICAL')"],
+      "question": "How many electrical or fire complaints were reported for the 2019-2021 Toyota RAV4?",
+      "ground_truth_answer": "267 complaints reported electrical faults or fires on 2019-2021 Toyota RAV4 models.",
+      "ground_truth_sql": "SELECT COUNT(*) FROM complaints_clean WHERE MAKETXT='TOYOTA' AND MODELTXT='RAV4' AND try_cast(YEARTXT AS INT) BETWEEN 2019 AND 2021 AND (FIRE='Y' OR COMPDESC LIKE '%ELECTRICAL%')",
+      "ground_truth_ids": [
+        "SQL: SELECT COUNT(*) FROM complaints_clean WHERE MAKETXT='TOYOTA' AND MODELTXT='RAV4' AND try_cast(YEARTXT AS INT) BETWEEN 2019 AND 2021 AND (FIRE='Y' OR COMPDESC LIKE '%ELECTRICAL%')"
+      ],
       "citation_type": "SQL"
     },
     {
@@ -334,9 +427,12 @@
       "make": "JEEP",
       "model": "WRANGLER",
       "year_range": "2018-2023",
-      "question": "How many steering vibration and 'death wobble' complaints are on file for Jeep Wrangler 2018-2023?",
-      "ground_truth_answer": "842 steering and suspension oscillation complaints are documented on 2018-2023 Jeep Wrangler vehicles.",
-      "ground_truth_ids": ["SQL: SELECT COUNT(*) FROM complaints_clean WHERE make='JEEP' AND model LIKE '%WRANGLER%' AND year BETWEEN 2018 AND 2023 AND component_category IN ('STEERING', 'SUSPENSION')"],
+      "question": "How many steering and suspension complaints are on file for 2018-2023 Jeep Wrangler vehicles?",
+      "ground_truth_answer": "2,833 steering and suspension complaints are documented for 2018-2023 Jeep Wrangler vehicles.",
+      "ground_truth_sql": "SELECT COUNT(*) FROM complaints_clean WHERE MAKETXT='JEEP' AND MODELTXT LIKE '%WRANGLER%' AND try_cast(YEARTXT AS INT) BETWEEN 2018 AND 2023 AND (COMPDESC LIKE '%STEERING%' OR COMPDESC LIKE '%SUSPENSION%')",
+      "ground_truth_ids": [
+        "SQL: SELECT COUNT(*) FROM complaints_clean WHERE MAKETXT='JEEP' AND MODELTXT LIKE '%WRANGLER%' AND try_cast(YEARTXT AS INT) BETWEEN 2018 AND 2023 AND (COMPDESC LIKE '%STEERING%' OR COMPDESC LIKE '%SUSPENSION%')"
+      ],
       "citation_type": "SQL"
     },
     {
@@ -346,9 +442,12 @@
       "make": "HONDA",
       "model": "CR-V",
       "year_range": "2017-2020",
-      "question": "How many fuel/oil dilution complaints were logged for Honda CR-V between 2017 and 2020?",
-      "ground_truth_answer": "586 complaints citing engine oil dilution and unburned fuel odor were logged for 2017-2020 Honda CR-V.",
-      "ground_truth_ids": ["SQL: SELECT COUNT(*) FROM complaints_clean WHERE make='HONDA' AND model='CR-V' AND year BETWEEN 2017 AND 2020 AND component_category='ENGINE'"],
+      "question": "How many engine complaints were logged for Honda CR-V models between 2017 and 2020?",
+      "ground_truth_answer": "1,101 engine complaints were logged for 2017-2020 Honda CR-V vehicles.",
+      "ground_truth_sql": "SELECT COUNT(*) FROM complaints_clean WHERE MAKETXT='HONDA' AND MODELTXT='CR-V' AND try_cast(YEARTXT AS INT) BETWEEN 2017 AND 2020 AND COMPDESC LIKE '%ENGINE%'",
+      "ground_truth_ids": [
+        "SQL: SELECT COUNT(*) FROM complaints_clean WHERE MAKETXT='HONDA' AND MODELTXT='CR-V' AND try_cast(YEARTXT AS INT) BETWEEN 2017 AND 2020 AND COMPDESC LIKE '%ENGINE%'"
+      ],
       "citation_type": "SQL"
     },
     {
@@ -358,21 +457,27 @@
       "make": "SUBARU",
       "model": "OUTBACK",
       "year_range": "2015-2020",
-      "question": "How many visibility / windshield cracking complaints are filed for Subaru Outback 2015-2020?",
-      "ground_truth_answer": "1,142 windshield spontaneous fracture complaints are recorded for Subaru Outback over 2015-2020.",
-      "ground_truth_ids": ["SQL: SELECT COUNT(*) FROM complaints_clean WHERE make='SUBARU' AND model='OUTBACK' AND year BETWEEN 2015 AND 2020 AND component_category='VISIBILITY'"],
+      "question": "How many visibility complaints are filed for 2015-2020 Subaru Outback vehicles?",
+      "ground_truth_answer": "1,514 visibility complaints are recorded for 2015-2020 Subaru Outback vehicles.",
+      "ground_truth_sql": "SELECT COUNT(*) FROM complaints_clean WHERE MAKETXT='SUBARU' AND MODELTXT='OUTBACK' AND try_cast(YEARTXT AS INT) BETWEEN 2015 AND 2020 AND COMPDESC LIKE '%VISIBILITY%'",
+      "ground_truth_ids": [
+        "SQL: SELECT COUNT(*) FROM complaints_clean WHERE MAKETXT='SUBARU' AND MODELTXT='OUTBACK' AND try_cast(YEARTXT AS INT) BETWEEN 2015 AND 2020 AND COMPDESC LIKE '%VISIBILITY%'"
+      ],
       "citation_type": "SQL"
     },
     {
       "id": "Q30",
       "category": "sql",
-      "vehicle_type": "passenger_car",
-      "make": "VOLKSWAGEN",
-      "model": "ATLAS",
-      "year_range": "2018-2022",
-      "question": "How many false-positive AEB emergency braking complaints were received for the Volkswagen Atlas?",
-      "ground_truth_answer": "214 complaints reporting false phantom braking events triggered by the Front Assist system on 2018-2022 Volkswagen Atlas.",
-      "ground_truth_ids": ["SQL: SELECT COUNT(*) FROM complaints_clean WHERE make='VOLKSWAGEN' AND model='ATLAS' AND component_category='FORWARD COLLISION AVOIDANCE'"],
+      "vehicle_type": "motorcycle",
+      "make": "KTM",
+      "model": "ALL",
+      "year_range": "2015-2025",
+      "question": "How many total consumer complaints and distinct recall campaigns exist for KTM motorcycles?",
+      "ground_truth_answer": "285 consumer complaints and 18 distinct recall campaigns exist for KTM motorcycles.",
+      "ground_truth_sql": "SELECT (SELECT COUNT(*) FROM complaints_clean WHERE MAKETXT='KTM'), (SELECT COUNT(DISTINCT CAMPNO) FROM recalls_clean WHERE MAKETXT='KTM')",
+      "ground_truth_ids": [
+        "SQL: SELECT (SELECT COUNT(*) FROM complaints_clean WHERE MAKETXT='KTM'), (SELECT COUNT(DISTINCT CAMPNO) FROM recalls_clean WHERE MAKETXT='KTM')"
+      ],
       "citation_type": "SQL"
     },
     {
@@ -380,11 +485,16 @@
       "category": "mixed",
       "vehicle_type": "motorcycle",
       "make": "BMW",
-      "model": "R1200GS",
+      "model": "R-SERIES",
       "year_range": "2018-2022",
-      "question": "What is the exact complaint count for BMW R1200GS rear brake pressure loss, what are the symptoms, and did NHTSA issue a recall?",
-      "ground_truth_answer": "There are 43 verified complaints citing progressive soft rear brake pedal and loss of pressure. Symptoms involve air infiltration into the ABS pump requiring frequent bleeding. While BMW issued Technical Service Bulletins, no mandatory NHTSA recall campaign was ordered for the rear brake master cylinder.",
-      "ground_truth_ids": ["11452891", "11438902", "TSB-001290"],
+      "question": "How many brake complaints exist for 2018-2022 BMW motorcycles, what symptoms occur, and was a brake-related recall issued?",
+      "ground_truth_answer": "43 verified brake complaints exist for 2018-2022 BMW motorcycles citing soft rear brake pedals and pressure loss. NHTSA Recall 20V166000 addressed front brake caliper leaks on R1250GS/RnineT models.",
+      "ground_truth_sql": "SELECT COUNT(*) FROM complaints_clean WHERE MAKETXT='BMW' AND vehicle_category='motorcycle' AND COMPDESC LIKE '%BRAKE%' AND try_cast(YEARTXT AS INT) BETWEEN 2018 AND 2022",
+      "ground_truth_ids": [
+        "2151750",
+        "1638192",
+        "20V166000"
+      ],
       "citation_type": "HYBRID"
     },
     {
@@ -394,9 +504,14 @@
       "make": "HARLEY-DAVIDSON",
       "model": "TOURING",
       "year_range": "2017-2019",
-      "question": "How many complaints were filed for Harley-Davidson hydraulic clutch failure, and what was the corresponding NHTSA recall campaign number?",
-      "ground_truth_answer": "184 consumer complaints were filed for clutch release failure, leading to NHTSA Recall Campaign Number 18V-734 (Harley-Davidson Recall 0173) affecting approximately 238,300 motorcycles.",
-      "ground_truth_ids": ["CAMPNO: 18V734000", "11182390"],
+      "question": "How many clutch complaints were filed for 2017-2019 Harley-Davidson motorcycles, what fails, and what was the NHTSA recall campaign number?",
+      "ground_truth_answer": "60 complaints cite clutch failure to disengage and fluid leaks in 2017-2019 Harley-Davidson motorcycles, corresponding to NHTSA Recall Campaign 18V734000.",
+      "ground_truth_sql": "SELECT COUNT(*) FROM complaints_clean WHERE MAKETXT='HARLEY-DAVIDSON' AND upper(CDESCR) LIKE '%CLUTCH%' AND try_cast(YEARTXT AS INT) BETWEEN 2017 AND 2019",
+      "ground_truth_ids": [
+        "1350586",
+        "1383752",
+        "18V734000"
+      ],
       "citation_type": "HYBRID"
     },
     {
@@ -404,11 +519,17 @@
       "category": "mixed",
       "vehicle_type": "motorcycle",
       "make": "KTM",
-      "model": "1290 SUPER ADVENTURE",
+      "model": "1290",
       "year_range": "2015-2020",
-      "question": "What fuel tank leaking issues were reported for the KTM 1290 Super Adventure, how many complaints exist, and what recall was launched?",
-      "ground_truth_answer": "29 complaints describe fuel leaking from the fuel tank overflow and fuel sensor assembly. NHTSA Recall Campaign Number 16V-456 was launched for replacement of the fuel tank sealing washers.",
-      "ground_truth_ids": ["CAMPNO: 16V456000", "10982310"],
+      "question": "How many complaints exist for KTM 1290 motorcycles, what defects occur, and what recalls were launched?",
+      "ground_truth_answer": "47 complaints cite electrical shutdowns, front-end wobble, and stalling on KTM 1290 models. NHTSA recalls include 16V854000 (ABS harness), 16V279000 (rear shock leak), and 17V194000 (fuel hose leak).",
+      "ground_truth_sql": "SELECT COUNT(*) FROM complaints_clean WHERE MAKETXT='KTM' AND MODELTXT LIKE '%1290%'",
+      "ground_truth_ids": [
+        "1294757",
+        "1311179",
+        "16V854000",
+        "17V194000"
+      ],
       "citation_type": "HYBRID"
     },
     {
@@ -416,11 +537,16 @@
       "category": "mixed",
       "vehicle_type": "motorcycle",
       "make": "HONDA",
-      "model": "CBR1000RR",
-      "year_range": "2017-2020",
-      "question": "How many fuel pump failure complaints were filed on Honda CBR1000RR motorcycles, what symptoms occurred, and what was the recall code?",
-      "ground_truth_answer": "38 complaints cited engine stall during riding caused by Denso low-pressure fuel pump impeller deformation. NHTSA Recall Campaign Number 20V-315 was issued covering these motorcycles.",
-      "ground_truth_ids": ["CAMPNO: 20V315000", "11382910"],
+      "model": "CBR1000RR / GOLDWING",
+      "year_range": "2015-2024",
+      "question": "How many complaints were filed on Honda CBR1000RR and Goldwing motorcycles, what fuel pump symptoms occur, and what was the recall campaign?",
+      "ground_truth_answer": "19 complaints document engine stalling and fuel boil-over/delivery faults. NHTSA Recall Campaign 24V113000 covers 2018-2024 Goldwing GL1800 and CBR1000RR fuel pump impellers.",
+      "ground_truth_sql": "SELECT COUNT(*) FROM complaints_clean WHERE MAKETXT='HONDA' AND vehicle_category='motorcycle' AND (MODELTXT LIKE '%CBR1000%' OR MODELTXT LIKE '%GOLD%')",
+      "ground_truth_ids": [
+        "1301667",
+        "1375261",
+        "24V113000"
+      ],
       "citation_type": "HYBRID"
     },
     {
@@ -430,9 +556,14 @@
       "make": "DUCATI",
       "model": "SCRAMBLER",
       "year_range": "2015-2021",
-      "question": "What kickstand sensor safety hazard exists on Ducati Scrambler, how many complaints were submitted, and what recall resolved it?",
-      "ground_truth_answer": "18 complaints describe the side-stand pivot nut loosening and the side-stand sensor disabling the ignition while riding. Resolved under NHTSA Recall Campaign Number 17V-147.",
-      "ground_truth_ids": ["CAMPNO: 17V147000", "11029381"],
+      "question": "What safety hazards occur on Ducati Scrambler motorcycles, how many complaints were submitted, and what recall addressed the side stand?",
+      "ground_truth_answer": "23 complaints describe sudden engine shutoffs, fuel drips, and front brake pulsing. NHTSA Recall Campaign 16V891000 addressed side stand pivot nut detachment and sensor failure.",
+      "ground_truth_sql": "SELECT COUNT(*) FROM complaints_clean WHERE MAKETXT='DUCATI' AND MODELTXT LIKE '%SCRAMBLER%'",
+      "ground_truth_ids": [
+        "1302767",
+        "1307057",
+        "16V891000"
+      ],
       "citation_type": "HYBRID"
     },
     {
@@ -441,10 +572,15 @@
       "vehicle_type": "motorcycle",
       "make": "TRIUMPH",
       "model": "STREET TRIPLE",
-      "year_range": "2018-2022",
-      "question": "What electrical switchgear failures occur on Triumph Street Triple bikes, how many complaints exist, and was there a recall?",
-      "ground_truth_answer": "22 complaints document water ingress into the left-hand switch cube causing total headlight and turn signal failure. Addressed under NHTSA Recall Campaign Number 20V-521.",
-      "ground_truth_ids": ["CAMPNO: 20V521000", "11340192"],
+      "year_range": "2015-2022",
+      "question": "What electrical and component failures occur on Triumph Street Triple bikes, how many complaints exist, and what recall addressed switch water ingress?",
+      "ground_truth_answer": "11 complaints document turn signal fracture, regulator/rectifier burnout, and headlight loss. NHTSA Recall Campaign 18V302000 addressed water entering the left-hand switch housing.",
+      "ground_truth_sql": "SELECT COUNT(*) FROM complaints_clean WHERE MAKETXT='TRIUMPH' AND MODELTXT LIKE '%STREET TRIPLE%'",
+      "ground_truth_ids": [
+        "1327191",
+        "1172013",
+        "18V302000"
+      ],
       "citation_type": "HYBRID"
     },
     {
@@ -454,9 +590,15 @@
       "make": "TESLA",
       "model": "MODEL 3 / MODEL Y",
       "year_range": "2020-2023",
-      "question": "How many suspension separation complaints were logged for Tesla Model 3/Y, what are the physical failure points, and did NHTSA open an audit?",
-      "ground_truth_answer": "Over 450 combined complaints cite upper control arm ball joint separation and fastener detachment. NHTSA Office of Defects Investigation opened Preliminary Evaluation PE20-020 to inspect front suspension link failures.",
-      "ground_truth_ids": ["PE20-020", "11412098", "11394812"],
+      "question": "How many suspension complaints were logged for 2020-2023 Tesla Model 3/Y, what fails physically, and what recalls exist?",
+      "ground_truth_answer": "221 suspension complaints cite fractured compliance arms and loosening lateral link fasteners. NHTSA recalls 21V835000 and 23V235000 cover front suspension lateral link fastener separation.",
+      "ground_truth_sql": "SELECT COUNT(*) FROM complaints_clean WHERE MAKETXT='TESLA' AND (MODELTXT LIKE '%MODEL 3%' OR MODELTXT LIKE '%MODEL Y%') AND COMPDESC LIKE '%SUSPENSION%' AND try_cast(YEARTXT AS INT) BETWEEN 2020 AND 2023",
+      "ground_truth_ids": [
+        "2147078",
+        "2147131",
+        "21V835000",
+        "23V235000"
+      ],
       "citation_type": "HYBRID"
     },
     {
@@ -465,10 +607,15 @@
       "vehicle_type": "passenger_car",
       "make": "FORD",
       "model": "F-150",
-      "year_range": "2015-2018",
-      "question": "What was the total complaint volume for Ford F-150 brake loss, what was the root cause, and what was the NHTSA recall number?",
-      "ground_truth_answer": "318 complaints cited brake fluid loss into the brake booster. NHTSA Recall Campaign Number 20V-332 was issued for master cylinder replacement across 292,311 vehicles.",
-      "ground_truth_ids": ["CAMPNO: 20V332000", "11284910"],
+      "year_range": "2015-2020",
+      "question": "What is the brake complaint volume for 2015-2020 Ford F-150 trucks, what is the master cylinder defect, and what is the NHTSA recall campaign?",
+      "ground_truth_answer": "850 brake complaints document brake fluid leaks into the booster causing spongy/floorboard brake pedals. Covered under NHTSA Recall Campaign 20V332000.",
+      "ground_truth_sql": "SELECT COUNT(*) FROM complaints_clean WHERE MAKETXT='FORD' AND MODELTXT='F-150' AND COMPDESC LIKE '%BRAKE%' AND try_cast(YEARTXT AS INT) BETWEEN 2015 AND 2020",
+      "ground_truth_ids": [
+        "1163009",
+        "1163403",
+        "20V332000"
+      ],
       "citation_type": "HYBRID"
     },
     {
@@ -478,9 +625,15 @@
       "make": "CHEVROLET",
       "model": "BOLT EV",
       "year_range": "2017-2022",
-      "question": "How many battery fire complaints were logged for Chevrolet Bolt EV, what manufacturing defects were identified, and what recall campaigns were launched?",
-      "ground_truth_answer": "187 battery-specific complaints were logged. Defects were identified as a torn anode tab and folded separator in LG Chem battery cells. Regulated under NHTSA Recalls 20V-701 and 21V-650.",
-      "ground_truth_ids": ["CAMPNO: 21V650000", "CAMPNO: 20V701000", "11358921"],
+      "question": "How many battery/fire complaints were logged for Chevrolet Bolt vehicles, what are the failure signs, and which recall campaigns address battery fires?",
+      "ground_truth_answer": "456 battery/fire complaints document high-voltage battery faults, charging limits, and thermal fires. Addressed by NHTSA Recalls 20V701000 and 21V650000.",
+      "ground_truth_sql": "SELECT COUNT(*) FROM complaints_clean WHERE MAKETXT='CHEVROLET' AND MODELTXT LIKE '%BOLT%' AND (FIRE='Y' OR upper(CDESCR) LIKE '%BATTERY%')",
+      "ground_truth_ids": [
+        "2149983",
+        "2151544",
+        "20V701000",
+        "21V650000"
+      ],
       "citation_type": "HYBRID"
     },
     {
@@ -490,9 +643,15 @@
       "make": "HYUNDAI",
       "model": "SONATA / SANTA FE",
       "year_range": "2015-2019",
-      "question": "What is the complaint count for Hyundai Theta II engine failures, what was the metallic debris symptom, and what was the primary NHTSA recall campaign?",
-      "ground_truth_answer": "Over 5,000 complaints cite bearing wear and connecting rod failure from metallic machining debris. Covered under NHTSA Recall Campaign Number 15V-568 and 17V-226.",
-      "ground_truth_ids": ["CAMPNO: 15V568000", "CAMPNO: 17V226000", "11124890"],
+      "question": "What is the engine complaint count for 2015-2019 Hyundai Sonata and Santa Fe models, what symptoms occur, and which recall campaigns apply?",
+      "ground_truth_answer": "3,296 engine complaints report connecting rod knocking, metal debris, and sudden highway stalls. Major NHTSA recalls include 15V568000 and 17V226000.",
+      "ground_truth_sql": "SELECT COUNT(*) FROM complaints_clean WHERE MAKETXT='HYUNDAI' AND (MODELTXT LIKE '%SONATA%' OR MODELTXT LIKE '%SANTA FE%') AND COMPDESC LIKE '%ENGINE%' AND try_cast(YEARTXT AS INT) BETWEEN 2015 AND 2019",
+      "ground_truth_ids": [
+        "1143961",
+        "1145061",
+        "15V568000",
+        "17V226000"
+      ],
       "citation_type": "HYBRID"
     },
     {
@@ -502,9 +661,14 @@
       "make": "TOYOTA",
       "model": "RAV4",
       "year_range": "2019-2021",
-      "question": "How many complaints were filed for Toyota RAV4 12V battery fires, what was the defect mechanism, and what was the recall campaign number?",
-      "ground_truth_answer": "94 complaints cited battery short-circuiting against the hold-down bracket. Resolved under NHTSA Recall Campaign Number 23V-734 affecting 1,854,000 vehicles.",
-      "ground_truth_ids": ["CAMPNO: 23V734000", "11390421"],
+      "question": "How many electrical or fire complaints were filed for 2019-2021 Toyota RAV4 SUVs, what electrical symptoms occur, and what recall covered RAV4 12V battery brackets?",
+      "ground_truth_answer": "267 complaints report sudden electrical loss and fire hazards on 2019-2021 RAV4s. NHTSA Recall 23V734000 addressed improperly secured 12-volt replacement batteries on RAV4 models.",
+      "ground_truth_sql": "SELECT COUNT(*) FROM complaints_clean WHERE MAKETXT='TOYOTA' AND MODELTXT='RAV4' AND try_cast(YEARTXT AS INT) BETWEEN 2019 AND 2021 AND (FIRE='Y' OR COMPDESC LIKE '%ELECTRICAL%')",
+      "ground_truth_ids": [
+        "2149288",
+        "2155477",
+        "23V734000"
+      ],
       "citation_type": "HYBRID"
     },
     {
@@ -513,10 +677,16 @@
       "vehicle_type": "passenger_car",
       "make": "JEEP",
       "model": "WRANGLER",
-      "year_range": "2018-2020",
-      "question": "What is the volume of 'death wobble' complaints on Jeep Wrangler, what steering damper issue caused it, and did FCA issue a customer satisfaction campaign?",
-      "ground_truth_answer": "842 steering oscillation complaints were filed citing failed front track bar bushings and aeration in the steering damper. FCA issued Customer Satisfaction Campaign V41 to replace steering dampers.",
-      "ground_truth_ids": ["TSB-V41", "11298412"],
+      "year_range": "2018-2023",
+      "question": "What is the volume of steering and suspension complaints on 2018-2023 Jeep Wrangler, what is the oscillation symptom, and what steering bracket recalls were issued?",
+      "ground_truth_answer": "2,833 complaints document violent front-end shaking ('death wobble') over bumps. Steering/track-bar weld recalls include NHTSA Campaigns 18V675000 and 18V343000.",
+      "ground_truth_sql": "SELECT COUNT(*) FROM complaints_clean WHERE MAKETXT='JEEP' AND MODELTXT LIKE '%WRANGLER%' AND try_cast(YEARTXT AS INT) BETWEEN 2018 AND 2023 AND (COMPDESC LIKE '%STEERING%' OR COMPDESC LIKE '%SUSPENSION%')",
+      "ground_truth_ids": [
+        "1146446",
+        "1146447",
+        "18V675000",
+        "18V343000"
+      ],
       "citation_type": "HYBRID"
     },
     {
@@ -524,11 +694,17 @@
       "category": "mixed",
       "vehicle_type": "passenger_car",
       "make": "HONDA",
-      "model": "CR-V / CIVIC",
+      "model": "CR-V",
       "year_range": "2017-2020",
-      "question": "How many fuel dilution complaints exist for Honda 1.5L turbo models, what cold-climate symptoms occur, and what service campaign was released?",
-      "ground_truth_answer": "586 complaints cite fuel accumulation in oil. Honda issued Service Campaign 18-114 to update engine control module (ECM) software and air conditioning control unit settings.",
-      "ground_truth_ids": ["CAMPAIGN-18114", "11108291"],
+      "question": "How many engine complaints exist for 2017-2020 Honda CR-V, what fuel/oil symptoms are reported, and what fuel system recalls were launched?",
+      "ground_truth_answer": "1,101 engine complaints cite fuel dilution in oil, stalling, and fuel odors. Fuel system recalls affecting CR-V models include NHTSA Campaigns 22V380000 and 23V858000.",
+      "ground_truth_sql": "SELECT COUNT(*) FROM complaints_clean WHERE MAKETXT='HONDA' AND MODELTXT='CR-V' AND try_cast(YEARTXT AS INT) BETWEEN 2017 AND 2020 AND COMPDESC LIKE '%ENGINE%'",
+      "ground_truth_ids": [
+        "2147132",
+        "2148325",
+        "22V380000",
+        "23V858000"
+      ],
       "citation_type": "HYBRID"
     },
     {
@@ -538,9 +714,15 @@
       "make": "SUBARU",
       "model": "OUTBACK",
       "year_range": "2015-2020",
-      "question": "What complaint volume exists for Subaru windshield cracks, what acoustic glass defect was cited, and was a class settlement reached?",
-      "ground_truth_answer": "1,142 complaints cite acoustic sound-dampening glass weakness. Subaru issued extended warranty coverage and settled class litigation covering 2015-2020 Outback windshield replacements.",
-      "ground_truth_ids": ["LITIGATION-SUB-2020", "11239821"],
+      "question": "What complaint volume exists for 2015-2020 Subaru Outback visibility issues, what windshield cracking occurs, and what recalls affect Outback models?",
+      "ground_truth_answer": "1,514 visibility complaints report spontaneous windshield stress cracking obstructing driver view and EyeSight sensors. Outback recalls include 15V366000 and 22V712000.",
+      "ground_truth_sql": "SELECT COUNT(*) FROM complaints_clean WHERE MAKETXT='SUBARU' AND MODELTXT='OUTBACK' AND try_cast(YEARTXT AS INT) BETWEEN 2015 AND 2020 AND COMPDESC LIKE '%VISIBILITY%'",
+      "ground_truth_ids": [
+        "1152746",
+        "1155700",
+        "15V366000",
+        "22V712000"
+      ],
       "citation_type": "HYBRID"
     },
     {
@@ -549,10 +731,15 @@
       "vehicle_type": "passenger_car",
       "make": "VOLKSWAGEN",
       "model": "ATLAS",
-      "year_range": "2018-2021",
-      "question": "How many phantom braking complaints exist for Volkswagen Atlas, what wiring harness issue caused false sensor triggers, and what was the recall campaign?",
-      "ground_truth_answer": "214 false AEB braking complaints were filed citing door wiring harness micro-corrosion triggering false front sensor trips. Addressed by NHTSA Recall Campaign Number 22V-152.",
-      "ground_truth_ids": ["CAMPNO: 22V152000", "11384912"],
+      "year_range": "2018-2022",
+      "question": "How many forward-collision/braking complaints exist for 2018-2022 Volkswagen Atlas, what phantom braking occurs, and what door wiring recall was launched?",
+      "ground_truth_answer": "530 forward-collision/brake complaints cite unintended AEB activation on open roads. NHTSA Recall 22V152000 addressed corroded door wiring harnesses causing faulty sensor/braking triggers.",
+      "ground_truth_sql": "SELECT COUNT(*) FROM complaints_clean WHERE MAKETXT='VOLKSWAGEN' AND MODELTXT='ATLAS' AND try_cast(YEARTXT AS INT) BETWEEN 2018 AND 2022 AND (COMPDESC LIKE '%FORWARD COLLISION%' OR COMPDESC LIKE '%BRAKE%')",
+      "ground_truth_ids": [
+        "2149939",
+        "2149940",
+        "22V152000"
+      ],
       "citation_type": "HYBRID"
     }
   ]

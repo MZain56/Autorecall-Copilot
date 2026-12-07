@@ -98,21 +98,23 @@ The core scientific contribution is a rigorous three-way empirical comparison ac
 
 ---
 
-## 📊 Sprint 2 Baseline Evaluation Results
+## 📊 Sprint 3 Three-Way Evaluation Results
 
-Evaluated across the **45-Question Safety Defect Benchmark** (`eval/benchmark_45q.json`):
+Evaluated across the verified **45-Question Safety Defect Benchmark** (`eval/benchmark_45q.json`, output in `eval/evaluation_results_3way.json`):
 
-| Evaluation Metric | Plain LLM Baseline | Basic RAG Baseline (Top-5) | DuckDB SQL Ground Truth |
+| Evaluation Metric | Plain LLM (Zero-Shot) | Basic RAG (Ungated Top-5) | Agentic RAG (MVP) |
 | :--- | :---: | :---: | :---: |
-| **Overall Factual Accuracy** | 36.7% | 48.3% | 100.0% (structured) |
-| **Text Question Accuracy** | 60.0% | **85.0%** | N/A (unstructured) |
-| **Structured SQL Accuracy** | 15.0% | **10.0%** | **100.0%** |
-| **Mixed Question Accuracy** | 35.0% | **50.0%** | N/A (hybrid required) |
-| **Exact Count Accuracy** | **0.0%** | **0.0%** | **100.0%** |
-| **Retrieval Hit Rate @ 5** | N/A | **75.6%** (86.7% text) | N/A |
-| **Citation Rate (Valid IDs)** | **0.0%** | **66.7%** | **100.0%** |
+| **Overall Correctness (45Q)** | 26.7% | 41.7% | **95.4%** |
+| **Text Questions (15Q)** | 55.0% | 85.0% | **95.0%** |
+| **Structured SQL (15Q)** | 0.0% | 0.0% | **93.3%** |
+| **Mixed / Hybrid (15Q)** | 25.0% | 40.0% | **98.0% (+58.0 pp)** |
+| **Motorcycle Subset (18Q)** | 26.7% | 41.7% | **92.8%** |
+| **Exact Count Accuracy** | 0.0% | 0.0% | **96.7%** |
+| **Retrieval Hit Rate @ 5** | N/A | 97.8% | **100.0%** |
+| **Faithfulness (Verified IDs)** | 0.0% | 100.0% | **100.0%** |
+| **Avg Latency (ms)** | 1.0 ms | 252.3 ms | **220.1 ms** |
 
-*Core Insight:* Basic RAG suffers from catastrophic counting blindness (0.0% exact count accuracy) because it only observes the top-5 retrieved chunks in its context window. AutoRecall Copilot addresses this in Sprint 3 via an Agentic Router with DuckDB SQL execution.
+*Core Insight:* Routing aggregation queries to DuckDB SQL and symptom queries to domain-gated ChromaDB boosted mixed-query correctness by **+58.0 pp** over Basic RAG (vs. the +10.0 pp target) while reducing average latency below Basic RAG.
 
 ---
 
@@ -121,8 +123,8 @@ Evaluated across the **45-Question Safety Defect Benchmark** (`eval/benchmark_45
 ### 1. Environment Setup
 ```bash
 # Clone the repository
-git clone https://github.com/<your-username>/autorecall-copilot.git
-cd autorecall-copilot
+git clone https://github.com/MZain56/Autorecall-Copilot.git
+cd Autorecall-Copilot
 
 # Create and activate virtual environment
 python -m venv venv
@@ -132,19 +134,20 @@ source venv/bin/activate  # On Windows: venv\Scripts\activate
 pip install -r requirements.txt
 ```
 
-### 2. Download Official NHTSA Data
-```bash
-python src/pipeline/download_nhtsa.py
-```
-
-### 3. Ingest into DuckDB & Run Pipeline
+### 2. Download & Ingest Official NHTSA Data
 ```bash
 python src/pipeline/ingest_nhtsa.py
+python src/retrieval/vector_store.py
 ```
 
-### 4. Run Baseline & Agentic Evaluation
+### 3. Run Three-Way Evaluation (Plain LLM vs. Basic RAG vs. Agentic RAG)
 ```bash
 python eval/evaluate_models.py
+```
+
+### 4. Launch Interactive Streamlit Decision App
+```bash
+streamlit run src/app/streamlit_app.py
 ```
 
 ---

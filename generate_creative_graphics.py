@@ -318,15 +318,115 @@ def create_creative_post_2():
     print(f"Created creative Graphic 2 at: {out_path}")
     return out_path
 
+# ==============================================================================
+# CREATIVE GRAPHIC 3: SPRINT 3 (3-WAY EVALUATION: 95.4% AGENTIC RAG MVP)
+# ==============================================================================
+def create_creative_post_3():
+    fig = plt.figure(figsize=(16, 9), dpi=220, facecolor='#090d16')
+    gs = fig.add_gridspec(2, 3, height_ratios=[0.44, 1.16], width_ratios=[1, 1, 1],
+                          left=0.04, right=0.96, top=0.84, bottom=0.05, wspace=0.12, hspace=0.22)
+
+    ax_head = fig.add_axes([0.04, 0.86, 0.92, 0.12], facecolor='none')
+    ax_head.axis('off')
+
+    draw_badge(ax_head, 0.0, 0.70, 0.30, 0.25, "THREE-WAY EVALUATION • 45 VERIFIED NHTSA QUERIES",
+               "#064e3b", "#10b981", "#6ee7b7", fontsize=8.5)
+    ax_head.text(0.0, 0.55, "AutoRecall Copilot | Agentic SQL Routing Hits 95.4% Overall Accuracy",
+                 fontsize=21, weight='bold', color='#f8fafc', va='top')
+    ax_head.text(0.0, 0.12, "Comparing Plain LLM, Basic RAG (Ungated Top-5), and Agentic RAG MVP across 1,006,636 complaints & 209k recalls.",
+                 fontsize=11.5, color='#94a3b8', va='top')
+
+    # Top 3 KPI Cards
+    kpi_specs = [
+        ("OVERALL CORRECTNESS", "95.4%", "Up from 41.7% (Basic RAG) & 26.7% (Plain LLM).", "#10b981", "#064e3b", "#6ee7b7", "#34d399"),
+        ("MIXED-QUERY GAIN", "+58.0 pp", "98.0% Agentic vs 40.0% Basic RAG (target >= +10 pp).", "#38bdf8", "#083344", "#a5f3fc", "#38bdf8"),
+        ("EXACT COUNT & LATENCY", "96.7% | 220 ms", "0.0% -> 96.7% count accuracy; skips encoding on SQL.", "#f59e0b", "#451a03", "#fde68a", "#fbbf24"),
+    ]
+    for col_idx, (badge_txt, big_val, sub_txt, edge_c, badge_bg, badge_fg, val_c) in enumerate(kpi_specs):
+        ax_k = fig.add_subplot(gs[0, col_idx])
+        ax_k.set_facecolor('#111827')
+        ax_k.axis('off')
+        box = patches.FancyBboxPatch((0, 0), 1, 1, boxstyle="round,pad=0.015,rounding_size=0.03",
+                                     linewidth=1.1, edgecolor=edge_c, facecolor='#111827', transform=ax_k.transAxes)
+        ax_k.add_patch(box)
+        draw_badge(ax_k, 0.06, 0.70, 0.56, 0.20, badge_txt, badge_bg, edge_c, badge_fg, fontsize=7.5)
+        ax_k.text(0.06, 0.57, big_val, fontsize=21, weight='bold', color=val_c, va='top', transform=ax_k.transAxes)
+        ax_k.text(0.06, 0.21, sub_txt, fontsize=8.0, color='#cbd5e1', va='top', transform=ax_k.transAxes)
+
+    # Bottom Left: 3-Way Grouped Bar Chart
+    ax_c = fig.add_subplot(gs[1, :2])
+    ax_c.set_facecolor('#111827')
+    for spine in ax_c.spines.values():
+        spine.set_color('#374151')
+
+    cats = ['Text (15Q)', 'SQL Counts (15Q)', 'Mixed (15Q)', 'Motorcycles (18Q)', 'Overall (45Q)']
+    plain_v = [55.0, 0.0, 25.0, 26.7, 26.7]
+    basic_v = [85.0, 0.0, 40.0, 41.7, 41.7]
+    agent_v = [95.0, 93.3, 98.0, 92.8, 95.4]
+
+    x = np.arange(len(cats))
+    w = 0.25
+    b1 = ax_c.bar(x - w, plain_v, w, label='Plain LLM (Zero-Shot)', color='#f87171', edgecolor='#ef4444')
+    b2 = ax_c.bar(x, basic_v, w, label='Basic RAG (Top-5 Ungated)', color='#38bdf8', edgecolor='#0284c7')
+    b3 = ax_c.bar(x + w, agent_v, w, label='Agentic RAG (AutoRecall MVP)', color='#34d399', edgecolor='#059669')
+
+    ax_c.set_ylabel('Correctness Score (%)', color='#f8fafc', fontsize=10, weight='bold')
+    ax_c.set_title('THREE-WAY BENCHMARK ACROSS ALL 45 VERIFIED QUESTIONS', color='#34d399', fontsize=11, weight='bold', pad=12)
+    ax_c.set_xticks(x)
+    ax_c.set_xticklabels(cats, color='#e2e8f0', fontsize=9)
+    ax_c.set_ylim(0, 114)
+    ax_c.grid(axis='y', color='#1f2937', linestyle='--', linewidth=0.8)
+    ax_c.tick_params(axis='y', colors='#94a3b8')
+    ax_c.legend(facecolor='#0b0f19', edgecolor='#374151', labelcolor='#e2e8f0', loc='upper left', ncol=3, fontsize=8)
+
+    for bars, txt_c in [(b1, '#fca5a5'), (b2, '#7dd3fc'), (b3, '#6ee7b7')]:
+        for rect in bars:
+            h = rect.get_height()
+            ax_c.annotate(f'{h:.1f}%', xy=(rect.get_x() + rect.get_width() / 2, h),
+                          xytext=(0, 2), textcoords="offset points", ha='center', va='bottom',
+                          color=txt_c, fontsize=7.8, weight='bold')
+
+    # Bottom Right: First-Run Error Analysis Card
+    ax_r = fig.add_subplot(gs[1, 2])
+    ax_r.set_facecolor('#111827')
+    ax_r.axis('off')
+    card_r = patches.FancyBboxPatch((0, 0), 1, 1, boxstyle="round,pad=0.015,rounding_size=0.025",
+                                    linewidth=1.2, edgecolor='#f59e0b', facecolor='#111827', transform=ax_r.transAxes)
+    ax_r.add_patch(card_r)
+
+    draw_badge(ax_r, 0.05, 0.88, 0.68, 0.08, "BUGS CAUGHT IN REAL EVALUATION",
+               "#451a03", "#f59e0b", "#fde68a", fontsize=8)
+
+    err_txt = (
+        "1. Vector Category Filter Drift:\n"
+        "• Caught 'car' vs 'passenger_car' mismatch.\n"
+        "• Rebuilt ChromaDB to 10,960 real narratives.\n\n"
+        "2. Compound-Count Synthesis Drop (Q30):\n"
+        "• SQL returned 285 complaints & 18 recalls.\n"
+        "• Template missed 'AND DISTINCT RECALL'.\n\n"
+        "3. Recall Recency Truncation (Q38/Q40):\n"
+        "• ORDER BY CAMPNO DESC LIMIT 8 pushed\n"
+        "  20V332000 & 15V568000 behind 2025 rows.\n"
+        "• Sprint 4 fixes these + adds pytest suite."
+    )
+    ax_r.text(0.06, 0.78, err_txt, fontsize=8.4, color='#cbd5e1', linespacing=1.32, va='top', transform=ax_r.transAxes)
+
+    out_path = os.path.join(ASSETS_DIR, 'linkedin_post_3_graphic.png')
+    plt.savefig(out_path, dpi=220, bbox_inches='tight', facecolor=fig.get_facecolor())
+    plt.close()
+    print(f"Created creative Graphic 3 at: {out_path}")
+    return out_path
+
 if __name__ == "__main__":
     p1 = create_creative_post_1()
     p2 = create_creative_post_2()
-    
-    # Overwrite on Desktop
+    p3 = create_creative_post_3()
+
     shutil.copy2(p1, os.path.join(DESKTOP_DIR, 'LinkedIn_Post_1_Graphic.png'))
     shutil.copy2(p2, os.path.join(DESKTOP_DIR, 'LinkedIn_Post_2_Graphic.png'))
-    
-    # Overwrite in Artifact directory
+    shutil.copy2(p3, os.path.join(DESKTOP_DIR, 'LinkedIn_Post_3_Graphic.png'))
+
     shutil.copy2(p1, os.path.join(ARTIFACT_DIR, 'LinkedIn_Post_1_Graphic.png'))
     shutil.copy2(p2, os.path.join(ARTIFACT_DIR, 'LinkedIn_Post_2_Graphic.png'))
-    print("Successfully generated and synchronized new creative graphics!")
+    shutil.copy2(p3, os.path.join(ARTIFACT_DIR, 'LinkedIn_Post_3_Graphic.png'))
+    print("Successfully generated and synchronized all 3 creative graphics!")
