@@ -1,23 +1,25 @@
-# LinkedIn Post 4 (Short Practitioner Caption — Release v1.0)
+# LinkedIn Post 4 (Eye-Catching Copy — Release v1.0)
 **Attachment:** Upload `LinkedIn_Post_4_Carousel.pdf` (via LinkedIn **"Add a document"** button) — synced to Desktop, `Sem 3`, and `assets/`
 
 ---
 
-### Copy-Paste Post Body (~850 characters):
+### Copy-Paste Post Body (Ready for LinkedIn — No Markdown Symbols):
 
-Fixing 3 silent SQL bugs pushed my automotive safety assistant from 95.4% to 98.3%—and hit 100.0% on all 30 quantitative and hybrid test queries.
+ORDER BY newest silently broke my RAG pipeline on 1,006,636 safety records.
 
-Before shipping AutoRecall Copilot v1.0 over 1,006,636 NHTSA complaints and 209,408 recall entries, auditing sub-100% answers exposed 3 bugs no static test would have caught:
+Fixing that—plus two small SQL bugs—pushed AutoRecall Copilot from 95.4% to 100.0% on all 30 counting and hybrid queries.
 
-• A phrase-matching check dropped a valid DuckDB recall count from the final reply.
-• Sorting recalls newest-first (`CAMPNO DESC`) buried major 2015–2020 campaigns behind 2025 filings.
-• Filtering strictly on vehicle model year missed recalls announced *during* that window for older model years.
+Most evaluation runs stop once the headline number looks high. Auditing the last 4.6% exposed 3 real-world traps before shipping v1.0:
 
-Replacing `LIMIT 8` sorting with component, keyword, and dual-year overlap scoring solved all 3 without hardcoding a single test ID—and 8 automated `pytest` guardrails now keep it locked in.
+1️⃣ Dropped output: DuckDB computed the right recall count (18), then a rigid phrase check omitted it (0% → 100%).
+2️⃣ Recency bias: Sorting recalls newest-first buried landmark 2015–2020 F-150 recalls behind 2025 filings (85% → 100%).
+3️⃣ Date-column quirk: Filtering strictly on vehicle model year erased recalls announced during that window for older Hyundai models (85% → 100%).
 
-Full benchmark and root-cause breakdown in the slides below 👇
+Replacing recency sorting with component, keyword, and dual-year scoring fixed all 3 with zero hardcoded IDs—locked in by 8 pytest guardrails at 233 ms average latency.
 
-What is the sneakiest SQL sorting or date-column quirk you caught right before release?
+Swipe through the 4 slides below for the benchmark & fixes 👇
+
+What's the sneakiest sorting or date bug you caught right before shipping?
 
 #MachineLearning #AgenticRAG #DuckDB #DataEngineering #SoftwareTesting
 
@@ -25,4 +27,4 @@ What is the sneakiest SQL sorting or date-column quirk you caught right before r
 
 ### Paste This Immediately as the First Comment:
 
-Full release (relevance-ranked recall SQL, `tests/test_agent_router.py`, 45-question benchmark, and Streamlit app) is open on GitHub: https://github.com/MZain56/Autorecall-Copilot
+Full v1.0 release (relevance-ranked recall SQL, tests/test_agent_router.py, 45-question NHTSA benchmark, and Streamlit app) is open on GitHub: https://github.com/MZain56/Autorecall-Copilot
