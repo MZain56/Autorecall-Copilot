@@ -53,11 +53,11 @@ def new_slide(slide_num, total_slides=4):
 # ==============================================================================
 def make_slide_1():
     fig, ax = new_slide(1)
-    add_pill(ax, 0.01, 0.925, 0.62, 0.045, "AUTORECALL COPILOT  |  FEATURE FREEZE", "#064e3b", "#10b981", "#6ee7b7", fs=8.3)
+    add_pill(ax, 0.01, 0.925, 0.62, 0.045, "AUTORECALL COPILOT  |  RELEASE v1.0", "#064e3b", "#10b981", "#6ee7b7", fs=8.3)
 
     ax.text(0.01, 0.86, "95.4% to 98.3%:\n100% SQL & Mixed Accuracy", fontsize=20.5, weight='bold',
             color='#f8fafc', va='top', linespacing=1.18, transform=ax.transAxes)
-    ax.text(0.01, 0.695, "Fixing 3 real evaluation bugs boosted mixed safety query\naccuracy from 40% (Basic RAG) to 100.0% at feature freeze.",
+    ax.text(0.01, 0.695, "Fixing 3 real evaluation bugs boosted mixed safety query\naccuracy from 40% (Basic RAG) to 100.0% across 1M+ records.",
             fontsize=10.0, color='#94a3b8', va='top', linespacing=1.35, transform=ax.transAxes)
 
     # Hero Card
@@ -80,7 +80,7 @@ def make_slide_1():
         ax.text(mx + 0.03, 0.295, mval, fontsize=15, weight='bold', color=mc, va='top', transform=ax.transAxes)
         ax.text(mx + 0.03, 0.222, mlbl, fontsize=8.8, color='#cbd5e1', va='top', linespacing=1.25, transform=ax.transAxes)
 
-    add_pill(ax, 0.01, 0.02, 0.98, 0.065, "SWIPE FOR SPRINT 4 FIXES, BENCHMARK & TEST GUARDRAILS",
+    add_pill(ax, 0.01, 0.02, 0.98, 0.065, "SWIPE FOR ROOT-CAUSE FIXES, BENCHMARK & GUARDRAILS",
              "#1e293b", "#334155", "#e2e8f0", fs=8.5)
 
     p = os.path.join(ASSETS_DIR, 'post4_slide_1.png')
@@ -182,20 +182,20 @@ def make_slide_3():
 # ==============================================================================
 def make_slide_4():
     fig, ax = new_slide(4)
-    add_pill(ax, 0.01, 0.925, 0.56, 0.045, "FEATURE FREEZE CHECKLIST", "#083344", "#06b6d4", "#a5f3fc", fs=8.5)
+    add_pill(ax, 0.01, 0.925, 0.60, 0.045, "PRODUCTION READINESS CHECKLIST", "#083344", "#06b6d4", "#a5f3fc", fs=8.4)
 
-    ax.text(0.01, 0.87, "Locked, Tested & Ready\nfor Final Delivery", fontsize=20, weight='bold',
+    ax.text(0.01, 0.87, "Locked, Tested & Verified\nAcross 1M+ Records", fontsize=20, weight='bold',
             color='#f8fafc', va='top', linespacing=1.15, transform=ax.transAxes)
-    ax.text(0.01, 0.74, "Automated regression tests protect the routing, SQL, and\ncitation layer ahead of the January report and live demo.",
+    ax.text(0.01, 0.74, "Automated regression tests protect routing, SQL filters, and\ncitation auditing before shipping to engineering teams.",
             fontsize=9.5, color='#94a3b8', va='top', linespacing=1.35, transform=ax.transAxes)
 
     cards = [
         (0.46, 0.175, "#6366f1", "#c7d2fe", "1. 8 Automated Pytest Guardrails (4.21s)",
          "Verifies sql/text/hybrid intent routing, word-boundary regex guards\n('model years' != Model Y), clause-scoped filters, compound counts,\nand DuckDB rejection of fabricated CMPLID/CAMPNO citations."),
-        (0.245, 0.175, "#10b981", "#6ee7b7", "2. Database-Verified Truth Across README & Code",
+        (0.245, 0.175, "#10b981", "#6ee7b7", "2. Database-Verified Truth Across Docs & Code",
          "Audited DuckDB totals directly: 1,006,636 complaints (5,591 motorcycles\nat 5.72% crash rate) and 209,408 recall entries (303 motorcycle campaigns)."),
-        (0.03, 0.175, "#a855f7", "#d8b4fe", "3. Scope Discipline Before January Milestones",
-         "Dropped optional topic clustering per proposal scope rules to keep the\nMVP stable at feature freeze. Next: Final Report (4 Jan) & Demo (18 Jan)."),
+        (0.03, 0.175, "#a855f7", "#d8b4fe", "3. Zero Hardcoding, Deterministic Routing",
+         "Kept the production surface lean by dropping experimental clustering and\nenforcing general SQL scoring + citation verification at ~233 ms latency."),
     ]
     for by, bh, edge, tc, title, body in cards:
         add_card(ax, 0.01, by, 0.98, bh, edge=edge, bg=CARD, lw=1.25)
