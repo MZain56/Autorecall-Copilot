@@ -264,30 +264,55 @@ def sql_query_tool(question: str, entities: dict) -> dict:
 
             q_up = question.upper()
             kw_map = [
-                ('BRAKE', 'BRAK'), ('CLUTCH', 'CLUTCH'), ('FUEL', 'FUEL'),
-                ('SUSPENSION', 'SUSPENSION'), ('BATTERY', 'BATTERY'), ('ENGINE', 'ENGINE'),
-                ('SIDE STAND', 'SIDE STAND'), ('SWITCH', 'SWITCH'), ('WIRING', 'WIRING'),
-                ('HARNESS', 'HARNESS'), ('STEERING', 'STEER'), ('TRACK BAR', 'TRACK BAR'),
-                ('WINDSHIELD', 'WINDSHIELD')
+                ('BRAKE', 'BRAK'), ('MASTER CYLINDER', 'MASTER CYLINDER'), ('CLUTCH', 'CLUTCH'),
+                ('FUEL', 'FUEL'), ('SUSPENSION', 'SUSPENSION'), ('BATTERY', 'BATTERY'),
+                ('ENGINE', 'ENGINE'), ('CONNECTING ROD', 'CONNECTING ROD'), ('SIDE STAND', 'SIDE STAND'),
+                ('SWITCH', 'SWITCH'), ('WIRING', 'WIRING'), ('HARNESS', 'HARNESS'),
+                ('STEERING', 'STEER'), ('TRACK BAR', 'TRACK BAR'), ('WINDSHIELD', 'WINDSHIELD'),
+                ('COLLISION', 'COLLISION'), ('PHANTOM', 'PHANTOM')
             ]
             matched_kws = [sql_kw for txt_kw, sql_kw in kw_map if txt_kw in q_up]
             comp_kw_filter = ""
+            comp_expr = "0"
+            kw_expr = "0"
             if matched_kws:
                 or_desc = " OR ".join([f"upper(DESC_DEFECT) LIKE '%{k}%'" for k in matched_kws])
                 comp_kw_filter = (" AND " if rcl_where_sql else " WHERE ") + f"({or_desc})"
+                comp_expr = "CASE WHEN " + " OR ".join([f"upper(COMPNAME) LIKE '%{k}%'" for k in matched_kws]) + " THEN 3 ELSE 0 END"
+                kw_expr = " + ".join([f"(CASE WHEN upper(DESC_DEFECT) LIKE '%{k}%' THEN 2 ELSE 0 END)" for k in matched_kws])
+
+            ys, ye = entities.get("year_start"), entities.get("year_end")
+            yr_expr = "0"
+            if ys and ye:
+                yr_expr = (
+                    f"CASE WHEN (try_cast(YEARTXT AS INT) BETWEEN {ys} AND {ye}) "
+                    f"OR (try_cast(substr(RCDATE, 1, 4) AS INT) BETWEEN {ys} AND {ye}) THEN 4 ELSE 0 END"
+                )
 
             q_rcls = f"""
-                SELECT DISTINCT CAMPNO, MODELTXT, RCDATE, substr(DESC_DEFECT, 1, 260)
+                SELECT CAMPNO,
+                       ANY_VALUE(MODELTXT) AS MODELTXT,
+                       ANY_VALUE(RCDATE) AS RCDATE,
+                       substr(ANY_VALUE(DESC_DEFECT), 1, 260) AS DESC_DEFECT,
+                       MAX(({comp_expr}) + ({kw_expr}) + ({yr_expr})) AS rel_score,
+                       COUNT(*) AS scope_rows
                 FROM recalls_clean{rcl_where_sql}{comp_kw_filter}
-                ORDER BY CAMPNO DESC
+                GROUP BY CAMPNO
+                ORDER BY rel_score DESC, scope_rows DESC, CAMPNO DESC
                 LIMIT 8
             """
             rcls = con.execute(q_rcls).fetchall()
             if not rcls and comp_kw_filter:
                 q_rcls_fb = f"""
-                    SELECT DISTINCT CAMPNO, MODELTXT, RCDATE, substr(DESC_DEFECT, 1, 260)
+                    SELECT CAMPNO,
+                           ANY_VALUE(MODELTXT) AS MODELTXT,
+                           ANY_VALUE(RCDATE) AS RCDATE,
+                           substr(ANY_VALUE(DESC_DEFECT), 1, 260) AS DESC_DEFECT,
+                           MAX({yr_expr}) AS rel_score,
+                           COUNT(*) AS scope_rows
                     FROM recalls_clean{rcl_where_sql}
-                    ORDER BY CAMPNO DESC
+                    GROUP BY CAMPNO
+                    ORDER BY rel_score DESC, scope_rows DESC, CAMPNO DESC
                     LIMIT 8
                 """
                 rcls = con.execute(q_rcls_fb).fetchall()
@@ -407,16 +432,20 @@ def _synthesize_grounded_answer(question: str, route: str, entities: dict, sql_r
         rcl_cnt = outputs.get("recall_campaign_count")
         make_lbl = entities.get("make") or "matching vehicles"
 
-        if "DISTINCT SAFETY RECALL" in question.upper() or ("HOW MANY" in question.upper() and "RECALL" in question.upper() and "COMPLAINT" not in question.upper()):
+        q_up = question.upper()
+        if "DISTINCT SAFETY RECALL" in q_up or ("HOW MANY" in q_up and "RECALL" in q_up and "COMPLAINT" not in q_up):
             parts.append(f"DuckDB SQL verified {rcl_cnt:,} distinct NHTSA recall campaigns for {make_lbl}.")
-        elif "AND HOW MANY" in question.upper() and "RECALL" in question.upper():
-            parts.append(f"DuckDB SQL verified {cnt:,} consumer complaints and {rcl_cnt:,} distinct recall campaigns for {make_lbl}.")
+        elif entities.get("wants_recalls") and rcl_cnt is not None and cnt is not None:
+            parts.append(
+                f"DuckDB SQL verified {cnt:,} matching consumer complaints (including {crash_cnt:,} reported crashes) "
+                f"and {rcl_cnt:,} distinct recall campaigns for {make_lbl}."
+            )
         else:
             parts.append(f"DuckDB SQL verified {cnt:,} matching complaints for {make_lbl} (including {crash_cnt:,} reported crashes).")
 
         recalls = sql_res.get("recalls", [])
         if recalls and route == "hybrid":
-            rcl_summaries = [f"{r['campno']} ({r['model']}: {r['desc_defect'][:140].strip()}...)" for r in recalls[:3]]
+            rcl_summaries = [f"{r['campno']} ({r['model']}: {r['desc_defect'][:140].strip()}...)" for r in recalls[:5]]
             parts.append("Associated NHTSA Recall Campaigns: " + " | ".join(rcl_summaries))
 
     if route in ("text", "hybrid") and hits:

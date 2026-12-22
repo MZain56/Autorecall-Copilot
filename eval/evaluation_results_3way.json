@@ -42,23 +42,23 @@
       "text_hit_at_5": 100.0,
       "faithfulness": 100.0,
       "citation_rate": 100.0,
-      "avg_latency_ms": 252.3
+      "avg_latency_ms": 260.3
     },
     "agentic_rag": {
-      "overall_correctness": 95.4,
+      "overall_correctness": 98.3,
       "text_correctness": 95.0,
-      "sql_correctness": 93.3,
-      "mixed_correctness": 98.0,
-      "motorcycle_correctness": 92.8,
-      "passenger_car_correctness": 97.2,
-      "exact_count_accuracy": 96.7,
+      "sql_correctness": 100.0,
+      "mixed_correctness": 100.0,
+      "motorcycle_correctness": 98.3,
+      "passenger_car_correctness": 98.3,
+      "exact_count_accuracy": 100.0,
       "retrieval_hit_at_5": 100.0,
       "text_hit_at_5": 100.0,
       "faithfulness": 100.0,
       "citation_rate": 100.0,
-      "avg_latency_ms": 220.1
+      "avg_latency_ms": 232.7
     },
-    "mixed_gain_over_basic_rag_pp": 58.0,
+    "mixed_gain_over_basic_rag_pp": 60.0,
     "objective_o4_target_met": true
   },
   "evaluations": [
@@ -91,10 +91,10 @@
         ],
         "cited_cmplids": [
           "2094730",
-          "1470557",
+          "2048231",
           "1720717",
-          "1898526",
-          "2048231"
+          "1470557",
+          "1898526"
         ],
         "cited_campnos": [],
         "answer_correctness": 0.85,
@@ -102,18 +102,18 @@
         "hit_at_5": 1.0,
         "faithfulness": 1.0,
         "has_valid_citation": 1.0,
-        "latency_ms": 1026.0
+        "latency_ms": 748.3
       },
       "agentic_rag": {
         "route": "text",
-        "predicted_answer": "Key Symptom Evidence from NHTSA Complaints: [CMPLID 1470557 - BMW R 1200 GS ADVENTURE (2017)]: I HAD LESS THAN 6000 MILES ON MY BMW R1200GS ADVENTURE AND NOTICED THAT I HAD NO REAR BAKE AT ALL WHEN I WAS RIDING OFF ROAD WITH MY \"ENDURO PRO\" MODE ENGAGED. THIS ALLOWS ME TO US... [CMPLID 2094730 - BMW R 1200 GS ADVENTURE (2017)]: It is not clear which rear brake component is failing. It seems to be either the master cylinder or the ABS control module, but nothing seems to be conclusive. The failure alters t... [CMPLID 1626247 - BMW R1150RT (9999)]: THIS MOTORCYCLE HAS LINKED FRONT AND REAR BRAKES.  WHEN YOU HIT THE FRONT BRAKE OR REAR BRAKE, BOTH BRAKE.  WHEN THE ABS UNIT FAILS, YOU LOSE ALL BRAKING POWER AND CANNOT STOP WITH...\n\nVerified NHTSA Citations -> CMPLIDs: 1898526, 2094730, 1470557, 2048231, 1626247.",
+        "predicted_answer": "Key Symptom Evidence from NHTSA Complaints: [CMPLID 1470557 - BMW R 1200 GS ADVENTURE (2017)]: I HAD LESS THAN 6000 MILES ON MY BMW R1200GS ADVENTURE AND NOTICED THAT I HAD NO REAR BAKE AT ALL WHEN I WAS RIDING OFF ROAD WITH MY \"ENDURO PRO\" MODE ENGAGED. THIS ALLOWS ME TO US... [CMPLID 2094730 - BMW R 1200 GS ADVENTURE (2017)]: It is not clear which rear brake component is failing. It seems to be either the master cylinder or the ABS control module, but nothing seems to be conclusive. The failure alters t... [CMPLID 1626247 - BMW R1150RT (9999)]: THIS MOTORCYCLE HAS LINKED FRONT AND REAR BRAKES.  WHEN YOU HIT THE FRONT BRAKE OR REAR BRAKE, BOTH BRAKE.  WHEN THE ABS UNIT FAILS, YOU LOSE ALL BRAKING POWER AND CANNOT STOP WITH...\n\nVerified NHTSA Citations -> CMPLIDs: 2094730, 1470557, 1626247, 2048231, 1898526.",
         "sql_queries": [],
         "cited_cmplids": [
-          "1898526",
           "2094730",
           "1470557",
+          "1626247",
           "2048231",
-          "1626247"
+          "1898526"
         ],
         "cited_campnos": [],
         "answer_correctness": 0.95,
@@ -121,7 +121,7 @@
         "hit_at_5": 1.0,
         "faithfulness": 1.0,
         "has_valid_citation": 1.0,
-        "latency_ms": 291.2
+        "latency_ms": 275.1
       }
     },
     {
@@ -152,11 +152,11 @@
           "1469893"
         ],
         "cited_cmplids": [
+          "1469893",
+          "1770558",
           "1350586",
           "1387182",
-          "1770558",
-          "1479638",
-          "1469893"
+          "1479638"
         ],
         "cited_campnos": [],
         "answer_correctness": 0.85,
@@ -164,17 +164,17 @@
         "hit_at_5": 1.0,
         "faithfulness": 1.0,
         "has_valid_citation": 1.0,
-        "latency_ms": 264.1
+        "latency_ms": 260.8
       },
       "agentic_rag": {
         "route": "text",
-        "predicted_answer": "Key Symptom Evidence from NHTSA Complaints: [CMPLID 1350586 - HARLEY-DAVIDSON FLHTK (2017)]: HYDRAULIC CLUTCH HAS NO ADJUSTMENT AND MY PARTICULAR CLUTCH IS ALL THE WAY AT THE VERY END APPEARS IT MAY EVEN BE SLIPPING SOME LESS THAN 500 MILES ON THE MACHINE AND CLUTCH HAS TO... [CMPLID 1387182 - HARLEY-DAVIDSON FLSS (2017)]: WHILE DRIVING THE VEHICLE THE HYDROLIC CLUTCH BECOMES VERY STIFF.  THIS IS RANDOM, IT MAY WORK CORRECTLY THEN SUDDENLY BECOME INCREASINGLY HARD TO PULL THE CLUTCH LEVER IN.  WHEN T... [CMPLID 1769561 - HARLEY-DAVIDSON FLRT (2016)]: Harley Freewheeler Hydraulic Clutch keeps failing on me and when that happens it won't drive. I don't understand why a lot of Harleys  had a recall for this problem but my 2016 doe...\n\nVerified NHTSA Citations -> CMPLIDs: 1387182, 1350586, 1769561, 1383752, 1770558.",
+        "predicted_answer": "Key Symptom Evidence from NHTSA Complaints: [CMPLID 1350586 - HARLEY-DAVIDSON FLHTK (2017)]: HYDRAULIC CLUTCH HAS NO ADJUSTMENT AND MY PARTICULAR CLUTCH IS ALL THE WAY AT THE VERY END APPEARS IT MAY EVEN BE SLIPPING SOME LESS THAN 500 MILES ON THE MACHINE AND CLUTCH HAS TO... [CMPLID 1387182 - HARLEY-DAVIDSON FLSS (2017)]: WHILE DRIVING THE VEHICLE THE HYDROLIC CLUTCH BECOMES VERY STIFF.  THIS IS RANDOM, IT MAY WORK CORRECTLY THEN SUDDENLY BECOME INCREASINGLY HARD TO PULL THE CLUTCH LEVER IN.  WHEN T... [CMPLID 1769561 - HARLEY-DAVIDSON FLRT (2016)]: Harley Freewheeler Hydraulic Clutch keeps failing on me and when that happens it won't drive. I don't understand why a lot of Harleys  had a recall for this problem but my 2016 doe...\n\nVerified NHTSA Citations -> CMPLIDs: 1350586, 1387182, 1383752, 1769561, 1770558.",
         "sql_queries": [],
         "cited_cmplids": [
-          "1387182",
           "1350586",
-          "1769561",
+          "1387182",
           "1383752",
+          "1769561",
           "1770558"
         ],
         "cited_campnos": [],
@@ -183,7 +183,7 @@
         "hit_at_5": 1.0,
         "faithfulness": 1.0,
         "has_valid_citation": 1.0,
-        "latency_ms": 315.2
+        "latency_ms": 308.5
       }
     },
     {
@@ -214,11 +214,11 @@
           "1714209"
         ],
         "cited_cmplids": [
-          "1417578",
-          "1481239",
-          "1979010",
+          "1714209",
           "2072902",
-          "1714209"
+          "1979010",
+          "1417578",
+          "1481239"
         ],
         "cited_campnos": [],
         "answer_correctness": 0.85,
@@ -226,18 +226,18 @@
         "hit_at_5": 1.0,
         "faithfulness": 1.0,
         "has_valid_citation": 1.0,
-        "latency_ms": 265.9
+        "latency_ms": 271.9
       },
       "agentic_rag": {
         "route": "text",
-        "predicted_answer": "Key Symptom Evidence from NHTSA Complaints: [CMPLID 1417578 - DUCATI 1299 PANIGALE (2017)]: 2017 DUCATI 1299. CONSUMER WRITES IN REGARDS TO STALLING ISSUES WITH MOTORCYCLE. *LD    THE CONSUMER STATED SHORTLY AFTER PURCHASING THE MOTORCYCLE, IT BEGAN STALLING. IT STALLED U... [CMPLID 1481239 - DUCATI PANIGALE V4 (2018)]: THIS NEW BIKE IS CUTTING OFF AND ON THE FUEL  LEADING TO ONE BUCKING MOTORCYCLE THAT COULD CAUSE SERIOUS PROBLEMS OR DEATH  VERY BAD ON DECELERATION. NOT ON ACCELERATION   EXTREME ... [CMPLID 1979010 - DUCATI PANIGALE V4 (2023)]: The fuel tank of my Ducati V4 get very hot and the fuel inside start boiling, i discovered the issue when the motorcycle was stored in my garage after a ride, some noise was coming...\n\nVerified NHTSA Citations -> CMPLIDs: 1714209, 1979010, 1417578, 1481239, 2072902.",
+        "predicted_answer": "Key Symptom Evidence from NHTSA Complaints: [CMPLID 1417578 - DUCATI 1299 PANIGALE (2017)]: 2017 DUCATI 1299. CONSUMER WRITES IN REGARDS TO STALLING ISSUES WITH MOTORCYCLE. *LD    THE CONSUMER STATED SHORTLY AFTER PURCHASING THE MOTORCYCLE, IT BEGAN STALLING. IT STALLED U... [CMPLID 1481239 - DUCATI PANIGALE V4 (2018)]: THIS NEW BIKE IS CUTTING OFF AND ON THE FUEL  LEADING TO ONE BUCKING MOTORCYCLE THAT COULD CAUSE SERIOUS PROBLEMS OR DEATH  VERY BAD ON DECELERATION. NOT ON ACCELERATION   EXTREME ... [CMPLID 1979010 - DUCATI PANIGALE V4 (2023)]: The fuel tank of my Ducati V4 get very hot and the fuel inside start boiling, i discovered the issue when the motorcycle was stored in my garage after a ride, some noise was coming...\n\nVerified NHTSA Citations -> CMPLIDs: 2072902, 1417578, 1481239, 1714209, 1979010.",
         "sql_queries": [],
         "cited_cmplids": [
-          "1714209",
-          "1979010",
+          "2072902",
           "1417578",
           "1481239",
-          "2072902"
+          "1714209",
+          "1979010"
         ],
         "cited_campnos": [],
         "answer_correctness": 0.95,
@@ -245,7 +245,7 @@
         "hit_at_5": 1.0,
         "faithfulness": 1.0,
         "has_valid_citation": 1.0,
-        "latency_ms": 277.1
+        "latency_ms": 274.1
       }
     },
     {
@@ -277,10 +277,10 @@
         ],
         "cited_cmplids": [
           "1592747",
-          "1388044",
-          "2036609",
+          "2036610",
           "1775643",
-          "2036610"
+          "2036609",
+          "1388044"
         ],
         "cited_campnos": [],
         "answer_correctness": 0.85,
@@ -288,18 +288,18 @@
         "hit_at_5": 1.0,
         "faithfulness": 1.0,
         "has_valid_citation": 1.0,
-        "latency_ms": 262.9
+        "latency_ms": 263.8
       },
       "agentic_rag": {
         "route": "text",
-        "predicted_answer": "Key Symptom Evidence from NHTSA Complaints: [CMPLID 1775643 - KTM 890 ADVENTURE R (2021)]: PLEASE NOTE: NHTSA website data base vehicle model for VIN listed is INCORRECT.  Model subject of this complaint is 2021 KTM 890R Adventure.  When cold, first start of day,  subjec... [CMPLID 2036610 - KTM 790 ADVENTURE R (2023)]: The motorcycle is just over 1 year old. Has less than 1300 miles on it.  The bike does not start, the manufacture is not helping the dealership work on the problem. The motorcycle ... [CMPLID 2104173 - KTM 690 ENDURO R (2021)]: - Motorcycle gas tank developed a leak near where it bolts onto the frame while riding. KTM dealership did an inspection while they had bike from Aug 24 2024- April 3 2025. KTM det...\n\nVerified NHTSA Citations -> CMPLIDs: 2104173, 1679041, 2036610, 1775643, 1924267.",
+        "predicted_answer": "Key Symptom Evidence from NHTSA Complaints: [CMPLID 1775643 - KTM 890 ADVENTURE R (2021)]: PLEASE NOTE: NHTSA website data base vehicle model for VIN listed is INCORRECT.  Model subject of this complaint is 2021 KTM 890R Adventure.  When cold, first start of day,  subjec... [CMPLID 2036610 - KTM 790 ADVENTURE R (2023)]: The motorcycle is just over 1 year old. Has less than 1300 miles on it.  The bike does not start, the manufacture is not helping the dealership work on the problem. The motorcycle ... [CMPLID 2104173 - KTM 690 ENDURO R (2021)]: - Motorcycle gas tank developed a leak near where it bolts onto the frame while riding. KTM dealership did an inspection while they had bike from Aug 24 2024- April 3 2025. KTM det...\n\nVerified NHTSA Citations -> CMPLIDs: 1924267, 1775643, 2104173, 2036610, 1679041.",
         "sql_queries": [],
         "cited_cmplids": [
-          "2104173",
-          "1679041",
-          "2036610",
+          "1924267",
           "1775643",
-          "1924267"
+          "2104173",
+          "2036610",
+          "1679041"
         ],
         "cited_campnos": [],
         "answer_correctness": 0.95,
@@ -307,7 +307,7 @@
         "hit_at_5": 1.0,
         "faithfulness": 1.0,
         "has_valid_citation": 1.0,
-        "latency_ms": 294.1
+        "latency_ms": 285.0
       }
     },
     {
@@ -338,11 +338,11 @@
           "2073877"
         ],
         "cited_cmplids": [
-          "1668233",
+          "2143901",
+          "1670486",
           "1707444",
           "2073877",
-          "2143901",
-          "1670486"
+          "1668233"
         ],
         "cited_campnos": [],
         "answer_correctness": 0.85,
@@ -350,18 +350,18 @@
         "hit_at_5": 1.0,
         "faithfulness": 1.0,
         "has_valid_citation": 1.0,
-        "latency_ms": 245.0
+        "latency_ms": 274.9
       },
       "agentic_rag": {
         "route": "text",
-        "predicted_answer": "Key Symptom Evidence from NHTSA Complaints: [CMPLID 2143901 - HONDA CRF1100 AFRICA TWIN (2022)]: I have completed the ecu update recall, I believe kr1, it has not been updated in the records yet.   Independent of that there is an issue with the fueling system of my motorcycle.... [CMPLID 1670486 - HONDA CRF1100 AFRICA TWIN (2020)]: WHILE RIDING ON HIGHWAY AT HIGHWAY SPEED, MOTORCYCLE SUDDENLY CUT POWER AND BEGAN STUTTERING. WOULD NO LONGER MAINTAIN SPEED AND WAS BOGGING DOWN, EVENTUALLY STOPPING COMPLETELY. S... [CMPLID 1688457 - HONDA CRF1100 AFRICA TWIN (2020)]: IMPROPER FUEL TANK WELDS PLUGGED THE FUEL FILTER WITH DEBRIS.  DISCOVERED THE ZINC FLAKES UPON INSPECTION OF THE FUEL TANK. 425 MILES ON THE MOTORCYCLE AND LESS THAN 10 GALLONS OF ...\n\nVerified NHTSA Citations -> CMPLIDs: 1688457, 1668233, 1670486, 2143901, 1707444.",
+        "predicted_answer": "Key Symptom Evidence from NHTSA Complaints: [CMPLID 2143901 - HONDA CRF1100 AFRICA TWIN (2022)]: I have completed the ecu update recall, I believe kr1, it has not been updated in the records yet.   Independent of that there is an issue with the fueling system of my motorcycle.... [CMPLID 1670486 - HONDA CRF1100 AFRICA TWIN (2020)]: WHILE RIDING ON HIGHWAY AT HIGHWAY SPEED, MOTORCYCLE SUDDENLY CUT POWER AND BEGAN STUTTERING. WOULD NO LONGER MAINTAIN SPEED AND WAS BOGGING DOWN, EVENTUALLY STOPPING COMPLETELY. S... [CMPLID 1688457 - HONDA CRF1100 AFRICA TWIN (2020)]: IMPROPER FUEL TANK WELDS PLUGGED THE FUEL FILTER WITH DEBRIS.  DISCOVERED THE ZINC FLAKES UPON INSPECTION OF THE FUEL TANK. 425 MILES ON THE MOTORCYCLE AND LESS THAN 10 GALLONS OF ...\n\nVerified NHTSA Citations -> CMPLIDs: 1668233, 1707444, 2143901, 1670486, 1688457.",
         "sql_queries": [],
         "cited_cmplids": [
-          "1688457",
           "1668233",
-          "1670486",
+          "1707444",
           "2143901",
-          "1707444"
+          "1670486",
+          "1688457"
         ],
         "cited_campnos": [],
         "answer_correctness": 0.95,
@@ -369,7 +369,7 @@
         "hit_at_5": 1.0,
         "faithfulness": 1.0,
         "has_valid_citation": 1.0,
-        "latency_ms": 288.5
+        "latency_ms": 357.0
       }
     },
     {
@@ -400,8 +400,8 @@
           "1276112"
         ],
         "cited_cmplids": [
-          "1276438",
           "1276112",
+          "1276438",
           "1242535",
           "1253928",
           "1245263"
@@ -412,18 +412,18 @@
         "hit_at_5": 1.0,
         "faithfulness": 1.0,
         "has_valid_citation": 1.0,
-        "latency_ms": 230.4
+        "latency_ms": 268.2
       },
       "agentic_rag": {
         "route": "text",
-        "predicted_answer": "Key Symptom Evidence from NHTSA Complaints: [CMPLID 1242535 - YAMAHA YZF-R1 (2015)]: AT THE TIME OF THIS REPORT THERE HAS BEEN NO OFFICIAL RECALL FOR THIS MOTORCYCLE.  I JUST WANTED TO MAKE AWARE THAT MYSELF HAVE BEEN TOLD TO NOR RIDE THIS MOTORCYCLE AS THE SECOND ... [CMPLID 1245263 - YAMAHA YZF-R1 (2015)]: AFTER HEARING RUMORS ABOUT A TRANSMISSION RECALL ON THE 2015 YAMAHA R1 MOTORCYCLES, I RECEIVED MY RECALL LETTER IN THE MAIL. YAMAHA STATES THAT 2ND, 3RD AND 4TH  TRANSMISSION GEARS... [CMPLID 1253928 - YAMAHA YZF-R1 (2015)]: 2015 YAMAHA YZF-R1.  CONSUMER WRITES IN REGARDS TO NOT ENOUGH HAS BEEN DONE TO REMEDY THE TRANSMISSION REPLACEMENT RECALL NOTICE PROBLEMS.  *SMD...\n\nVerified NHTSA Citations -> CMPLIDs: 1245263, 1253928, 1366935, 1242535, 1281508.",
+        "predicted_answer": "Key Symptom Evidence from NHTSA Complaints: [CMPLID 1242535 - YAMAHA YZF-R1 (2015)]: AT THE TIME OF THIS REPORT THERE HAS BEEN NO OFFICIAL RECALL FOR THIS MOTORCYCLE.  I JUST WANTED TO MAKE AWARE THAT MYSELF HAVE BEEN TOLD TO NOR RIDE THIS MOTORCYCLE AS THE SECOND ... [CMPLID 1245263 - YAMAHA YZF-R1 (2015)]: AFTER HEARING RUMORS ABOUT A TRANSMISSION RECALL ON THE 2015 YAMAHA R1 MOTORCYCLES, I RECEIVED MY RECALL LETTER IN THE MAIL. YAMAHA STATES THAT 2ND, 3RD AND 4TH  TRANSMISSION GEARS... [CMPLID 1253928 - YAMAHA YZF-R1 (2015)]: 2015 YAMAHA YZF-R1.  CONSUMER WRITES IN REGARDS TO NOT ENOUGH HAS BEEN DONE TO REMEDY THE TRANSMISSION REPLACEMENT RECALL NOTICE PROBLEMS.  *SMD...\n\nVerified NHTSA Citations -> CMPLIDs: 1281508, 1253928, 1366935, 1242535, 1245263.",
         "sql_queries": [],
         "cited_cmplids": [
-          "1245263",
+          "1281508",
           "1253928",
           "1366935",
           "1242535",
-          "1281508"
+          "1245263"
         ],
         "cited_campnos": [],
         "answer_correctness": 0.95,
@@ -431,7 +431,7 @@
         "hit_at_5": 1.0,
         "faithfulness": 1.0,
         "has_valid_citation": 1.0,
-        "latency_ms": 242.5
+        "latency_ms": 277.4
       }
     },
     {
@@ -463,10 +463,10 @@
         ],
         "cited_cmplids": [
           "2141670",
-          "2135993",
-          "2135995",
           "2160840",
-          "2155387"
+          "2155387",
+          "2135995",
+          "2135993"
         ],
         "cited_campnos": [],
         "answer_correctness": 0.85,
@@ -474,18 +474,18 @@
         "hit_at_5": 1.0,
         "faithfulness": 1.0,
         "has_valid_citation": 1.0,
-        "latency_ms": 228.2
+        "latency_ms": 260.8
       },
       "agentic_rag": {
         "route": "text",
-        "predicted_answer": "Key Symptom Evidence from NHTSA Complaints: [CMPLID 2160840 - TESLA MODEL 3 (2019)]: After 3 prior repairs 2 of which were recalls of the front suspension, control arms. I was driving when me and my 3 children\u2019s life\u2019s were almost taken. While driving on the expres... [CMPLID 2141670 - TESLA MODEL 3 (2018)]: The front upper control arms on my 2018 Tesla Model 3 have failed multiple times, producing loud clunking, popping, and binding noises during steering. The issue has worsened and p... [CMPLID 2135993 - TESLA MODEL 3 (2023)]: During driving, Tesla car spontaneously stated multiple active safety features and regenerative braking were no longer available and stopped working during driving with multiple wa...\n\nVerified NHTSA Citations -> CMPLIDs: 2141670, 2155387, 2135995, 2160840, 2135993.",
+        "predicted_answer": "Key Symptom Evidence from NHTSA Complaints: [CMPLID 2160840 - TESLA MODEL 3 (2019)]: After 3 prior repairs 2 of which were recalls of the front suspension, control arms. I was driving when me and my 3 children\u2019s life\u2019s were almost taken. While driving on the expres... [CMPLID 2141670 - TESLA MODEL 3 (2018)]: The front upper control arms on my 2018 Tesla Model 3 have failed multiple times, producing loud clunking, popping, and binding noises during steering. The issue has worsened and p... [CMPLID 2135993 - TESLA MODEL 3 (2023)]: During driving, Tesla car spontaneously stated multiple active safety features and regenerative braking were no longer available and stopped working during driving with multiple wa...\n\nVerified NHTSA Citations -> CMPLIDs: 2135993, 2160840, 2141670, 2155387, 2135995.",
         "sql_queries": [],
         "cited_cmplids": [
+          "2135993",
+          "2160840",
           "2141670",
           "2155387",
-          "2135995",
-          "2160840",
-          "2135993"
+          "2135995"
         ],
         "cited_campnos": [],
         "answer_correctness": 0.95,
@@ -493,7 +493,7 @@
         "hit_at_5": 1.0,
         "faithfulness": 1.0,
         "has_valid_citation": 1.0,
-        "latency_ms": 401.1
+        "latency_ms": 544.2
       }
     },
     {
@@ -524,11 +524,11 @@
           "2155352"
         ],
         "cited_cmplids": [
-          "2159031",
           "2143495",
-          "2159591",
           "2155352",
-          "2153729"
+          "2159031",
+          "2153729",
+          "2159591"
         ],
         "cited_campnos": [],
         "answer_correctness": 0.85,
@@ -536,18 +536,18 @@
         "hit_at_5": 1.0,
         "faithfulness": 1.0,
         "has_valid_citation": 1.0,
-        "latency_ms": 220.0
+        "latency_ms": 269.3
       },
       "agentic_rag": {
         "route": "text",
-        "predicted_answer": "Key Symptom Evidence from NHTSA Complaints: [CMPLID 2153729 - FORD F-150 (2011)]: The contact owns a 2011 Ford F-150. The contact stated that while driving at various speeds, the vehicle failed to decelerate and come to a complete stop while the brake pedal was ... [CMPLID 2159591 - FORD F-150 (2018)]: Master brake cylinder leaked into brake booster making my brakes not work and almost causing an accident. There is a similar recall on 2018 Ford F150 with eco boost. This appears t... [CMPLID 2159031 - FORD F-150 (2020)]: Vehicle is showing symptoms similar to common reported problems from people who owned Ford F-150 with Eco-boost. Symptoms such as:   Engine had difficulty starting Transmission shi...\n\nVerified NHTSA Citations -> CMPLIDs: 2155352, 2159031, 2159591, 2153729, 2143495.",
+        "predicted_answer": "Key Symptom Evidence from NHTSA Complaints: [CMPLID 2153729 - FORD F-150 (2011)]: The contact owns a 2011 Ford F-150. The contact stated that while driving at various speeds, the vehicle failed to decelerate and come to a complete stop while the brake pedal was ... [CMPLID 2159591 - FORD F-150 (2018)]: Master brake cylinder leaked into brake booster making my brakes not work and almost causing an accident. There is a similar recall on 2018 Ford F150 with eco boost. This appears t... [CMPLID 2159031 - FORD F-150 (2020)]: Vehicle is showing symptoms similar to common reported problems from people who owned Ford F-150 with Eco-boost. Symptoms such as:   Engine had difficulty starting Transmission shi...\n\nVerified NHTSA Citations -> CMPLIDs: 2143495, 2153729, 2159031, 2155352, 2159591.",
         "sql_queries": [],
         "cited_cmplids": [
-          "2155352",
-          "2159031",
-          "2159591",
+          "2143495",
           "2153729",
-          "2143495"
+          "2159031",
+          "2155352",
+          "2159591"
         ],
         "cited_campnos": [],
         "answer_correctness": 0.95,
@@ -555,7 +555,7 @@
         "hit_at_5": 1.0,
         "faithfulness": 1.0,
         "has_valid_citation": 1.0,
-        "latency_ms": 247.4
+        "latency_ms": 275.8
       }
     },
     {
@@ -586,11 +586,11 @@
           "2072939"
         ],
         "cited_cmplids": [
-          "2160563",
           "2160562",
+          "2160563",
           "1967751",
-          "2072939",
-          "1904933"
+          "1904933",
+          "2072939"
         ],
         "cited_campnos": [],
         "answer_correctness": 0.85,
@@ -598,18 +598,18 @@
         "hit_at_5": 1.0,
         "faithfulness": 1.0,
         "has_valid_citation": 1.0,
-        "latency_ms": 230.6
+        "latency_ms": 251.7
       },
       "agentic_rag": {
         "route": "text",
-        "predicted_answer": "Key Symptom Evidence from NHTSA Complaints: [CMPLID 1904933 - CHEVROLET BOLT EV (2018)]: Dealer will not do recall : (The high voltage batteries in these vehicles may pose a risk of fire when charged to full, or very close to full, capacity. General Motors said that th... [CMPLID 2160563 - CHEVROLET BOLT EV (2017)]: I am reporting a safety issue involving the high-voltage battery system of my vehicle. Vehicle: 2017 Chevrolet Bolt EV VIN: [XXX]  Mileage: 87,125 miles The vehicle has generated a... [CMPLID 2160562 - CHEVROLET BOLT EV (2017)]: I am reporting a safety issue involving the high-voltage battery system of my vehicle. Vehicle: 2017 Chevrolet Bolt EV VIN: [XXX]  Mileage: 87,125 miles The vehicle has generated a...\n\nVerified NHTSA Citations -> CMPLIDs: 2160562, 2072939, 2160563, 1967751, 1904933.",
+        "predicted_answer": "Key Symptom Evidence from NHTSA Complaints: [CMPLID 1904933 - CHEVROLET BOLT EV (2018)]: Dealer will not do recall : (The high voltage batteries in these vehicles may pose a risk of fire when charged to full, or very close to full, capacity. General Motors said that th... [CMPLID 2160563 - CHEVROLET BOLT EV (2017)]: I am reporting a safety issue involving the high-voltage battery system of my vehicle. Vehicle: 2017 Chevrolet Bolt EV VIN: [XXX]  Mileage: 87,125 miles The vehicle has generated a... [CMPLID 2160562 - CHEVROLET BOLT EV (2017)]: I am reporting a safety issue involving the high-voltage battery system of my vehicle. Vehicle: 2017 Chevrolet Bolt EV VIN: [XXX]  Mileage: 87,125 miles The vehicle has generated a...\n\nVerified NHTSA Citations -> CMPLIDs: 2160562, 1967751, 1904933, 2072939, 2160563.",
         "sql_queries": [],
         "cited_cmplids": [
           "2160562",
-          "2072939",
-          "2160563",
           "1967751",
-          "1904933"
+          "1904933",
+          "2072939",
+          "2160563"
         ],
         "cited_campnos": [],
         "answer_correctness": 0.95,
@@ -617,7 +617,7 @@
         "hit_at_5": 1.0,
         "faithfulness": 1.0,
         "has_valid_citation": 1.0,
-        "latency_ms": 245.9
+        "latency_ms": 277.9
       }
     },
     {
@@ -650,9 +650,9 @@
         "cited_cmplids": [
           "2151113",
           "2125866",
-          "2151112",
           "2157970",
-          "2119525"
+          "2119525",
+          "2151112"
         ],
         "cited_campnos": [],
         "answer_correctness": 0.85,
@@ -660,18 +660,18 @@
         "hit_at_5": 1.0,
         "faithfulness": 1.0,
         "has_valid_citation": 1.0,
-        "latency_ms": 230.5
+        "latency_ms": 277.4
       },
       "agentic_rag": {
         "route": "text",
-        "predicted_answer": "Key Symptom Evidence from NHTSA Complaints: [CMPLID 2151112 - HYUNDAI SONATA (2018)]: I am submitting a formal complaint regarding ongoing and severe engine issues with my 2018 Hyundai Sonata SE. Despite proper maintenance, the vehicle has developed extreme oil cons... [CMPLID 2151113 - HYUNDAI SONATA (2018)]: I am submitting a formal complaint regarding ongoing and severe engine issues with my 2018 Hyundai Sonata SE. Despite proper maintenance, the vehicle has developed extreme oil cons... [CMPLID 2119525 - HYUNDAI SONATA (2018)]: Engine failure. Definitely a safety issue, check engine light flashing, limited engine power. Wouldn\u2019t accelerate.  Dealer inspected, there is a nationwide recall and class action ...\n\nVerified NHTSA Citations -> CMPLIDs: 2125866, 2119525, 2157970, 2151112, 2151113.",
+        "predicted_answer": "Key Symptom Evidence from NHTSA Complaints: [CMPLID 2151112 - HYUNDAI SONATA (2018)]: I am submitting a formal complaint regarding ongoing and severe engine issues with my 2018 Hyundai Sonata SE. Despite proper maintenance, the vehicle has developed extreme oil cons... [CMPLID 2151113 - HYUNDAI SONATA (2018)]: I am submitting a formal complaint regarding ongoing and severe engine issues with my 2018 Hyundai Sonata SE. Despite proper maintenance, the vehicle has developed extreme oil cons... [CMPLID 2119525 - HYUNDAI SONATA (2018)]: Engine failure. Definitely a safety issue, check engine light flashing, limited engine power. Wouldn\u2019t accelerate.  Dealer inspected, there is a nationwide recall and class action ...\n\nVerified NHTSA Citations -> CMPLIDs: 2151113, 2157970, 2119525, 2125866, 2151112.",
         "sql_queries": [],
         "cited_cmplids": [
-          "2125866",
-          "2119525",
+          "2151113",
           "2157970",
-          "2151112",
-          "2151113"
+          "2119525",
+          "2125866",
+          "2151112"
         ],
         "cited_campnos": [],
         "answer_correctness": 0.95,
@@ -679,7 +679,7 @@
         "hit_at_5": 1.0,
         "faithfulness": 1.0,
         "has_valid_citation": 1.0,
-        "latency_ms": 261.3
+        "latency_ms": 286.7
       }
     },
     {
@@ -711,9 +711,9 @@
         ],
         "cited_cmplids": [
           "2126301",
-          "2155568",
           "2099563",
           "2160957",
+          "2155568",
           "2103448"
         ],
         "cited_campnos": [],
@@ -722,18 +722,18 @@
         "hit_at_5": 1.0,
         "faithfulness": 1.0,
         "has_valid_citation": 1.0,
-        "latency_ms": 252.7
+        "latency_ms": 257.3
       },
       "agentic_rag": {
         "route": "text",
-        "predicted_answer": "Key Symptom Evidence from NHTSA Complaints: [CMPLID 2103448 - TOYOTA RAV4 (2017)]: The contact owned a 2017 Toyota RAV4. The contact stated that while the contact's granddaughter was driving, smoke was coming from under the hood.  The contact's daughter drove the... [CMPLID 2126301 - TOYOTA RAV4 (2014)]: The contact owned a 2014 Toyota RAV4. The contact stated that while driving at 30-40 MPH, while depressing the accelerator pedal, the vehicle stopped independently. No warning ligh... [CMPLID 2155568 - TOYOTA RAV4 (2017)]: My 2017 Toyota RAV4 suddenly caught fire while it was parked in front of my home. The vehicle was turned off and had been parked for several minutes. Without any warning, flames st...\n\nVerified NHTSA Citations -> CMPLIDs: 2099563, 2126301, 2160957, 2155568, 2103448.",
+        "predicted_answer": "Key Symptom Evidence from NHTSA Complaints: [CMPLID 2103448 - TOYOTA RAV4 (2017)]: The contact owned a 2017 Toyota RAV4. The contact stated that while the contact's granddaughter was driving, smoke was coming from under the hood.  The contact's daughter drove the... [CMPLID 2126301 - TOYOTA RAV4 (2014)]: The contact owned a 2014 Toyota RAV4. The contact stated that while driving at 30-40 MPH, while depressing the accelerator pedal, the vehicle stopped independently. No warning ligh... [CMPLID 2155568 - TOYOTA RAV4 (2017)]: My 2017 Toyota RAV4 suddenly caught fire while it was parked in front of my home. The vehicle was turned off and had been parked for several minutes. Without any warning, flames st...\n\nVerified NHTSA Citations -> CMPLIDs: 2103448, 2160957, 2099563, 2155568, 2126301.",
         "sql_queries": [],
         "cited_cmplids": [
-          "2099563",
-          "2126301",
+          "2103448",
           "2160957",
+          "2099563",
           "2155568",
-          "2103448"
+          "2126301"
         ],
         "cited_campnos": [],
         "answer_correctness": 0.95,
@@ -741,7 +741,7 @@
         "hit_at_5": 1.0,
         "faithfulness": 1.0,
         "has_valid_citation": 1.0,
-        "latency_ms": 251.0
+        "latency_ms": 293.0
       }
     },
     {
@@ -772,11 +772,11 @@
           "2161253"
         ],
         "cited_cmplids": [
-          "2161254",
-          "2161253",
-          "2159569",
           "2159570",
-          "2161255"
+          "2159569",
+          "2161254",
+          "2161255",
+          "2161253"
         ],
         "cited_campnos": [],
         "answer_correctness": 0.85,
@@ -784,7 +784,7 @@
         "hit_at_5": 1.0,
         "faithfulness": 1.0,
         "has_valid_citation": 1.0,
-        "latency_ms": 229.6
+        "latency_ms": 256.8
       },
       "agentic_rag": {
         "route": "text",
@@ -803,7 +803,7 @@
         "hit_at_5": 1.0,
         "faithfulness": 1.0,
         "has_valid_citation": 1.0,
-        "latency_ms": 270.1
+        "latency_ms": 273.1
       }
     },
     {
@@ -834,10 +834,10 @@
           "2127555"
         ],
         "cited_cmplids": [
-          "2155359",
-          "2124936",
-          "2127555",
           "2139135",
+          "2127555",
+          "2124936",
+          "2155359",
           "2155360"
         ],
         "cited_campnos": [],
@@ -846,18 +846,18 @@
         "hit_at_5": 1.0,
         "faithfulness": 1.0,
         "has_valid_citation": 1.0,
-        "latency_ms": 232.0
+        "latency_ms": 280.8
       },
       "agentic_rag": {
         "route": "text",
-        "predicted_answer": "Key Symptom Evidence from NHTSA Complaints: [CMPLID 2155359 - HONDA CR-V (2018)]: After my last oil change on October 29, 2025, I began noticing a persistent gasoline smell outside the car. Concerned, I took the vehicle to Prince Honda Tifton and explained the i... [CMPLID 2155360 - HONDA CR-V (2018)]: After my last oil change on October 29, 2025, I began noticing a persistent gasoline smell outside the car. Concerned, I took the vehicle to Prince Honda Tifton and explained the i... [CMPLID 2139135 - HONDA CR-V (2017)]: Fuel smell when vehicle is parked overnight. The smell is inside the cabin especially stronger near the rear left passenger door where the filler fuel is located. This has been hap...\n\nVerified NHTSA Citations -> CMPLIDs: 2155360, 2127555, 2139135, 2124936, 2155359.",
+        "predicted_answer": "Key Symptom Evidence from NHTSA Complaints: [CMPLID 2155359 - HONDA CR-V (2018)]: After my last oil change on October 29, 2025, I began noticing a persistent gasoline smell outside the car. Concerned, I took the vehicle to Prince Honda Tifton and explained the i... [CMPLID 2155360 - HONDA CR-V (2018)]: After my last oil change on October 29, 2025, I began noticing a persistent gasoline smell outside the car. Concerned, I took the vehicle to Prince Honda Tifton and explained the i... [CMPLID 2139135 - HONDA CR-V (2017)]: Fuel smell when vehicle is parked overnight. The smell is inside the cabin especially stronger near the rear left passenger door where the filler fuel is located. This has been hap...\n\nVerified NHTSA Citations -> CMPLIDs: 2124936, 2155359, 2139135, 2127555, 2155360.",
         "sql_queries": [],
         "cited_cmplids": [
-          "2155360",
-          "2127555",
-          "2139135",
           "2124936",
-          "2155359"
+          "2155359",
+          "2139135",
+          "2127555",
+          "2155360"
         ],
         "cited_campnos": [],
         "answer_correctness": 0.95,
@@ -865,7 +865,7 @@
         "hit_at_5": 1.0,
         "faithfulness": 1.0,
         "has_valid_citation": 1.0,
-        "latency_ms": 249.7
+        "latency_ms": 281.2
       }
     },
     {
@@ -897,9 +897,9 @@
         ],
         "cited_cmplids": [
           "2075714",
+          "2132579",
           "2075715",
           "2133983",
-          "2132579",
           "2093912"
         ],
         "cited_campnos": [],
@@ -908,18 +908,18 @@
         "hit_at_5": 1.0,
         "faithfulness": 1.0,
         "has_valid_citation": 1.0,
-        "latency_ms": 221.4
+        "latency_ms": 238.8
       },
       "agentic_rag": {
         "route": "text",
-        "predicted_answer": "Key Symptom Evidence from NHTSA Complaints: [CMPLID 2093912 - SUBARU OUTBACK (2019)]: I have experienced two separate incidents of spontaneous windshield cracking on my 2019 Subaru Outback, with no external impact or road debris involved.  The first windshield crack... [CMPLID 2133983 - SUBARU OUTBACK (2024)]: I own a 2024 Subaru Outback Wildnerness with approximately 3,000 miles.  After about four months of ownership, the windshield suddenly developed a long crack starting from the edge... [CMPLID 2075715 - SUBARU OUTBACK (2024)]: I purchased a 2024 Subaru Outback in July 2024 brand new. With less than 1,500 miles, I noticed an unexplained crack in the windshield one morning. The crack originated from the bo...\n\nVerified NHTSA Citations -> CMPLIDs: 2075714, 2132579, 2093912, 2075715, 2133983.",
+        "predicted_answer": "Key Symptom Evidence from NHTSA Complaints: [CMPLID 2093912 - SUBARU OUTBACK (2019)]: I have experienced two separate incidents of spontaneous windshield cracking on my 2019 Subaru Outback, with no external impact or road debris involved.  The first windshield crack... [CMPLID 2133983 - SUBARU OUTBACK (2024)]: I own a 2024 Subaru Outback Wildnerness with approximately 3,000 miles.  After about four months of ownership, the windshield suddenly developed a long crack starting from the edge... [CMPLID 2075715 - SUBARU OUTBACK (2024)]: I purchased a 2024 Subaru Outback in July 2024 brand new. With less than 1,500 miles, I noticed an unexplained crack in the windshield one morning. The crack originated from the bo...\n\nVerified NHTSA Citations -> CMPLIDs: 2075714, 2132579, 2075715, 2133983, 2093912.",
         "sql_queries": [],
         "cited_cmplids": [
           "2075714",
           "2132579",
-          "2093912",
           "2075715",
-          "2133983"
+          "2133983",
+          "2093912"
         ],
         "cited_campnos": [],
         "answer_correctness": 0.95,
@@ -927,7 +927,7 @@
         "hit_at_5": 1.0,
         "faithfulness": 1.0,
         "has_valid_citation": 1.0,
-        "latency_ms": 240.4
+        "latency_ms": 333.1
       }
     },
     {
@@ -970,18 +970,18 @@
         "hit_at_5": 1.0,
         "faithfulness": 1.0,
         "has_valid_citation": 1.0,
-        "latency_ms": 213.5
+        "latency_ms": 193.9
       },
       "agentic_rag": {
         "route": "text",
-        "predicted_answer": "Key Symptom Evidence from NHTSA Complaints: [CMPLID 2133061 - VOLKSWAGEN ATLAS (2019)]: Emergency brakes activated while driving normally with no obstructions in front of me. This could've caused an accident if there were other vehicles behind me.... [CMPLID 2113482 - VOLKSWAGEN ATLAS (2022)]: My atlas forward collision system malfunctioned causing the automatic emergency braking to turn on when there was no one and nothing in front of me. I was then rear ended. Which ul... [CMPLID 2113480 - VOLKSWAGEN ATLAS (2022)]: My atlas forward collision system malfunctioned causing the automatic emergency braking to turn on when there was no one and nothing in front of me. I was then rear ended. Which ul...\n\nVerified NHTSA Citations -> CMPLIDs: 2113481, 2143507, 2113482, 2113480, 2133061.",
+        "predicted_answer": "Key Symptom Evidence from NHTSA Complaints: [CMPLID 2133061 - VOLKSWAGEN ATLAS (2019)]: Emergency brakes activated while driving normally with no obstructions in front of me. This could've caused an accident if there were other vehicles behind me.... [CMPLID 2113482 - VOLKSWAGEN ATLAS (2022)]: My atlas forward collision system malfunctioned causing the automatic emergency braking to turn on when there was no one and nothing in front of me. I was then rear ended. Which ul... [CMPLID 2113480 - VOLKSWAGEN ATLAS (2022)]: My atlas forward collision system malfunctioned causing the automatic emergency braking to turn on when there was no one and nothing in front of me. I was then rear ended. Which ul...\n\nVerified NHTSA Citations -> CMPLIDs: 2113481, 2143507, 2113482, 2133061, 2113480.",
         "sql_queries": [],
         "cited_cmplids": [
           "2113481",
           "2143507",
           "2113482",
-          "2113480",
-          "2133061"
+          "2133061",
+          "2113480"
         ],
         "cited_campnos": [],
         "answer_correctness": 0.95,
@@ -989,7 +989,7 @@
         "hit_at_5": 1.0,
         "faithfulness": 1.0,
         "has_valid_citation": 1.0,
-        "latency_ms": 242.3
+        "latency_ms": 199.1
       }
     },
     {
@@ -1020,11 +1020,11 @@
           "1766901"
         ],
         "cited_cmplids": [
-          "1766901",
-          "2094730",
-          "1165732",
           "1763677",
-          "1646121"
+          "2094730",
+          "1766901",
+          "1646121",
+          "1165732"
         ],
         "cited_campnos": [],
         "answer_correctness": 0.0,
@@ -1032,33 +1032,37 @@
         "hit_at_5": 1.0,
         "faithfulness": 1.0,
         "has_valid_citation": 1.0,
-        "latency_ms": 230.9
+        "latency_ms": 185.3
       },
       "agentic_rag": {
         "route": "sql",
-        "predicted_answer": "DuckDB SQL verified 43 matching complaints for BMW (including 0 reported crashes).\n\nVerified NHTSA Citations -> CMPLIDs: 1898531, 1898535, 2057012, 2055727, 2151750 | CAMPNOs: 20V476000, 20V166000.",
+        "predicted_answer": "DuckDB SQL verified 43 matching complaints for BMW (including 0 reported crashes).\n\nVerified NHTSA Citations -> CMPLIDs: 2055727, 1898531, 2151750, 1898535, 2057012 | CAMPNOs: 17V488000, 19V593000, 20E013000, 20V166000, 20V146000.",
         "sql_queries": [
           "SELECT COUNT(*) FROM complaints_clean WHERE MAKETXT = 'BMW' AND vehicle_category = 'motorcycle' AND try_cast(YEARTXT AS INT) BETWEEN 2018 AND 2022 AND COMPDESC LIKE '%BRAKE%'",
           "SELECT COUNT(DISTINCT CAMPNO) FROM recalls_clean WHERE MAKETXT = 'BMW' AND vehicle_category = 'motorcycle'",
-          "SELECT DISTINCT CAMPNO, MODELTXT, RCDATE, substr(DESC_DEFECT, 1, 260)\n                FROM recalls_clean WHERE MAKETXT = 'BMW' AND vehicle_category = 'motorcycle' AND (upper(DESC_DEFECT) LIKE '%BRAK%')\n                ORDER BY CAMPNO DESC\n                LIMIT 8"
+          "SELECT CAMPNO,\n                       ANY_VALUE(MODELTXT) AS MODELTXT,\n                       ANY_VALUE(RCDATE) AS RCDATE,\n                       substr(ANY_VALUE(DESC_DEFECT), 1, 260) AS DESC_DEFECT,\n                       MAX((CASE WHEN upper(COMPNAME) LIKE '%BRAK%' THEN 3 ELSE 0 END) + ((CASE WHEN upper(DESC_DEFECT) LIKE '%BRAK%' THEN 2 ELSE 0 END)) + (CASE WHEN (try_cast(YEARTXT AS INT) BETWEEN 2018 AND 2022) OR (try_cast(substr(RCDATE, 1, 4) AS INT) BETWEEN 2018 AND 2022) THEN 4 ELSE 0 END)) AS rel_score,\n                       COUNT(*) AS scope_rows\n                FROM recalls_clean WHERE MAKETXT = 'BMW' AND vehicle_category = 'motorcycle' AND (upper(DESC_DEFECT) LIKE '%BRAK%')\n                GROUP BY CAMPNO\n                ORDER BY rel_score DESC, scope_rows DESC, CAMPNO DESC\n                LIMIT 8"
         ],
         "cited_cmplids": [
-          "1898531",
-          "1898535",
-          "2057012",
           "2055727",
-          "2151750"
+          "1898531",
+          "2151750",
+          "1898535",
+          "2057012"
         ],
         "cited_campnos": [
-          "20V476000",
-          "20V166000"
+          "17V488000",
+          "19V593000",
+          "20E013000",
+          "20V166000",
+          "20V146000",
+          "20V476000"
         ],
         "answer_correctness": 1.0,
         "exact_count_match": 1.0,
         "hit_at_5": null,
         "faithfulness": 1.0,
         "has_valid_citation": 1.0,
-        "latency_ms": 99.7
+        "latency_ms": 58.3
       }
     },
     {
@@ -1089,11 +1093,11 @@
           "1356117"
         ],
         "cited_cmplids": [
-          "1320197",
+          "1254826",
           "1521674",
+          "1320197",
           "1317065",
-          "1356117",
-          "1254826"
+          "1356117"
         ],
         "cited_campnos": [],
         "answer_correctness": 0.0,
@@ -1101,33 +1105,39 @@
         "hit_at_5": 1.0,
         "faithfulness": 1.0,
         "has_valid_citation": 1.0,
-        "latency_ms": 239.0
+        "latency_ms": 198.2
       },
       "agentic_rag": {
         "route": "sql",
-        "predicted_answer": "DuckDB SQL verified 35 distinct NHTSA recall campaigns for HARLEY-DAVIDSON.\n\nVerified NHTSA Citations -> CMPLIDs: 2146468, 2146776, 2158158, 2158157, 2160876 | CAMPNOs: 25V590000, 25V375000.",
+        "predicted_answer": "DuckDB SQL verified 35 distinct NHTSA recall campaigns for HARLEY-DAVIDSON.\n\nVerified NHTSA Citations -> CMPLIDs: 2158158, 2146776, 2160876, 2158157, 2146468 | CAMPNOs: 25E023000, 15V427000, 25V375000, 22V781000, 23V591000.",
         "sql_queries": [
           "SELECT COUNT(*) FROM complaints_clean WHERE MAKETXT = 'HARLEY-DAVIDSON' AND vehicle_category = 'motorcycle'",
           "SELECT COUNT(DISTINCT CAMPNO) FROM recalls_clean WHERE MAKETXT = 'HARLEY-DAVIDSON' AND vehicle_category = 'motorcycle'",
-          "SELECT DISTINCT CAMPNO, MODELTXT, RCDATE, substr(DESC_DEFECT, 1, 260)\n                FROM recalls_clean WHERE MAKETXT = 'HARLEY-DAVIDSON' AND vehicle_category = 'motorcycle'\n                ORDER BY CAMPNO DESC\n                LIMIT 8"
+          "SELECT CAMPNO,\n                       ANY_VALUE(MODELTXT) AS MODELTXT,\n                       ANY_VALUE(RCDATE) AS RCDATE,\n                       substr(ANY_VALUE(DESC_DEFECT), 1, 260) AS DESC_DEFECT,\n                       MAX((0) + (0) + (0)) AS rel_score,\n                       COUNT(*) AS scope_rows\n                FROM recalls_clean WHERE MAKETXT = 'HARLEY-DAVIDSON' AND vehicle_category = 'motorcycle'\n                GROUP BY CAMPNO\n                ORDER BY rel_score DESC, scope_rows DESC, CAMPNO DESC\n                LIMIT 8"
         ],
         "cited_cmplids": [
-          "2146468",
-          "2146776",
           "2158158",
+          "2146776",
+          "2160876",
           "2158157",
-          "2160876"
+          "2146468"
         ],
         "cited_campnos": [
-          "25V590000",
-          "25V375000"
+          "25E023000",
+          "15V427000",
+          "25V375000",
+          "22V781000",
+          "23V591000",
+          "18V734000",
+          "19V574000",
+          "18V076000"
         ],
         "answer_correctness": 1.0,
         "exact_count_match": 1.0,
         "hit_at_5": null,
         "faithfulness": 1.0,
         "has_valid_citation": 1.0,
-        "latency_ms": 55.0
+        "latency_ms": 38.1
       }
     },
     {
@@ -1158,10 +1168,10 @@
           "1155769"
         ],
         "cited_cmplids": [
+          "1885036",
+          "1329760",
           "1155769",
           "1198853",
-          "1329760",
-          "1885036",
           "1628541"
         ],
         "cited_campnos": [],
@@ -1170,29 +1180,31 @@
         "hit_at_5": 1.0,
         "faithfulness": 1.0,
         "has_valid_citation": 1.0,
-        "latency_ms": 237.5
+        "latency_ms": 272.7
       },
       "agentic_rag": {
         "route": "sql",
-        "predicted_answer": "DuckDB SQL verified 1,087 matching complaints for SUZUKI (including 60 reported crashes).\n\nVerified NHTSA Citations -> CMPLIDs: 2119355, 2132953, 2118023, 2131293, 2127629 | CAMPNOs: 24V923000, 24V535000, 25V505000, 24V081000, 25V873000.",
+        "predicted_answer": "DuckDB SQL verified 1,087 matching complaints for SUZUKI (including 60 reported crashes).\n\nVerified NHTSA Citations -> CMPLIDs: 2132953, 2119355, 2118023, 2127629, 2131293 | CAMPNOs: 19V343000, 25V505000, 24V923000, 15V852000, 16V018000.",
         "sql_queries": [
           "SELECT COUNT(*) FROM complaints_clean WHERE MAKETXT = 'SUZUKI' AND vehicle_category = 'motorcycle'",
           "SELECT COUNT(DISTINCT CAMPNO) FROM recalls_clean WHERE MAKETXT = 'SUZUKI' AND vehicle_category = 'motorcycle'",
-          "SELECT DISTINCT CAMPNO, MODELTXT, RCDATE, substr(DESC_DEFECT, 1, 260)\n                FROM recalls_clean WHERE MAKETXT = 'SUZUKI' AND vehicle_category = 'motorcycle'\n                ORDER BY CAMPNO DESC\n                LIMIT 8"
+          "SELECT CAMPNO,\n                       ANY_VALUE(MODELTXT) AS MODELTXT,\n                       ANY_VALUE(RCDATE) AS RCDATE,\n                       substr(ANY_VALUE(DESC_DEFECT), 1, 260) AS DESC_DEFECT,\n                       MAX((0) + (0) + (0)) AS rel_score,\n                       COUNT(*) AS scope_rows\n                FROM recalls_clean WHERE MAKETXT = 'SUZUKI' AND vehicle_category = 'motorcycle'\n                GROUP BY CAMPNO\n                ORDER BY rel_score DESC, scope_rows DESC, CAMPNO DESC\n                LIMIT 8"
         ],
         "cited_cmplids": [
-          "2119355",
           "2132953",
+          "2119355",
           "2118023",
-          "2131293",
-          "2127629"
+          "2127629",
+          "2131293"
         ],
         "cited_campnos": [
-          "24V923000",
-          "24V535000",
+          "19V343000",
           "25V505000",
-          "24V081000",
-          "25V873000",
+          "24V923000",
+          "15V852000",
+          "16V018000",
+          "15E053000",
+          "19V187000",
           "24V769000"
         ],
         "answer_correctness": 1.0,
@@ -1200,7 +1212,7 @@
         "hit_at_5": null,
         "faithfulness": 1.0,
         "has_valid_citation": 1.0,
-        "latency_ms": 65.3
+        "latency_ms": 51.0
       }
     },
     {
@@ -1231,11 +1243,11 @@
           "2006796"
         ],
         "cited_cmplids": [
-          "2006797",
-          "2006795",
           "1573637",
-          "1180757",
-          "2006796"
+          "2006795",
+          "2006797",
+          "2006796",
+          "1180757"
         ],
         "cited_campnos": [],
         "answer_correctness": 0.0,
@@ -1243,20 +1255,20 @@
         "hit_at_5": 1.0,
         "faithfulness": 1.0,
         "has_valid_citation": 1.0,
-        "latency_ms": 271.0
+        "latency_ms": 205.3
       },
       "agentic_rag": {
         "route": "sql",
-        "predicted_answer": "DuckDB SQL verified 320 matching complaints for matching vehicles (including 320 reported crashes).\n\nVerified NHTSA Citations -> CMPLIDs: 2144674, 2148378, 2148379, 2144673, 2148377.",
+        "predicted_answer": "DuckDB SQL verified 320 matching complaints for matching vehicles (including 320 reported crashes).\n\nVerified NHTSA Citations -> CMPLIDs: 2144673, 2148377, 2144674, 2148378, 2148379.",
         "sql_queries": [
           "SELECT COUNT(*) FROM complaints_clean WHERE vehicle_category = 'motorcycle' AND CRASH = 'Y'"
         ],
         "cited_cmplids": [
+          "2144673",
+          "2148377",
           "2144674",
           "2148378",
-          "2148379",
-          "2144673",
-          "2148377"
+          "2148379"
         ],
         "cited_campnos": [],
         "answer_correctness": 1.0,
@@ -1264,7 +1276,7 @@
         "hit_at_5": null,
         "faithfulness": 1.0,
         "has_valid_citation": 1.0,
-        "latency_ms": 23.1
+        "latency_ms": 18.4
       }
     },
     {
@@ -1296,10 +1308,10 @@
         ],
         "cited_cmplids": [
           "1523905",
-          "1735362",
-          "1450908",
           "1998370",
-          "1701023"
+          "1701023",
+          "1735362",
+          "1450908"
         ],
         "cited_campnos": [],
         "answer_correctness": 0.0,
@@ -1307,33 +1319,39 @@
         "hit_at_5": 1.0,
         "faithfulness": 1.0,
         "has_valid_citation": 1.0,
-        "latency_ms": 223.9
+        "latency_ms": 208.1
       },
       "agentic_rag": {
         "route": "sql",
-        "predicted_answer": "DuckDB SQL verified 313 consumer complaints and 39 distinct recall campaigns for DUCATI.\n\nVerified NHTSA Citations -> CMPLIDs: 2134825, 2120331, 2134827, 2116725, 2134826 | CAMPNOs: 25V570000, 25V838000.",
+        "predicted_answer": "DuckDB SQL verified 313 matching consumer complaints (including 11 reported crashes) and 39 distinct recall campaigns for DUCATI.\n\nVerified NHTSA Citations -> CMPLIDs: 2134826, 2134825, 2120331, 2134827, 2116725 | CAMPNOs: 19V675000, 17V812000, 25V570000, 19V382000, 21V335000.",
         "sql_queries": [
           "SELECT COUNT(*) FROM complaints_clean WHERE MAKETXT = 'DUCATI' AND vehicle_category = 'motorcycle'",
           "SELECT COUNT(DISTINCT CAMPNO) FROM recalls_clean WHERE MAKETXT = 'DUCATI' AND vehicle_category = 'motorcycle'",
-          "SELECT DISTINCT CAMPNO, MODELTXT, RCDATE, substr(DESC_DEFECT, 1, 260)\n                FROM recalls_clean WHERE MAKETXT = 'DUCATI' AND vehicle_category = 'motorcycle'\n                ORDER BY CAMPNO DESC\n                LIMIT 8"
+          "SELECT CAMPNO,\n                       ANY_VALUE(MODELTXT) AS MODELTXT,\n                       ANY_VALUE(RCDATE) AS RCDATE,\n                       substr(ANY_VALUE(DESC_DEFECT), 1, 260) AS DESC_DEFECT,\n                       MAX((0) + (0) + (0)) AS rel_score,\n                       COUNT(*) AS scope_rows\n                FROM recalls_clean WHERE MAKETXT = 'DUCATI' AND vehicle_category = 'motorcycle'\n                GROUP BY CAMPNO\n                ORDER BY rel_score DESC, scope_rows DESC, CAMPNO DESC\n                LIMIT 8"
         ],
         "cited_cmplids": [
+          "2134826",
           "2134825",
           "2120331",
           "2134827",
-          "2116725",
-          "2134826"
+          "2116725"
         ],
         "cited_campnos": [
+          "19V675000",
+          "17V812000",
           "25V570000",
-          "25V838000"
+          "19V382000",
+          "21V335000",
+          "23V820000",
+          "21V315000",
+          "18V835000"
         ],
         "answer_correctness": 1.0,
         "exact_count_match": 1.0,
         "hit_at_5": null,
         "faithfulness": 1.0,
         "has_valid_citation": 1.0,
-        "latency_ms": 43.4
+        "latency_ms": 49.6
       }
     },
     {
@@ -1364,10 +1382,10 @@
           "2141432"
         ],
         "cited_cmplids": [
-          "2147078",
           "2141432",
           "2093421",
           "2136499",
+          "2147078",
           "2135993"
         ],
         "cited_campnos": [],
@@ -1376,33 +1394,33 @@
         "hit_at_5": 1.0,
         "faithfulness": 1.0,
         "has_valid_citation": 1.0,
-        "latency_ms": 217.4
+        "latency_ms": 198.3
       },
       "agentic_rag": {
         "route": "sql",
-        "predicted_answer": "DuckDB SQL verified 289 matching complaints for TESLA (including 24 reported crashes).\n\nVerified NHTSA Citations -> CMPLIDs: 2158019, 2149671, 2160840, 2155453, 2155388 | CAMPNOs: 23V235000, 21V835000.",
+        "predicted_answer": "DuckDB SQL verified 289 matching complaints for TESLA (including 24 reported crashes).\n\nVerified NHTSA Citations -> CMPLIDs: 2158019, 2160840, 2149671, 2155388, 2155453 | CAMPNOs: 21V835000, 23V235000.",
         "sql_queries": [
           "SELECT COUNT(*) FROM complaints_clean WHERE MAKETXT = 'TESLA' AND vehicle_category = 'passenger_car' AND (MODELTXT LIKE '%MODEL 3%') AND try_cast(YEARTXT AS INT) BETWEEN 2018 AND 2023 AND COMPDESC LIKE '%SUSPENSION%'",
           "SELECT COUNT(DISTINCT CAMPNO) FROM recalls_clean WHERE MAKETXT = 'TESLA' AND vehicle_category = 'passenger_car' AND (MODELTXT LIKE '%MODEL 3%')",
-          "SELECT DISTINCT CAMPNO, MODELTXT, RCDATE, substr(DESC_DEFECT, 1, 260)\n                FROM recalls_clean WHERE MAKETXT = 'TESLA' AND vehicle_category = 'passenger_car' AND (MODELTXT LIKE '%MODEL 3%') AND (upper(DESC_DEFECT) LIKE '%SUSPENSION%')\n                ORDER BY CAMPNO DESC\n                LIMIT 8"
+          "SELECT CAMPNO,\n                       ANY_VALUE(MODELTXT) AS MODELTXT,\n                       ANY_VALUE(RCDATE) AS RCDATE,\n                       substr(ANY_VALUE(DESC_DEFECT), 1, 260) AS DESC_DEFECT,\n                       MAX((CASE WHEN upper(COMPNAME) LIKE '%SUSPENSION%' THEN 3 ELSE 0 END) + ((CASE WHEN upper(DESC_DEFECT) LIKE '%SUSPENSION%' THEN 2 ELSE 0 END)) + (CASE WHEN (try_cast(YEARTXT AS INT) BETWEEN 2018 AND 2023) OR (try_cast(substr(RCDATE, 1, 4) AS INT) BETWEEN 2018 AND 2023) THEN 4 ELSE 0 END)) AS rel_score,\n                       COUNT(*) AS scope_rows\n                FROM recalls_clean WHERE MAKETXT = 'TESLA' AND vehicle_category = 'passenger_car' AND (MODELTXT LIKE '%MODEL 3%') AND (upper(DESC_DEFECT) LIKE '%SUSPENSION%')\n                GROUP BY CAMPNO\n                ORDER BY rel_score DESC, scope_rows DESC, CAMPNO DESC\n                LIMIT 8"
         ],
         "cited_cmplids": [
           "2158019",
-          "2149671",
           "2160840",
-          "2155453",
-          "2155388"
+          "2149671",
+          "2155388",
+          "2155453"
         ],
         "cited_campnos": [
-          "23V235000",
-          "21V835000"
+          "21V835000",
+          "23V235000"
         ],
         "answer_correctness": 1.0,
         "exact_count_match": 1.0,
         "hit_at_5": null,
         "faithfulness": 1.0,
         "has_valid_citation": 1.0,
-        "latency_ms": 49.4
+        "latency_ms": 43.4
       }
     },
     {
@@ -1433,10 +1451,10 @@
           "2149314"
         ],
         "cited_cmplids": [
-          "2155352",
-          "2149316",
-          "2143495",
           "2156953",
+          "2149316",
+          "2155352",
+          "2143495",
           "2149314"
         ],
         "cited_campnos": [],
@@ -1445,39 +1463,39 @@
         "hit_at_5": 1.0,
         "faithfulness": 1.0,
         "has_valid_citation": 1.0,
-        "latency_ms": 238.8
+        "latency_ms": 219.7
       },
       "agentic_rag": {
         "route": "sql",
-        "predicted_answer": "DuckDB SQL verified 850 matching complaints for FORD (including 61 reported crashes).\n\nVerified NHTSA Citations -> CMPLIDs: 2159591, 2158970, 2161681, 2159757, 2160272 | CAMPNOs: 22V193000, 25V438000, 25V132000, 25V236000, 22V150000.",
+        "predicted_answer": "DuckDB SQL verified 850 matching complaints for FORD (including 61 reported crashes).\n\nVerified NHTSA Citations -> CMPLIDs: 2159757, 2159591, 2160272, 2158970, 2161681 | CAMPNOs: 16V345000, 15V614000, 17V053000, 22V150000, 25V823000.",
         "sql_queries": [
           "SELECT COUNT(*) FROM complaints_clean WHERE MAKETXT = 'FORD' AND vehicle_category = 'passenger_car' AND (MODELTXT = 'F-150') AND try_cast(YEARTXT AS INT) BETWEEN 2015 AND 2020 AND COMPDESC LIKE '%BRAKE%'",
           "SELECT COUNT(DISTINCT CAMPNO) FROM recalls_clean WHERE MAKETXT = 'FORD' AND vehicle_category = 'passenger_car' AND (MODELTXT LIKE '%F-150%')",
-          "SELECT DISTINCT CAMPNO, MODELTXT, RCDATE, substr(DESC_DEFECT, 1, 260)\n                FROM recalls_clean WHERE MAKETXT = 'FORD' AND vehicle_category = 'passenger_car' AND (MODELTXT LIKE '%F-150%') AND (upper(DESC_DEFECT) LIKE '%BRAK%')\n                ORDER BY CAMPNO DESC\n                LIMIT 8"
+          "SELECT CAMPNO,\n                       ANY_VALUE(MODELTXT) AS MODELTXT,\n                       ANY_VALUE(RCDATE) AS RCDATE,\n                       substr(ANY_VALUE(DESC_DEFECT), 1, 260) AS DESC_DEFECT,\n                       MAX((CASE WHEN upper(COMPNAME) LIKE '%BRAK%' THEN 3 ELSE 0 END) + ((CASE WHEN upper(DESC_DEFECT) LIKE '%BRAK%' THEN 2 ELSE 0 END)) + (CASE WHEN (try_cast(YEARTXT AS INT) BETWEEN 2015 AND 2020) OR (try_cast(substr(RCDATE, 1, 4) AS INT) BETWEEN 2015 AND 2020) THEN 4 ELSE 0 END)) AS rel_score,\n                       COUNT(*) AS scope_rows\n                FROM recalls_clean WHERE MAKETXT = 'FORD' AND vehicle_category = 'passenger_car' AND (MODELTXT LIKE '%F-150%') AND (upper(DESC_DEFECT) LIKE '%BRAK%')\n                GROUP BY CAMPNO\n                ORDER BY rel_score DESC, scope_rows DESC, CAMPNO DESC\n                LIMIT 8"
         ],
         "cited_cmplids": [
-          "2159591",
-          "2158970",
-          "2161681",
           "2159757",
-          "2160272"
+          "2159591",
+          "2160272",
+          "2158970",
+          "2161681"
         ],
         "cited_campnos": [
-          "22V193000",
-          "25V438000",
-          "25V132000",
-          "25V236000",
+          "16V345000",
+          "15V614000",
+          "17V053000",
           "22V150000",
           "25V823000",
-          "25V488000",
-          "23V509000"
+          "20V332000",
+          "25V236000",
+          "19V805000"
         ],
         "answer_correctness": 1.0,
         "exact_count_match": 1.0,
         "hit_at_5": null,
         "faithfulness": 1.0,
         "has_valid_citation": 1.0,
-        "latency_ms": 55.9
+        "latency_ms": 58.2
       }
     },
     {
@@ -1509,10 +1527,10 @@
         ],
         "cited_cmplids": [
           "1758797",
-          "2006796",
-          "2006797",
+          "2006795",
           "1299354",
-          "2006795"
+          "2006797",
+          "2006796"
         ],
         "cited_campnos": [],
         "answer_correctness": 0.0,
@@ -1520,7 +1538,7 @@
         "hit_at_5": 0.0,
         "faithfulness": 1.0,
         "has_valid_citation": 1.0,
-        "latency_ms": 218.9
+        "latency_ms": 200.8
       },
       "agentic_rag": {
         "route": "sql",
@@ -1535,7 +1553,7 @@
         "hit_at_5": null,
         "faithfulness": 1.0,
         "has_valid_citation": 1.0,
-        "latency_ms": 5.7
+        "latency_ms": 4.1
       }
     },
     {
@@ -1566,10 +1584,10 @@
           "1967751"
         ],
         "cited_cmplids": [
-          "1934517",
+          "1967751",
           "2124896",
           "2124897",
-          "1967751",
+          "1934517",
           "2160563"
         ],
         "cited_campnos": [],
@@ -1578,36 +1596,36 @@
         "hit_at_5": 1.0,
         "faithfulness": 1.0,
         "has_valid_citation": 1.0,
-        "latency_ms": 214.7
+        "latency_ms": 263.0
       },
       "agentic_rag": {
         "route": "sql",
-        "predicted_answer": "DuckDB SQL verified 456 matching complaints for CHEVROLET (including 5 reported crashes).\n\nVerified NHTSA Citations -> CMPLIDs: 2151544, 2149983, 2160562, 2160563, 2125328 | CAMPNOs: 20V701000, 24V481000, 24V812000, 21V650000, 21V560000.",
+        "predicted_answer": "DuckDB SQL verified 456 matching complaints for CHEVROLET (including 5 reported crashes).\n\nVerified NHTSA Citations -> CMPLIDs: 2149983, 2151544, 2160563, 2125328, 2160562 | CAMPNOs: 21V650000, 21V560000, 20V701000, 24V481000, 24V812000.",
         "sql_queries": [
           "SELECT COUNT(*) FROM complaints_clean WHERE MAKETXT = 'CHEVROLET' AND vehicle_category = 'passenger_car' AND (MODELTXT LIKE '%BOLT%') AND (FIRE='Y' OR upper(CDESCR) LIKE '%BATTERY%')",
           "SELECT COUNT(DISTINCT CAMPNO) FROM recalls_clean WHERE MAKETXT = 'CHEVROLET' AND vehicle_category = 'passenger_car' AND (MODELTXT LIKE '%BOLT%')",
-          "SELECT DISTINCT CAMPNO, MODELTXT, RCDATE, substr(DESC_DEFECT, 1, 260)\n                FROM recalls_clean WHERE MAKETXT = 'CHEVROLET' AND vehicle_category = 'passenger_car' AND (MODELTXT LIKE '%BOLT%') AND (upper(DESC_DEFECT) LIKE '%BATTERY%')\n                ORDER BY CAMPNO DESC\n                LIMIT 8"
+          "SELECT CAMPNO,\n                       ANY_VALUE(MODELTXT) AS MODELTXT,\n                       ANY_VALUE(RCDATE) AS RCDATE,\n                       substr(ANY_VALUE(DESC_DEFECT), 1, 260) AS DESC_DEFECT,\n                       MAX((CASE WHEN upper(COMPNAME) LIKE '%BATTERY%' THEN 3 ELSE 0 END) + ((CASE WHEN upper(DESC_DEFECT) LIKE '%BATTERY%' THEN 2 ELSE 0 END)) + (0)) AS rel_score,\n                       COUNT(*) AS scope_rows\n                FROM recalls_clean WHERE MAKETXT = 'CHEVROLET' AND vehicle_category = 'passenger_car' AND (MODELTXT LIKE '%BOLT%') AND (upper(DESC_DEFECT) LIKE '%BATTERY%')\n                GROUP BY CAMPNO\n                ORDER BY rel_score DESC, scope_rows DESC, CAMPNO DESC\n                LIMIT 8"
         ],
         "cited_cmplids": [
-          "2151544",
           "2149983",
-          "2160562",
+          "2151544",
           "2160563",
-          "2125328"
+          "2125328",
+          "2160562"
         ],
         "cited_campnos": [
+          "21V650000",
+          "21V560000",
           "20V701000",
           "24V481000",
-          "24V812000",
-          "21V650000",
-          "21V560000"
+          "24V812000"
         ],
         "answer_correctness": 1.0,
         "exact_count_match": 1.0,
         "hit_at_5": null,
         "faithfulness": 1.0,
         "has_valid_citation": 1.0,
-        "latency_ms": 370.9
+        "latency_ms": 229.2
       }
     },
     {
@@ -1638,11 +1656,11 @@
           "2139333"
         ],
         "cited_cmplids": [
-          "2136920",
           "2158148",
-          "2145568",
+          "2136920",
+          "2139333",
           "2121636",
-          "2139333"
+          "2145568"
         ],
         "cited_campnos": [],
         "answer_correctness": 0.0,
@@ -1650,36 +1668,39 @@
         "hit_at_5": 1.0,
         "faithfulness": 1.0,
         "has_valid_citation": 1.0,
-        "latency_ms": 240.6
+        "latency_ms": 223.6
       },
       "agentic_rag": {
         "route": "sql",
-        "predicted_answer": "DuckDB SQL verified 13,518 matching complaints for HYUNDAI (including 177 reported crashes).\n\nVerified NHTSA Citations -> CMPLIDs: 2161784, 2161828, 2161525, 2161625, 2161748 | CAMPNOs: 24V106000, 25V549000, 23V651000, 24V107000, 23V901000.",
+        "predicted_answer": "DuckDB SQL verified 13,518 matching complaints for HYUNDAI (including 177 reported crashes).\n\nVerified NHTSA Citations -> CMPLIDs: 2161525, 2161625, 2161748, 2161784, 2161828 | CAMPNOs: 22V197000, 25V549000, 17V226000, 20V746000, 18V934000.",
         "sql_queries": [
           "SELECT COUNT(*) FROM complaints_clean WHERE MAKETXT = 'HYUNDAI' AND vehicle_category = 'passenger_car' AND COMPDESC LIKE '%ENGINE%'",
           "SELECT COUNT(DISTINCT CAMPNO) FROM recalls_clean WHERE MAKETXT = 'HYUNDAI' AND vehicle_category = 'passenger_car'",
-          "SELECT DISTINCT CAMPNO, MODELTXT, RCDATE, substr(DESC_DEFECT, 1, 260)\n                FROM recalls_clean WHERE MAKETXT = 'HYUNDAI' AND vehicle_category = 'passenger_car' AND (upper(DESC_DEFECT) LIKE '%ENGINE%')\n                ORDER BY CAMPNO DESC\n                LIMIT 8"
+          "SELECT CAMPNO,\n                       ANY_VALUE(MODELTXT) AS MODELTXT,\n                       ANY_VALUE(RCDATE) AS RCDATE,\n                       substr(ANY_VALUE(DESC_DEFECT), 1, 260) AS DESC_DEFECT,\n                       MAX((CASE WHEN upper(COMPNAME) LIKE '%ENGINE%' THEN 3 ELSE 0 END) + ((CASE WHEN upper(DESC_DEFECT) LIKE '%ENGINE%' THEN 2 ELSE 0 END)) + (0)) AS rel_score,\n                       COUNT(*) AS scope_rows\n                FROM recalls_clean WHERE MAKETXT = 'HYUNDAI' AND vehicle_category = 'passenger_car' AND (upper(DESC_DEFECT) LIKE '%ENGINE%')\n                GROUP BY CAMPNO\n                ORDER BY rel_score DESC, scope_rows DESC, CAMPNO DESC\n                LIMIT 8"
         ],
         "cited_cmplids": [
-          "2161784",
-          "2161828",
           "2161525",
           "2161625",
-          "2161748"
+          "2161748",
+          "2161784",
+          "2161828"
         ],
         "cited_campnos": [
-          "24V106000",
+          "22V197000",
           "25V549000",
-          "23V651000",
-          "24V107000",
-          "23V901000"
+          "17V226000",
+          "20V746000",
+          "18V934000",
+          "21V301000",
+          "21V727000",
+          "19V063000"
         ],
         "answer_correctness": 1.0,
         "exact_count_match": 1.0,
         "hit_at_5": null,
         "faithfulness": 1.0,
         "has_valid_citation": 1.0,
-        "latency_ms": 58.2
+        "latency_ms": 72.7
       }
     },
     {
@@ -1710,11 +1731,11 @@
           "2126301"
         ],
         "cited_cmplids": [
-          "2099373",
           "2126301",
           "2103448",
+          "2112397",
           "2140446",
-          "2112397"
+          "2099373"
         ],
         "cited_campnos": [],
         "answer_correctness": 0.0,
@@ -1722,34 +1743,39 @@
         "hit_at_5": 1.0,
         "faithfulness": 1.0,
         "has_valid_citation": 1.0,
-        "latency_ms": 226.9
+        "latency_ms": 221.3
       },
       "agentic_rag": {
         "route": "sql",
-        "predicted_answer": "DuckDB SQL verified 267 matching complaints for TOYOTA (including 10 reported crashes).\n\nVerified NHTSA Citations -> CMPLIDs: 2159704, 2160957, 2156315, 2159967, 2160958 | CAMPNOs: 25V744000, 25V595000, 24V911000.",
+        "predicted_answer": "DuckDB SQL verified 267 matching complaints for TOYOTA (including 10 reported crashes).\n\nVerified NHTSA Citations -> CMPLIDs: 2159704, 2160957, 2159967, 2160958, 2156315 | CAMPNOs: 20V286000, 20V373000, 20V734000, 20V064000, 23V865000.",
         "sql_queries": [
           "SELECT COUNT(*) FROM complaints_clean WHERE MAKETXT = 'TOYOTA' AND vehicle_category = 'passenger_car' AND (MODELTXT = 'RAV4') AND try_cast(YEARTXT AS INT) BETWEEN 2019 AND 2021 AND (FIRE='Y' OR COMPDESC LIKE '%ELECTRICAL%')",
           "SELECT COUNT(DISTINCT CAMPNO) FROM recalls_clean WHERE MAKETXT = 'TOYOTA' AND vehicle_category = 'passenger_car' AND (MODELTXT LIKE '%RAV4%')",
-          "SELECT DISTINCT CAMPNO, MODELTXT, RCDATE, substr(DESC_DEFECT, 1, 260)\n                FROM recalls_clean WHERE MAKETXT = 'TOYOTA' AND vehicle_category = 'passenger_car' AND (MODELTXT LIKE '%RAV4%')\n                ORDER BY CAMPNO DESC\n                LIMIT 8"
+          "SELECT CAMPNO,\n                       ANY_VALUE(MODELTXT) AS MODELTXT,\n                       ANY_VALUE(RCDATE) AS RCDATE,\n                       substr(ANY_VALUE(DESC_DEFECT), 1, 260) AS DESC_DEFECT,\n                       MAX((0) + (0) + (CASE WHEN (try_cast(YEARTXT AS INT) BETWEEN 2019 AND 2021) OR (try_cast(substr(RCDATE, 1, 4) AS INT) BETWEEN 2019 AND 2021) THEN 4 ELSE 0 END)) AS rel_score,\n                       COUNT(*) AS scope_rows\n                FROM recalls_clean WHERE MAKETXT = 'TOYOTA' AND vehicle_category = 'passenger_car' AND (MODELTXT LIKE '%RAV4%')\n                GROUP BY CAMPNO\n                ORDER BY rel_score DESC, scope_rows DESC, CAMPNO DESC\n                LIMIT 8"
         ],
         "cited_cmplids": [
           "2159704",
           "2160957",
-          "2156315",
           "2159967",
-          "2160958"
+          "2160958",
+          "2156315"
         ],
         "cited_campnos": [
-          "25V744000",
-          "25V595000",
-          "24V911000"
+          "20V286000",
+          "20V373000",
+          "20V734000",
+          "20V064000",
+          "23V865000",
+          "22V239000",
+          "20V033000",
+          "20V682000"
         ],
         "answer_correctness": 1.0,
         "exact_count_match": 1.0,
         "hit_at_5": null,
         "faithfulness": 1.0,
         "has_valid_citation": 1.0,
-        "latency_ms": 53.9
+        "latency_ms": 44.7
       }
     },
     {
@@ -1792,15 +1818,15 @@
         "hit_at_5": 1.0,
         "faithfulness": 1.0,
         "has_valid_citation": 1.0,
-        "latency_ms": 242.6
+        "latency_ms": 195.9
       },
       "agentic_rag": {
         "route": "sql",
-        "predicted_answer": "DuckDB SQL verified 2,833 matching complaints for JEEP (including 23 reported crashes).\n\nVerified NHTSA Citations -> CMPLIDs: 2161254, 2160971, 2161253, 2160981, 2161596 | CAMPNOs: 18V675000, 19V201000, 18V343000, 24V199000.",
+        "predicted_answer": "DuckDB SQL verified 2,833 matching complaints for JEEP (including 23 reported crashes).\n\nVerified NHTSA Citations -> CMPLIDs: 2161254, 2160971, 2161253, 2160981, 2161596 | CAMPNOs: 18V343000, 18V675000, 19V201000, 24V199000.",
         "sql_queries": [
           "SELECT COUNT(*) FROM complaints_clean WHERE MAKETXT = 'JEEP' AND vehicle_category = 'passenger_car' AND (MODELTXT LIKE '%WRANGLER%') AND try_cast(YEARTXT AS INT) BETWEEN 2018 AND 2023 AND (COMPDESC LIKE '%STEERING%' OR COMPDESC LIKE '%SUSPENSION%')",
           "SELECT COUNT(DISTINCT CAMPNO) FROM recalls_clean WHERE MAKETXT = 'JEEP' AND vehicle_category = 'passenger_car' AND (MODELTXT LIKE '%WRANGLER%')",
-          "SELECT DISTINCT CAMPNO, MODELTXT, RCDATE, substr(DESC_DEFECT, 1, 260)\n                FROM recalls_clean WHERE MAKETXT = 'JEEP' AND vehicle_category = 'passenger_car' AND (MODELTXT LIKE '%WRANGLER%') AND (upper(DESC_DEFECT) LIKE '%SUSPENSION%' OR upper(DESC_DEFECT) LIKE '%STEER%')\n                ORDER BY CAMPNO DESC\n                LIMIT 8"
+          "SELECT CAMPNO,\n                       ANY_VALUE(MODELTXT) AS MODELTXT,\n                       ANY_VALUE(RCDATE) AS RCDATE,\n                       substr(ANY_VALUE(DESC_DEFECT), 1, 260) AS DESC_DEFECT,\n                       MAX((CASE WHEN upper(COMPNAME) LIKE '%SUSPENSION%' OR upper(COMPNAME) LIKE '%STEER%' THEN 3 ELSE 0 END) + ((CASE WHEN upper(DESC_DEFECT) LIKE '%SUSPENSION%' THEN 2 ELSE 0 END) + (CASE WHEN upper(DESC_DEFECT) LIKE '%STEER%' THEN 2 ELSE 0 END)) + (CASE WHEN (try_cast(YEARTXT AS INT) BETWEEN 2018 AND 2023) OR (try_cast(substr(RCDATE, 1, 4) AS INT) BETWEEN 2018 AND 2023) THEN 4 ELSE 0 END)) AS rel_score,\n                       COUNT(*) AS scope_rows\n                FROM recalls_clean WHERE MAKETXT = 'JEEP' AND vehicle_category = 'passenger_car' AND (MODELTXT LIKE '%WRANGLER%') AND (upper(DESC_DEFECT) LIKE '%SUSPENSION%' OR upper(DESC_DEFECT) LIKE '%STEER%')\n                GROUP BY CAMPNO\n                ORDER BY rel_score DESC, scope_rows DESC, CAMPNO DESC\n                LIMIT 8"
         ],
         "cited_cmplids": [
           "2161254",
@@ -1810,9 +1836,9 @@
           "2161596"
         ],
         "cited_campnos": [
+          "18V343000",
           "18V675000",
           "19V201000",
-          "18V343000",
           "24V199000"
         ],
         "answer_correctness": 1.0,
@@ -1820,7 +1846,7 @@
         "hit_at_5": null,
         "faithfulness": 1.0,
         "has_valid_citation": 1.0,
-        "latency_ms": 69.2
+        "latency_ms": 54.0
       }
     },
     {
@@ -1852,10 +1878,10 @@
         ],
         "cited_cmplids": [
           "2152623",
-          "2142907",
-          "2142908",
           "2152622",
-          "2138231"
+          "2142908",
+          "2138231",
+          "2142907"
         ],
         "cited_campnos": [],
         "answer_correctness": 0.0,
@@ -1863,7 +1889,7 @@
         "hit_at_5": 1.0,
         "faithfulness": 1.0,
         "has_valid_citation": 1.0,
-        "latency_ms": 232.1
+        "latency_ms": 187.7
       },
       "agentic_rag": {
         "route": "sql",
@@ -1871,7 +1897,7 @@
         "sql_queries": [
           "SELECT COUNT(*) FROM complaints_clean WHERE MAKETXT = 'HONDA' AND vehicle_category = 'passenger_car' AND (MODELTXT = 'CR-V') AND try_cast(YEARTXT AS INT) BETWEEN 2017 AND 2020 AND COMPDESC LIKE '%ENGINE%'",
           "SELECT COUNT(DISTINCT CAMPNO) FROM recalls_clean WHERE MAKETXT = 'HONDA' AND vehicle_category = 'passenger_car' AND (MODELTXT LIKE '%CR-V%')",
-          "SELECT DISTINCT CAMPNO, MODELTXT, RCDATE, substr(DESC_DEFECT, 1, 260)\n                FROM recalls_clean WHERE MAKETXT = 'HONDA' AND vehicle_category = 'passenger_car' AND (MODELTXT LIKE '%CR-V%') AND (upper(DESC_DEFECT) LIKE '%ENGINE%')\n                ORDER BY CAMPNO DESC\n                LIMIT 8"
+          "SELECT CAMPNO,\n                       ANY_VALUE(MODELTXT) AS MODELTXT,\n                       ANY_VALUE(RCDATE) AS RCDATE,\n                       substr(ANY_VALUE(DESC_DEFECT), 1, 260) AS DESC_DEFECT,\n                       MAX((CASE WHEN upper(COMPNAME) LIKE '%ENGINE%' THEN 3 ELSE 0 END) + ((CASE WHEN upper(DESC_DEFECT) LIKE '%ENGINE%' THEN 2 ELSE 0 END)) + (CASE WHEN (try_cast(YEARTXT AS INT) BETWEEN 2017 AND 2020) OR (try_cast(substr(RCDATE, 1, 4) AS INT) BETWEEN 2017 AND 2020) THEN 4 ELSE 0 END)) AS rel_score,\n                       COUNT(*) AS scope_rows\n                FROM recalls_clean WHERE MAKETXT = 'HONDA' AND vehicle_category = 'passenger_car' AND (MODELTXT LIKE '%CR-V%') AND (upper(DESC_DEFECT) LIKE '%ENGINE%')\n                GROUP BY CAMPNO\n                ORDER BY rel_score DESC, scope_rows DESC, CAMPNO DESC\n                LIMIT 8"
         ],
         "cited_cmplids": [
           "2158555",
@@ -1889,7 +1915,7 @@
         "hit_at_5": null,
         "faithfulness": 1.0,
         "has_valid_citation": 1.0,
-        "latency_ms": 51.9
+        "latency_ms": 47.6
       }
     },
     {
@@ -1932,39 +1958,39 @@
         "hit_at_5": 1.0,
         "faithfulness": 1.0,
         "has_valid_citation": 1.0,
-        "latency_ms": 233.8
+        "latency_ms": 190.2
       },
       "agentic_rag": {
         "route": "sql",
-        "predicted_answer": "DuckDB SQL verified 1,514 matching complaints for SUBARU (including 5 reported crashes).\n\nVerified NHTSA Citations -> CMPLIDs: 2155924, 2142450, 2159371, 2101806, 2108930 | CAMPNOs: 22V712000, 23V755000, 21V955000, 24V227000, 21V587000.",
+        "predicted_answer": "DuckDB SQL verified 1,514 matching complaints for SUBARU (including 5 reported crashes).\n\nVerified NHTSA Citations -> CMPLIDs: 2155924, 2159371, 2142450, 2101806, 2108930 | CAMPNOs: 24V227000, 21V587000, 20V218000, 20V002000, 20V003000.",
         "sql_queries": [
           "SELECT COUNT(*) FROM complaints_clean WHERE MAKETXT = 'SUBARU' AND vehicle_category = 'passenger_car' AND (MODELTXT = 'OUTBACK') AND try_cast(YEARTXT AS INT) BETWEEN 2015 AND 2020 AND COMPDESC LIKE '%VISIBILITY%'",
           "SELECT COUNT(DISTINCT CAMPNO) FROM recalls_clean WHERE MAKETXT = 'SUBARU' AND vehicle_category = 'passenger_car' AND (MODELTXT LIKE '%OUTBACK%')",
-          "SELECT DISTINCT CAMPNO, MODELTXT, RCDATE, substr(DESC_DEFECT, 1, 260)\n                FROM recalls_clean WHERE MAKETXT = 'SUBARU' AND vehicle_category = 'passenger_car' AND (MODELTXT LIKE '%OUTBACK%')\n                ORDER BY CAMPNO DESC\n                LIMIT 8"
+          "SELECT CAMPNO,\n                       ANY_VALUE(MODELTXT) AS MODELTXT,\n                       ANY_VALUE(RCDATE) AS RCDATE,\n                       substr(ANY_VALUE(DESC_DEFECT), 1, 260) AS DESC_DEFECT,\n                       MAX((0) + (0) + (CASE WHEN (try_cast(YEARTXT AS INT) BETWEEN 2015 AND 2020) OR (try_cast(substr(RCDATE, 1, 4) AS INT) BETWEEN 2015 AND 2020) THEN 4 ELSE 0 END)) AS rel_score,\n                       COUNT(*) AS scope_rows\n                FROM recalls_clean WHERE MAKETXT = 'SUBARU' AND vehicle_category = 'passenger_car' AND (MODELTXT LIKE '%OUTBACK%')\n                GROUP BY CAMPNO\n                ORDER BY rel_score DESC, scope_rows DESC, CAMPNO DESC\n                LIMIT 8"
         ],
         "cited_cmplids": [
           "2155924",
-          "2142450",
           "2159371",
+          "2142450",
           "2101806",
           "2108930"
         ],
         "cited_campnos": [
-          "22V712000",
-          "23V755000",
-          "21V955000",
           "24V227000",
           "21V587000",
-          "23V647000",
-          "22V473000",
-          "22V485000"
+          "20V218000",
+          "20V002000",
+          "20V003000",
+          "21V955000",
+          "20V001000",
+          "19V297000"
         ],
         "answer_correctness": 1.0,
         "exact_count_match": 1.0,
         "hit_at_5": null,
         "faithfulness": 1.0,
         "has_valid_citation": 1.0,
-        "latency_ms": 53.7
+        "latency_ms": 46.8
       }
     },
     {
@@ -1995,11 +2021,11 @@
           "2036609"
         ],
         "cited_cmplids": [
-          "2143941",
-          "2036610",
-          "2147884",
           "2036609",
-          "2036608"
+          "2143941",
+          "2036608",
+          "2147884",
+          "2036610"
         ],
         "cited_campnos": [],
         "answer_correctness": 0.0,
@@ -2007,33 +2033,39 @@
         "hit_at_5": 1.0,
         "faithfulness": 1.0,
         "has_valid_citation": 1.0,
-        "latency_ms": 216.3
+        "latency_ms": 218.7
       },
       "agentic_rag": {
         "route": "sql",
-        "predicted_answer": "DuckDB SQL verified 285 matching complaints for KTM (including 6 reported crashes).\n\nVerified NHTSA Citations -> CMPLIDs: 2148378, 2148377, 2147884, 2160453, 2148379 | CAMPNOs: 25V825000, 25V907000.",
+        "predicted_answer": "DuckDB SQL verified 285 matching consumer complaints (including 6 reported crashes) and 18 distinct recall campaigns for KTM.\n\nVerified NHTSA Citations -> CMPLIDs: 2148378, 2160453, 2147884, 2148379, 2148377 | CAMPNOs: 22V588000, 25V825000, 18V033000, 21V792000, 25V598000.",
         "sql_queries": [
           "SELECT COUNT(*) FROM complaints_clean WHERE MAKETXT = 'KTM' AND vehicle_category = 'motorcycle'",
           "SELECT COUNT(DISTINCT CAMPNO) FROM recalls_clean WHERE MAKETXT = 'KTM' AND vehicle_category = 'motorcycle'",
-          "SELECT DISTINCT CAMPNO, MODELTXT, RCDATE, substr(DESC_DEFECT, 1, 260)\n                FROM recalls_clean WHERE MAKETXT = 'KTM' AND vehicle_category = 'motorcycle'\n                ORDER BY CAMPNO DESC\n                LIMIT 8"
+          "SELECT CAMPNO,\n                       ANY_VALUE(MODELTXT) AS MODELTXT,\n                       ANY_VALUE(RCDATE) AS RCDATE,\n                       substr(ANY_VALUE(DESC_DEFECT), 1, 260) AS DESC_DEFECT,\n                       MAX((0) + (0) + (0)) AS rel_score,\n                       COUNT(*) AS scope_rows\n                FROM recalls_clean WHERE MAKETXT = 'KTM' AND vehicle_category = 'motorcycle'\n                GROUP BY CAMPNO\n                ORDER BY rel_score DESC, scope_rows DESC, CAMPNO DESC\n                LIMIT 8"
         ],
         "cited_cmplids": [
           "2148378",
-          "2148377",
-          "2147884",
           "2160453",
-          "2148379"
+          "2147884",
+          "2148379",
+          "2148377"
         ],
         "cited_campnos": [
+          "22V588000",
           "25V825000",
-          "25V907000"
+          "18V033000",
+          "21V792000",
+          "25V598000",
+          "21V304000",
+          "25V907000",
+          "16V854000"
         ],
-        "answer_correctness": 0.0,
-        "exact_count_match": 0.0,
+        "answer_correctness": 1.0,
+        "exact_count_match": 1.0,
         "hit_at_5": null,
         "faithfulness": 1.0,
         "has_valid_citation": 1.0,
-        "latency_ms": 39.9
+        "latency_ms": 42.2
       }
     },
     {
@@ -2064,8 +2096,8 @@
           "1174786"
         ],
         "cited_cmplids": [
-          "1731086",
           "2094730",
+          "1731086",
           "1174786",
           "1656374",
           "1720717"
@@ -2076,38 +2108,42 @@
         "hit_at_5": 1.0,
         "faithfulness": 1.0,
         "has_valid_citation": 1.0,
-        "latency_ms": 224.5
+        "latency_ms": 222.9
       },
       "agentic_rag": {
         "route": "hybrid",
-        "predicted_answer": "DuckDB SQL verified 43 matching complaints for BMW (including 0 reported crashes).\n\nAssociated NHTSA Recall Campaigns: 20V476000 (R 1250 GS: BMW of North America, LLC (BMW) is recalling certain 2019-2020 R 1250 GS, GS Adventure and R 1250 RT, 2020 S 1000 RR and S 1000 XR motorcycl...) | 20V166000 (R NINE T PURE: BMW of North America, LLC (BMW) is recalling certain 2018-2020 RnineT Scrambler and RnineT, 2020 R1250R and R1250RS, 2019-2020 Rnine T Pure,...)\n\nKey Symptom Evidence from NHTSA Complaints: [CMPLID 1165732 - BMW K SERIES (2004)]: THE BRAKE FAILURE LIGHT LIT UP AND I LOST POWER BRAKES AND EVEN AT 10 MPH IT WAS EXTREMELY DIFFICULT TO STOP THE BIKE. THE MODULE CONTROLS THE SERVO LINKAGE ALSO. THIS IS A KNOW PR... [CMPLID 1731086 - BMW R 1250 RT (2019)]: EXISTING NHTSA RECALL NUMBER IS 20V476    RECALL WAS STARTED AUG 2020. BMW ISSUED STOP SALE ON MY MODEL AND RELATED MODELS.     FOUND OUT DURING SERVICE OCT 2020 THAT MY BIKE WAS A... [CMPLID 1656374 - BMW R 1250 RT (2019)]: LEAKING BREAK CALIPERS AFTER 618 MILES.   THE ISSUE WAS DISCOVERED DURING MY INITIAL 600 MILE MAINTENANCE SCHEDULE. BMW IS SELLING THESE BIKES WITH KNOW BREAK ISSUE THAT AFFECTS TH...\n\nVerified NHTSA Citations -> CMPLIDs: 1898531, 2055727, 1731086, 1898535, 1638192 | CAMPNOs: 20V476000, 20V166000.",
+        "predicted_answer": "DuckDB SQL verified 43 matching consumer complaints (including 0 reported crashes) and 30 distinct recall campaigns for BMW.\n\nAssociated NHTSA Recall Campaigns: 20V166000 (R NINE T SCRAMBLER: BMW of North America, LLC (BMW) is recalling certain 2018-2020 RnineT Scrambler and RnineT, 2020 R1250R and R1250RS, 2019-2020 Rnine T Pure,...) | 20E013000 (R NINE T SCRAMBLER: BMW of North America, LLC (BMW) is recalling certain Motorcycle Accessory Brake Fluid Reservoir Covers, part numbers 8405-752, 8405-753, 840...) | 20V146000 (S1000 R: BMW of North America, LLC  (BMW) is recalling certain 2020 F900R, F900XR, S1000RR, F750GS, F850GS, F850GS Adventure, R1250GS, R1250GS Advent...) | 20V476000 (R 1250 RT: BMW of North America, LLC (BMW) is recalling certain 2019-2020 R 1250 GS, GS Adventure and R 1250 RT, 2020 S 1000 RR and S 1000 XR motorcycl...) | 19V593000 (G310R: BMW of North America, LLC (BMW) is recalling certain 2019 C 400 X, 2018-2020 G 310 GS, and 2017-2020 G 310 R scooters and motorcycles.  The...)\n\nKey Symptom Evidence from NHTSA Complaints: [CMPLID 1165732 - BMW K SERIES (2004)]: THE BRAKE FAILURE LIGHT LIT UP AND I LOST POWER BRAKES AND EVEN AT 10 MPH IT WAS EXTREMELY DIFFICULT TO STOP THE BIKE. THE MODULE CONTROLS THE SERVO LINKAGE ALSO. THIS IS A KNOW PR... [CMPLID 1731086 - BMW R 1250 RT (2019)]: EXISTING NHTSA RECALL NUMBER IS 20V476    RECALL WAS STARTED AUG 2020. BMW ISSUED STOP SALE ON MY MODEL AND RELATED MODELS.     FOUND OUT DURING SERVICE OCT 2020 THAT MY BIKE WAS A... [CMPLID 1656374 - BMW R 1250 RT (2019)]: LEAKING BREAK CALIPERS AFTER 618 MILES.   THE ISSUE WAS DISCOVERED DURING MY INITIAL 600 MILE MAINTENANCE SCHEDULE. BMW IS SELLING THESE BIKES WITH KNOW BREAK ISSUE THAT AFFECTS TH...\n\nVerified NHTSA Citations -> CMPLIDs: 2057012, 2151750, 1898535, 1731086, 1638192 | CAMPNOs: 19V593000, 20E013000, 17V488000, 20V166000, 20V476000.",
         "sql_queries": [
           "SELECT COUNT(*) FROM complaints_clean WHERE MAKETXT = 'BMW' AND vehicle_category = 'motorcycle' AND try_cast(YEARTXT AS INT) BETWEEN 2018 AND 2022 AND COMPDESC LIKE '%BRAKE%'",
           "SELECT COUNT(DISTINCT CAMPNO) FROM recalls_clean WHERE MAKETXT = 'BMW' AND vehicle_category = 'motorcycle'",
-          "SELECT DISTINCT CAMPNO, MODELTXT, RCDATE, substr(DESC_DEFECT, 1, 260)\n                FROM recalls_clean WHERE MAKETXT = 'BMW' AND vehicle_category = 'motorcycle' AND (upper(DESC_DEFECT) LIKE '%BRAK%')\n                ORDER BY CAMPNO DESC\n                LIMIT 8"
+          "SELECT CAMPNO,\n                       ANY_VALUE(MODELTXT) AS MODELTXT,\n                       ANY_VALUE(RCDATE) AS RCDATE,\n                       substr(ANY_VALUE(DESC_DEFECT), 1, 260) AS DESC_DEFECT,\n                       MAX((CASE WHEN upper(COMPNAME) LIKE '%BRAK%' THEN 3 ELSE 0 END) + ((CASE WHEN upper(DESC_DEFECT) LIKE '%BRAK%' THEN 2 ELSE 0 END)) + (CASE WHEN (try_cast(YEARTXT AS INT) BETWEEN 2018 AND 2022) OR (try_cast(substr(RCDATE, 1, 4) AS INT) BETWEEN 2018 AND 2022) THEN 4 ELSE 0 END)) AS rel_score,\n                       COUNT(*) AS scope_rows\n                FROM recalls_clean WHERE MAKETXT = 'BMW' AND vehicle_category = 'motorcycle' AND (upper(DESC_DEFECT) LIKE '%BRAK%')\n                GROUP BY CAMPNO\n                ORDER BY rel_score DESC, scope_rows DESC, CAMPNO DESC\n                LIMIT 8"
         ],
         "cited_cmplids": [
-          "1898531",
-          "2055727",
-          "1731086",
-          "1898535",
-          "1638192",
           "2057012",
           "2151750",
-          "1165732",
+          "1898535",
+          "1731086",
+          "1638192",
+          "2055727",
+          "1751710",
           "1656374",
-          "1751710"
+          "1165732",
+          "1898531"
         ],
         "cited_campnos": [
+          "19V593000",
+          "20E013000",
+          "17V488000",
+          "20V166000",
           "20V476000",
-          "20V166000"
+          "20V146000"
         ],
         "answer_correctness": 1.0,
         "exact_count_match": 1.0,
         "hit_at_5": 1.0,
         "faithfulness": 1.0,
         "has_valid_citation": 1.0,
-        "latency_ms": 285.3
+        "latency_ms": 334.2
       }
     },
     {
@@ -2138,11 +2174,11 @@
           "1822332"
         ],
         "cited_cmplids": [
-          "1822332",
-          "1355392",
           "1608865",
+          "1355392",
           "1589243",
-          "1306909"
+          "1306909",
+          "1822332"
         ],
         "cited_campnos": [],
         "answer_correctness": 0.4,
@@ -2150,28 +2186,30 @@
         "hit_at_5": 1.0,
         "faithfulness": 1.0,
         "has_valid_citation": 1.0,
-        "latency_ms": 234.5
+        "latency_ms": 235.7
       },
       "agentic_rag": {
         "route": "hybrid",
-        "predicted_answer": "DuckDB SQL verified 60 matching complaints for HARLEY-DAVIDSON (including 6 reported crashes).\n\nAssociated NHTSA Recall Campaigns: 18V734000 (FLHTKL: Harley-Davidson Motor Company (Harley-Davidson) is recalling certain 2017-2018 Police Road King (FLHP), Road King (FLHR), Road King Special...)\n\nKey Symptom Evidence from NHTSA Complaints: [CMPLID 1589243 - HARLEY-DAVIDSON FLHTCUTG (2018)]: BACKED OUT OF DRIVEWAY AFTER PUTTING TRIKE IN NEUTRAL, CLUTCH FAILURE AFTER TAKING TRIKE TO DEALERSHIP IN JANURAY 2019 FOR CLUTCH RECALL.  WAS TOLD RECALL WAS COMPLETED AT THAT TIM... [CMPLID 1355392 - HARLEY-DAVIDSON FLHTCUTG (2015)]: FIRST INCIDENT 2015,  LOG IN EST 100 MILES, MC STARTED SMOKING. DEALERSHIP CHECKED OUT NO PROBLEMS.  SECOND INCIDENT ENGINE LOST POWER DOWN TO 35MPH COULD NOT GO HIGHER, DEALERSHIP... [CMPLID 1306909 - HARLEY-DAVIDSON FLHXS (2016)]: HARLEY DAVIDSON 2016 FLHXS,  MOTORCYCLE SAT IDLE FOR 12 DAYS, CLUTCH FAILED TO PROPERLY ENGAGE BOTH AT IDLE, WHILE STOPPED AND SEVERAL TIMES WHILE I WAS IN TRAFFIC ATTEMPTING TO CH...\n\nVerified NHTSA Citations -> CMPLIDs: 1306909, 1742712, 1768023, 1822332, 1589243 | CAMPNOs: 18V734000.",
+        "predicted_answer": "DuckDB SQL verified 60 matching consumer complaints (including 6 reported crashes) and 35 distinct recall campaigns for HARLEY-DAVIDSON.\n\nAssociated NHTSA Recall Campaigns: 18V734000 (FLTRXSE: Harley-Davidson Motor Company (Harley-Davidson) is recalling certain 2017-2018 Police Road King (FLHP), Road King (FLHR), Road King Special...) | 15V216000 (FLHTCUL TC: Harley-Davidson Motor Company (Harley-Davidson) notified the agency on April 9, 2015, that they are recalling certain model year 2014-2015 E...) | 16V471000 (FLHTP: Harley-Davidson Motor Company (Harley-Davidson) is recalling certain model year 2016 Electric Glide Ultra Classic (FLHTCU), Electra Glide Ul...)\n\nKey Symptom Evidence from NHTSA Complaints: [CMPLID 1589243 - HARLEY-DAVIDSON FLHTCUTG (2018)]: BACKED OUT OF DRIVEWAY AFTER PUTTING TRIKE IN NEUTRAL, CLUTCH FAILURE AFTER TAKING TRIKE TO DEALERSHIP IN JANURAY 2019 FOR CLUTCH RECALL.  WAS TOLD RECALL WAS COMPLETED AT THAT TIM... [CMPLID 1355392 - HARLEY-DAVIDSON FLHTCUTG (2015)]: FIRST INCIDENT 2015,  LOG IN EST 100 MILES, MC STARTED SMOKING. DEALERSHIP CHECKED OUT NO PROBLEMS.  SECOND INCIDENT ENGINE LOST POWER DOWN TO 35MPH COULD NOT GO HIGHER, DEALERSHIP... [CMPLID 1306909 - HARLEY-DAVIDSON FLHXS (2016)]: HARLEY DAVIDSON 2016 FLHXS,  MOTORCYCLE SAT IDLE FOR 12 DAYS, CLUTCH FAILED TO PROPERLY ENGAGE BOTH AT IDLE, WHILE STOPPED AND SEVERAL TIMES WHILE I WAS IN TRAFFIC ATTEMPTING TO CH...\n\nVerified NHTSA Citations -> CMPLIDs: 1742712, 1817832, 1817833, 1306909, 1589243 | CAMPNOs: 16V471000, 15V216000, 18V734000.",
         "sql_queries": [
           "SELECT COUNT(*) FROM complaints_clean WHERE MAKETXT = 'HARLEY-DAVIDSON' AND vehicle_category = 'motorcycle' AND try_cast(YEARTXT AS INT) BETWEEN 2017 AND 2019 AND upper(CDESCR) LIKE '%CLUTCH%'",
           "SELECT COUNT(DISTINCT CAMPNO) FROM recalls_clean WHERE MAKETXT = 'HARLEY-DAVIDSON' AND vehicle_category = 'motorcycle'",
-          "SELECT DISTINCT CAMPNO, MODELTXT, RCDATE, substr(DESC_DEFECT, 1, 260)\n                FROM recalls_clean WHERE MAKETXT = 'HARLEY-DAVIDSON' AND vehicle_category = 'motorcycle' AND (upper(DESC_DEFECT) LIKE '%CLUTCH%')\n                ORDER BY CAMPNO DESC\n                LIMIT 8"
+          "SELECT CAMPNO,\n                       ANY_VALUE(MODELTXT) AS MODELTXT,\n                       ANY_VALUE(RCDATE) AS RCDATE,\n                       substr(ANY_VALUE(DESC_DEFECT), 1, 260) AS DESC_DEFECT,\n                       MAX((CASE WHEN upper(COMPNAME) LIKE '%CLUTCH%' THEN 3 ELSE 0 END) + ((CASE WHEN upper(DESC_DEFECT) LIKE '%CLUTCH%' THEN 2 ELSE 0 END)) + (CASE WHEN (try_cast(YEARTXT AS INT) BETWEEN 2017 AND 2019) OR (try_cast(substr(RCDATE, 1, 4) AS INT) BETWEEN 2017 AND 2019) THEN 4 ELSE 0 END)) AS rel_score,\n                       COUNT(*) AS scope_rows\n                FROM recalls_clean WHERE MAKETXT = 'HARLEY-DAVIDSON' AND vehicle_category = 'motorcycle' AND (upper(DESC_DEFECT) LIKE '%CLUTCH%')\n                GROUP BY CAMPNO\n                ORDER BY rel_score DESC, scope_rows DESC, CAMPNO DESC\n                LIMIT 8"
         ],
         "cited_cmplids": [
-          "1306909",
           "1742712",
-          "1768023",
-          "1822332",
-          "1589243",
-          "1355392",
-          "1608865",
+          "1817832",
           "1817833",
-          "1817832"
+          "1306909",
+          "1589243",
+          "1822332",
+          "1768023",
+          "1608865",
+          "1355392"
         ],
         "cited_campnos": [
+          "16V471000",
+          "15V216000",
           "18V734000"
         ],
         "answer_correctness": 1.0,
@@ -2179,7 +2217,7 @@
         "hit_at_5": 1.0,
         "faithfulness": 1.0,
         "has_valid_citation": 1.0,
-        "latency_ms": 405.7
+        "latency_ms": 368.4
       }
     },
     {
@@ -2210,11 +2248,11 @@
           "2043649"
         ],
         "cited_cmplids": [
+          "2036610",
           "2147884",
           "2043649",
-          "2036609",
           "2036608",
-          "2036610"
+          "2036609"
         ],
         "cited_campnos": [],
         "answer_correctness": 0.4,
@@ -2222,43 +2260,44 @@
         "hit_at_5": 1.0,
         "faithfulness": 1.0,
         "has_valid_citation": 1.0,
-        "latency_ms": 247.2
+        "latency_ms": 270.5
       },
       "agentic_rag": {
         "route": "hybrid",
-        "predicted_answer": "DuckDB SQL verified 47 matching complaints for KTM (including 1 reported crashes).\n\nAssociated NHTSA Recall Campaigns: 22V900000 (1290 SUPER DUKE R: KTM North America, Inc. (KTM) is recalling all 2020-2022 1290 Super Duke R and Super Duke R EVO motorcycles.  The main wiring harness may be...) | 22V588000 (1290 SUPER ADVENTURE R: KTM North America, Inc. (KTM) is recalling certain 2019-2023 Husqvarna and KTM motorcycles with equipped with TKC80 tires.  Please refer to...) | 21V122000 (1290 SUPER DUKE R: KTM North America, Inc. (KTM) is recalling certain 2020 1290 Super Duke R motorcycles.  The wiring harness located in the rear of the motorc...)\n\nKey Symptom Evidence from NHTSA Complaints: [CMPLID 2147884 - KTM 390 ADVENTURE (2022)]: While riding my 2022 KTM 390 Adventure motorcycle, the throttle stopped working and the motorcycle came to a sudden stop on a busy road which almost caused me to be struck by anoth... [CMPLID 2036608 - KTM 790 ADVENTURE R (2023)]: The motorcycle is just over 1 year old. Has less than 1300 miles on it.  The bike does not start, the manufacture is not helping the dealership work on the problem. The motorcycle ... [CMPLID 2036610 - KTM 790 ADVENTURE R (2023)]: The motorcycle is just over 1 year old. Has less than 1300 miles on it.  The bike does not start, the manufacture is not helping the dealership work on the problem. The motorcycle ...\n\nVerified NHTSA Citations -> CMPLIDs: 2023426, 2142559, 1983070, 2036608, 2126319 | CAMPNOs: 22V900000, 16V854000, 19V087000, 22V588000, 17V194000.",
+        "predicted_answer": "DuckDB SQL verified 47 matching consumer complaints (including 1 reported crashes) and 9 distinct recall campaigns for KTM.\n\nAssociated NHTSA Recall Campaigns: 18V033000 (1290 SUPER DUKE R: KTM North America, Inc. (KTM) is recalling certain 2015-2016 1290 Super Duke R ABS, 2016 1290 Super Duke R SE ABS and 1290 Super Duke GT ABS...) | 22V900000 (1290 SUPER DUKE R: KTM North America, Inc. (KTM) is recalling all 2020-2022 1290 Super Duke R and Super Duke R EVO motorcycles.  The main wiring harness may be...) | 22V588000 (1290 SUPER ADVENTURE R: KTM North America, Inc. (KTM) is recalling certain 2019-2023 Husqvarna and KTM motorcycles with equipped with TKC80 tires.  Please refer to...) | 19V087000 (1290 SUPER ADVENTURE: KTM North America, Inc. (KTM) is recalling certain 2015-2016 1290 Super Adventure motorcycles.  Fuel may leak from the fuel tank cover mount...) | 17V194000 (1290 SUPER DUKE GT: KTM North America, Inc. (KTM) is recalling certain 2016-2017 KTM 1290 Super Duke GT motorcycles.  The preformed fuel hose can develop small...)\n\nKey Symptom Evidence from NHTSA Complaints: [CMPLID 2147884 - KTM 390 ADVENTURE (2022)]: While riding my 2022 KTM 390 Adventure motorcycle, the throttle stopped working and the motorcycle came to a sudden stop on a busy road which almost caused me to be struck by anoth... [CMPLID 2036608 - KTM 790 ADVENTURE R (2023)]: The motorcycle is just over 1 year old. Has less than 1300 miles on it.  The bike does not start, the manufacture is not helping the dealership work on the problem. The motorcycle ... [CMPLID 2036610 - KTM 790 ADVENTURE R (2023)]: The motorcycle is just over 1 year old. Has less than 1300 miles on it.  The bike does not start, the manufacture is not helping the dealership work on the problem. The motorcycle ...\n\nVerified NHTSA Citations -> CMPLIDs: 2142559, 2036610, 2036609, 2147884, 2043649 | CAMPNOs: 18V033000, 16V279000, 21V122000, 22V588000, 19V087000.",
         "sql_queries": [
           "SELECT COUNT(*) FROM complaints_clean WHERE MAKETXT = 'KTM' AND vehicle_category = 'motorcycle' AND (MODELTXT LIKE '%1290%')",
           "SELECT COUNT(DISTINCT CAMPNO) FROM recalls_clean WHERE MAKETXT = 'KTM' AND vehicle_category = 'motorcycle' AND (MODELTXT LIKE '%1290%')",
-          "SELECT DISTINCT CAMPNO, MODELTXT, RCDATE, substr(DESC_DEFECT, 1, 260)\n                FROM recalls_clean WHERE MAKETXT = 'KTM' AND vehicle_category = 'motorcycle' AND (MODELTXT LIKE '%1290%')\n                ORDER BY CAMPNO DESC\n                LIMIT 8"
+          "SELECT CAMPNO,\n                       ANY_VALUE(MODELTXT) AS MODELTXT,\n                       ANY_VALUE(RCDATE) AS RCDATE,\n                       substr(ANY_VALUE(DESC_DEFECT), 1, 260) AS DESC_DEFECT,\n                       MAX((0) + (0) + (0)) AS rel_score,\n                       COUNT(*) AS scope_rows\n                FROM recalls_clean WHERE MAKETXT = 'KTM' AND vehicle_category = 'motorcycle' AND (MODELTXT LIKE '%1290%')\n                GROUP BY CAMPNO\n                ORDER BY rel_score DESC, scope_rows DESC, CAMPNO DESC\n                LIMIT 8"
         ],
         "cited_cmplids": [
-          "2023426",
           "2142559",
-          "1983070",
-          "2036608",
-          "2126319",
           "2036610",
           "2036609",
-          "2023427",
           "2147884",
-          "2043649"
+          "2043649",
+          "2023426",
+          "2023427",
+          "1983070",
+          "2036608",
+          "2126319"
         ],
         "cited_campnos": [
-          "22V900000",
-          "16V854000",
-          "19V087000",
-          "22V588000",
-          "17V194000",
           "18V033000",
-          "21V122000"
+          "16V279000",
+          "21V122000",
+          "22V588000",
+          "19V087000",
+          "22V900000",
+          "17V194000",
+          "16V854000"
         ],
         "answer_correctness": 1.0,
         "exact_count_match": 1.0,
         "hit_at_5": 1.0,
         "faithfulness": 1.0,
         "has_valid_citation": 1.0,
-        "latency_ms": 291.7
+        "latency_ms": 297.2
       }
     },
     {
@@ -2289,10 +2328,10 @@
           "1468822"
         ],
         "cited_cmplids": [
-          "1987692",
           "2126794",
-          "2126793",
+          "1987692",
           "2126792",
+          "2126793",
           "1468822"
         ],
         "cited_campnos": [],
@@ -2301,39 +2340,39 @@
         "hit_at_5": 1.0,
         "faithfulness": 1.0,
         "has_valid_citation": 1.0,
-        "latency_ms": 225.4
+        "latency_ms": 234.4
       },
       "agentic_rag": {
         "route": "hybrid",
-        "predicted_answer": "DuckDB SQL verified 19 matching complaints for HONDA (including 5 reported crashes).\n\nAssociated NHTSA Recall Campaigns: 24V864000 (CBR1000RR: Honda (American Honda Motor Co.) is recalling certain 2007, 2009-2017 CBR600RR, 2008-2017, 2021 CBR1000RR, and 2010, 2012-2013 VFR1200 motor...) | 24V113000 (CBR1000RR: Honda (American Honda Motor Co.) is recalling certain 2018-2024 GL1800 (Goldwing), CBR600RR, and 2018-2019 CBR1000RR motorcycles.  The fuel...) | 17V681000 (CBR1000RR: Honda (American Honda Motor Co.) is recalling certain 2017 Honda CBR1000RR and CBR1000RR SP motorcycles.  There may be a gap between the fue...)\n\nKey Symptom Evidence from NHTSA Complaints: [CMPLID 2126792 - HONDA CBR600RR (2013)]: Dear Honda Motor Co., Inc. Customer Service,  \u200bI am writing to file a formal complaint regarding the service I received at Lilliston Honda in Vineland, New Jersey, concerning a rec... [CMPLID 2126794 - HONDA CBR600RR (2013)]: Dear Honda Motor Co., Inc. Customer Service,  \u200bI am writing to file a formal complaint regarding the service I received at Lilliston Honda in Vineland, New Jersey, concerning a rec... [CMPLID 2126793 - HONDA CBR600RR (2013)]: Dear Honda Motor Co., Inc. Customer Service,  \u200bI am writing to file a formal complaint regarding the service I received at Lilliston Honda in Vineland, New Jersey, concerning a rec...\n\nVerified NHTSA Citations -> CMPLIDs: 1989587, 1987692, 1998742, 1468822, 2122021 | CAMPNOs: 24V864000, 17V681000, 24V113000.",
+        "predicted_answer": "DuckDB SQL verified 19 matching consumer complaints (including 5 reported crashes) and 6 distinct recall campaigns for HONDA.\n\nAssociated NHTSA Recall Campaigns: 24V864000 (CBR1000RR: Honda (American Honda Motor Co.) is recalling certain 2007, 2009-2017 CBR600RR, 2008-2017, 2021 CBR1000RR, and 2010, 2012-2013 VFR1200 motor...) | 24V113000 (CBR1000RR: Honda (American Honda Motor Co.) is recalling certain 2018-2024 GL1800 (Goldwing), CBR600RR, and 2018-2019 CBR1000RR motorcycles.  The fuel...) | 17V681000 (CBR1000RR: Honda (American Honda Motor Co.) is recalling certain 2017 Honda CBR1000RR and CBR1000RR SP motorcycles.  There may be a gap between the fue...)\n\nKey Symptom Evidence from NHTSA Complaints: [CMPLID 2126792 - HONDA CBR600RR (2013)]: Dear Honda Motor Co., Inc. Customer Service,  \u200bI am writing to file a formal complaint regarding the service I received at Lilliston Honda in Vineland, New Jersey, concerning a rec... [CMPLID 2126794 - HONDA CBR600RR (2013)]: Dear Honda Motor Co., Inc. Customer Service,  \u200bI am writing to file a formal complaint regarding the service I received at Lilliston Honda in Vineland, New Jersey, concerning a rec... [CMPLID 2126793 - HONDA CBR600RR (2013)]: Dear Honda Motor Co., Inc. Customer Service,  \u200bI am writing to file a formal complaint regarding the service I received at Lilliston Honda in Vineland, New Jersey, concerning a rec...\n\nVerified NHTSA Citations -> CMPLIDs: 1987692, 1998742, 1989587, 2126792, 1679630 | CAMPNOs: 17V681000, 24V113000, 24V864000.",
         "sql_queries": [
           "SELECT COUNT(*) FROM complaints_clean WHERE MAKETXT = 'HONDA' AND vehicle_category = 'motorcycle' AND (MODELTXT LIKE '%CBR1000%' OR MODELTXT LIKE '%GOLD%' OR MODELTXT LIKE '%GL1800%')",
           "SELECT COUNT(DISTINCT CAMPNO) FROM recalls_clean WHERE MAKETXT = 'HONDA' AND vehicle_category = 'motorcycle' AND (MODELTXT LIKE '%CBR1000%' OR MODELTXT LIKE '%GOLD%' OR MODELTXT LIKE '%GL1800%')",
-          "SELECT DISTINCT CAMPNO, MODELTXT, RCDATE, substr(DESC_DEFECT, 1, 260)\n                FROM recalls_clean WHERE MAKETXT = 'HONDA' AND vehicle_category = 'motorcycle' AND (MODELTXT LIKE '%CBR1000%' OR MODELTXT LIKE '%GOLD%' OR MODELTXT LIKE '%GL1800%') AND (upper(DESC_DEFECT) LIKE '%FUEL%')\n                ORDER BY CAMPNO DESC\n                LIMIT 8"
+          "SELECT CAMPNO,\n                       ANY_VALUE(MODELTXT) AS MODELTXT,\n                       ANY_VALUE(RCDATE) AS RCDATE,\n                       substr(ANY_VALUE(DESC_DEFECT), 1, 260) AS DESC_DEFECT,\n                       MAX((CASE WHEN upper(COMPNAME) LIKE '%FUEL%' THEN 3 ELSE 0 END) + ((CASE WHEN upper(DESC_DEFECT) LIKE '%FUEL%' THEN 2 ELSE 0 END)) + (0)) AS rel_score,\n                       COUNT(*) AS scope_rows\n                FROM recalls_clean WHERE MAKETXT = 'HONDA' AND vehicle_category = 'motorcycle' AND (MODELTXT LIKE '%CBR1000%' OR MODELTXT LIKE '%GOLD%' OR MODELTXT LIKE '%GL1800%') AND (upper(DESC_DEFECT) LIKE '%FUEL%')\n                GROUP BY CAMPNO\n                ORDER BY rel_score DESC, scope_rows DESC, CAMPNO DESC\n                LIMIT 8"
         ],
         "cited_cmplids": [
-          "1989587",
           "1987692",
           "1998742",
-          "1468822",
-          "2122021",
-          "2126793",
-          "1711153",
-          "2126794",
+          "1989587",
           "2126792",
-          "1679630"
+          "1679630",
+          "2126794",
+          "1468822",
+          "1711153",
+          "2122021",
+          "2126793"
         ],
         "cited_campnos": [
-          "24V864000",
           "17V681000",
-          "24V113000"
+          "24V113000",
+          "24V864000"
         ],
         "answer_correctness": 1.0,
         "exact_count_match": 1.0,
         "hit_at_5": 1.0,
         "faithfulness": 1.0,
         "has_valid_citation": 1.0,
-        "latency_ms": 323.4
+        "latency_ms": 276.4
       }
     },
     {
@@ -2364,11 +2403,11 @@
           "1381094"
         ],
         "cited_cmplids": [
-          "1700152",
           "1615075",
+          "1700152",
           "1905197",
-          "1381094",
-          "1864960"
+          "1864960",
+          "1381094"
         ],
         "cited_campnos": [],
         "answer_correctness": 0.4,
@@ -2376,26 +2415,26 @@
         "hit_at_5": 1.0,
         "faithfulness": 1.0,
         "has_valid_citation": 1.0,
-        "latency_ms": 234.5
+        "latency_ms": 228.6
       },
       "agentic_rag": {
         "route": "hybrid",
-        "predicted_answer": "DuckDB SQL verified 23 matching complaints for DUCATI (including 0 reported crashes).\n\nAssociated NHTSA Recall Campaigns: 16V891000 (SCRAMBLER: Ducati North America (Ducati) is recalling certain model year 2015-2016 Ducati Scrambler motorcycles manufactured February 17, 2015, to Nove...)\n\nKey Symptom Evidence from NHTSA Complaints: [CMPLID 1905197 - DUCATI SCRAMBLER (2015)]: The contact owns a 2015 Ducati Scrambler. The contact stated while riding 30 MPH, the motorcycle lost motive power and stalled with the \"Side Stand Error\" message displayed. The co... [CMPLID 1615075 - DUCATI SCRAMBLER (2015)]: TL* THE CONTACT OWNS A 2015 DUCATI SCRAMBLER MOTORCYCLE. WHEN THE VEHICLE WAS SHIFTED INTO HIGHER GEARS, THE VEHICLE MADE ABNORMAL NOISES AND WENT INTO NEUTRAL WITHOUT WARNING. THE... [CMPLID 1700152 - DUCATI SCRAMBLER (2016)]: TL* THE CONTACT OWNS A 2016 DUCATI SCRAMBLER SIXTY2. THE CONTACT STATED THAT WHILE RIDING THE MOTORCYCLE AT 5 MPH, THE REAR BRAKES FAILED TO ACTIVATE UPON DEPRESSING THE FOOT PEDAL...\n\nVerified NHTSA Citations -> CMPLIDs: 1381094, 1700152, 1905197, 1911543, 1992571 | CAMPNOs: 16V891000.",
+        "predicted_answer": "DuckDB SQL verified 23 matching consumer complaints (including 0 reported crashes) and 4 distinct recall campaigns for DUCATI.\n\nAssociated NHTSA Recall Campaigns: 16V891000 (SCRAMBLER: Ducati North America (Ducati) is recalling certain model year 2015-2016 Ducati Scrambler motorcycles manufactured February 17, 2015, to Nove...)\n\nKey Symptom Evidence from NHTSA Complaints: [CMPLID 1905197 - DUCATI SCRAMBLER (2015)]: The contact owns a 2015 Ducati Scrambler. The contact stated while riding 30 MPH, the motorcycle lost motive power and stalled with the \"Side Stand Error\" message displayed. The co... [CMPLID 1615075 - DUCATI SCRAMBLER (2015)]: TL* THE CONTACT OWNS A 2015 DUCATI SCRAMBLER MOTORCYCLE. WHEN THE VEHICLE WAS SHIFTED INTO HIGHER GEARS, THE VEHICLE MADE ABNORMAL NOISES AND WENT INTO NEUTRAL WITHOUT WARNING. THE... [CMPLID 1700152 - DUCATI SCRAMBLER (2016)]: TL* THE CONTACT OWNS A 2016 DUCATI SCRAMBLER SIXTY2. THE CONTACT STATED THAT WHILE RIDING THE MOTORCYCLE AT 5 MPH, THE REAR BRAKES FAILED TO ACTIVATE UPON DEPRESSING THE FOOT PEDAL...\n\nVerified NHTSA Citations -> CMPLIDs: 1911543, 1700152, 2011888, 1381094, 1864960 | CAMPNOs: 16V891000.",
         "sql_queries": [
           "SELECT COUNT(*) FROM complaints_clean WHERE MAKETXT = 'DUCATI' AND vehicle_category = 'motorcycle' AND (MODELTXT LIKE '%SCRAMBLER%')",
           "SELECT COUNT(DISTINCT CAMPNO) FROM recalls_clean WHERE MAKETXT = 'DUCATI' AND vehicle_category = 'motorcycle' AND (MODELTXT LIKE '%SCRAMBLER%')",
-          "SELECT DISTINCT CAMPNO, MODELTXT, RCDATE, substr(DESC_DEFECT, 1, 260)\n                FROM recalls_clean WHERE MAKETXT = 'DUCATI' AND vehicle_category = 'motorcycle' AND (MODELTXT LIKE '%SCRAMBLER%') AND (upper(DESC_DEFECT) LIKE '%SIDE STAND%')\n                ORDER BY CAMPNO DESC\n                LIMIT 8"
+          "SELECT CAMPNO,\n                       ANY_VALUE(MODELTXT) AS MODELTXT,\n                       ANY_VALUE(RCDATE) AS RCDATE,\n                       substr(ANY_VALUE(DESC_DEFECT), 1, 260) AS DESC_DEFECT,\n                       MAX((CASE WHEN upper(COMPNAME) LIKE '%SIDE STAND%' THEN 3 ELSE 0 END) + ((CASE WHEN upper(DESC_DEFECT) LIKE '%SIDE STAND%' THEN 2 ELSE 0 END)) + (0)) AS rel_score,\n                       COUNT(*) AS scope_rows\n                FROM recalls_clean WHERE MAKETXT = 'DUCATI' AND vehicle_category = 'motorcycle' AND (MODELTXT LIKE '%SCRAMBLER%') AND (upper(DESC_DEFECT) LIKE '%SIDE STAND%')\n                GROUP BY CAMPNO\n                ORDER BY rel_score DESC, scope_rows DESC, CAMPNO DESC\n                LIMIT 8"
         ],
         "cited_cmplids": [
-          "1381094",
-          "1700152",
-          "1905197",
           "1911543",
-          "1992571",
-          "1872795",
+          "1700152",
           "2011888",
+          "1381094",
+          "1864960",
+          "1905197",
           "1615075",
-          "1864960"
+          "1992571",
+          "1872795"
         ],
         "cited_campnos": [
           "16V891000"
@@ -2405,7 +2444,7 @@
         "hit_at_5": 1.0,
         "faithfulness": 1.0,
         "has_valid_citation": 1.0,
-        "latency_ms": 266.5
+        "latency_ms": 399.5
       }
     },
     {
@@ -2436,11 +2475,11 @@
           "1493898"
         ],
         "cited_cmplids": [
-          "1172013",
           "2146426",
-          "1609580",
+          "1172013",
           "1493898",
-          "1609581"
+          "1609581",
+          "1609580"
         ],
         "cited_campnos": [],
         "answer_correctness": 0.4,
@@ -2448,27 +2487,27 @@
         "hit_at_5": 1.0,
         "faithfulness": 1.0,
         "has_valid_citation": 1.0,
-        "latency_ms": 239.0
+        "latency_ms": 345.6
       },
       "agentic_rag": {
         "route": "hybrid",
-        "predicted_answer": "DuckDB SQL verified 11 matching complaints for TRIUMPH (including 0 reported crashes).\n\nAssociated NHTSA Recall Campaigns: 18V302000 (STREET TRIPLE S: Triumph Motorcycles America, LTD (Triumph) is recalling certain 2018 Street Triple R, Street Triple R - Low Seat and Street Triple RS motorc...)\n\nKey Symptom Evidence from NHTSA Complaints: [CMPLID 1172013 - TRIUMPH STREET TRIPLE (2009)]: I WAS RIDING MY MOTORCYCLE WHEN IT SUDDENLY DIED.  I COULDN'T RESTART IT.  MY BUDDY BROUGHT AN OHMS TESTER AND SAID THE BATTERY WASN'T BEING CHARGED.  WE HAD THE VEHICLE DROPPED OF... [CMPLID 1609580 - TRIUMPH TROPHY SE A1 (2017)]: THIS IS A CONTINUATION OF COMPLAINT 11266466.  I HAVE LOOKED ONLINE AND FOUND NUMEROUS REPORTS OF THE TRIUMPH TROPHY IGNITION SWITCH WIRING FAILURES, INCLUDING AT LEAST ONE OTHER C... [CMPLID 2146426 - TRIUMPH TRIDENT 660 (2023)]: I had the dealership, Jay Hatfield Motorsports of Wichita, Kansas take care of the recall not long after I bought my motorcycle, in 2023. Two years later I took the motorcycle back...\n\nVerified NHTSA Citations -> CMPLIDs: 1764864, 1609581, 1764865, 1609580, 1854649 | CAMPNOs: 18V302000.",
+        "predicted_answer": "DuckDB SQL verified 11 matching consumer complaints (including 0 reported crashes) and 2 distinct recall campaigns for TRIUMPH.\n\nAssociated NHTSA Recall Campaigns: 18V302000 (STREET TRIPLE S: Triumph Motorcycles America, LTD (Triumph) is recalling certain 2018 Street Triple R, Street Triple R - Low Seat and Street Triple RS motorc...)\n\nKey Symptom Evidence from NHTSA Complaints: [CMPLID 1172013 - TRIUMPH STREET TRIPLE (2009)]: I WAS RIDING MY MOTORCYCLE WHEN IT SUDDENLY DIED.  I COULDN'T RESTART IT.  MY BUDDY BROUGHT AN OHMS TESTER AND SAID THE BATTERY WASN'T BEING CHARGED.  WE HAD THE VEHICLE DROPPED OF... [CMPLID 1609580 - TRIUMPH TROPHY SE A1 (2017)]: THIS IS A CONTINUATION OF COMPLAINT 11266466.  I HAVE LOOKED ONLINE AND FOUND NUMEROUS REPORTS OF THE TRIUMPH TROPHY IGNITION SWITCH WIRING FAILURES, INCLUDING AT LEAST ONE OTHER C... [CMPLID 2146426 - TRIUMPH TRIDENT 660 (2023)]: I had the dealership, Jay Hatfield Motorsports of Wichita, Kansas take care of the recall not long after I bought my motorcycle, in 2023. Two years later I took the motorcycle back...\n\nVerified NHTSA Citations -> CMPLIDs: 1854649, 1609580, 1764865, 1652032, 2061906 | CAMPNOs: 18V302000.",
         "sql_queries": [
           "SELECT COUNT(*) FROM complaints_clean WHERE MAKETXT = 'TRIUMPH' AND vehicle_category = 'motorcycle' AND (MODELTXT LIKE '%STREET TRIPLE%')",
           "SELECT COUNT(DISTINCT CAMPNO) FROM recalls_clean WHERE MAKETXT = 'TRIUMPH' AND vehicle_category = 'motorcycle' AND (MODELTXT LIKE '%STREET TRIPLE%')",
-          "SELECT DISTINCT CAMPNO, MODELTXT, RCDATE, substr(DESC_DEFECT, 1, 260)\n                FROM recalls_clean WHERE MAKETXT = 'TRIUMPH' AND vehicle_category = 'motorcycle' AND (MODELTXT LIKE '%STREET TRIPLE%') AND (upper(DESC_DEFECT) LIKE '%SWITCH%')\n                ORDER BY CAMPNO DESC\n                LIMIT 8"
+          "SELECT CAMPNO,\n                       ANY_VALUE(MODELTXT) AS MODELTXT,\n                       ANY_VALUE(RCDATE) AS RCDATE,\n                       substr(ANY_VALUE(DESC_DEFECT), 1, 260) AS DESC_DEFECT,\n                       MAX((CASE WHEN upper(COMPNAME) LIKE '%SWITCH%' THEN 3 ELSE 0 END) + ((CASE WHEN upper(DESC_DEFECT) LIKE '%SWITCH%' THEN 2 ELSE 0 END)) + (0)) AS rel_score,\n                       COUNT(*) AS scope_rows\n                FROM recalls_clean WHERE MAKETXT = 'TRIUMPH' AND vehicle_category = 'motorcycle' AND (MODELTXT LIKE '%STREET TRIPLE%') AND (upper(DESC_DEFECT) LIKE '%SWITCH%')\n                GROUP BY CAMPNO\n                ORDER BY rel_score DESC, scope_rows DESC, CAMPNO DESC\n                LIMIT 8"
         ],
         "cited_cmplids": [
-          "1764864",
-          "1609581",
-          "1764865",
-          "1609580",
           "1854649",
+          "1609580",
+          "1764865",
           "1652032",
-          "1172013",
           "2061906",
           "2146426",
-          "1493898"
+          "1172013",
+          "1493898",
+          "1609581",
+          "1764864"
         ],
         "cited_campnos": [
           "18V302000"
@@ -2478,7 +2517,7 @@
         "hit_at_5": 1.0,
         "faithfulness": 1.0,
         "has_valid_citation": 1.0,
-        "latency_ms": 292.5
+        "latency_ms": 292.4
       }
     },
     {
@@ -2509,10 +2548,10 @@
           "2103184"
         ],
         "cited_cmplids": [
-          "2155387",
+          "2155388",
           "2103184",
           "2149671",
-          "2155388",
+          "2155387",
           "2141432"
         ],
         "cited_campnos": [],
@@ -2521,26 +2560,26 @@
         "hit_at_5": 1.0,
         "faithfulness": 1.0,
         "has_valid_citation": 1.0,
-        "latency_ms": 225.5
+        "latency_ms": 217.2
       },
       "agentic_rag": {
         "route": "hybrid",
-        "predicted_answer": "DuckDB SQL verified 221 matching complaints for TESLA (including 20 reported crashes).\n\nAssociated NHTSA Recall Campaigns: 23V235000 (MODEL 3: Tesla, Inc. (Tesla) is recalling certain 2018-2019 Model 3 vehicles.  The front suspension lateral link fasteners may loosen, allowing the l...) | 22V895000 (MODEL Y: Tesla, Inc. (Tesla) is recalling certain 2023 Model Y vehicles.  The front suspension lateral link fasteners may not have been properly atta...) | 21V912000 (MODEL Y: Tesla, Inc. (Tesla) is recalling certain 2020-2022 Model Y vehicles.  The front and rear suspension knuckles may fracture, causing the suspe...)\n\nKey Symptom Evidence from NHTSA Complaints: [CMPLID 2149671 - TESLA MODEL 3 (2019)]: Lower lateral link , and front lower compliance link and upper control arm assembly all broken and needed repair.  Tesla service shop confirmed lower links were broken on both side... [CMPLID 2141432 - TESLA MODEL 3 (2019)]: My car has same symptoms as previous recall and Tesla is denying repair... [CMPLID 2155388 - TESLA MODEL 3 (2020)]: My Tesla Model 3 is experiencing premature suspension failures involving the lower lateral links and stabilizer links. These components were already replaced once, and they are fai...\n\nVerified NHTSA Citations -> CMPLIDs: 2158989, 2155388, 2154674, 2103184, 2155387 | CAMPNOs: 21V912000, 22V895000, 21V835000, 23V235000.",
+        "predicted_answer": "DuckDB SQL verified 221 matching consumer complaints (including 20 reported crashes) and 46 distinct recall campaigns for TESLA.\n\nAssociated NHTSA Recall Campaigns: 21V912000 (MODEL Y: Tesla, Inc. (Tesla) is recalling certain 2020-2022 Model Y vehicles.  The front and rear suspension knuckles may fracture, causing the suspe...) | 21V835000 (MODEL 3: Tesla, Inc. (Tesla) is recalling certain 2020-2021 Model Y and 2019-2021 Model 3 vehicles.  The front suspension lateral link fasteners may...) | 23V235000 (MODEL 3: Tesla, Inc. (Tesla) is recalling certain 2018-2019 Model 3 vehicles.  The front suspension lateral link fasteners may loosen, allowing the l...) | 22V895000 (MODEL Y: Tesla, Inc. (Tesla) is recalling certain 2023 Model Y vehicles.  The front suspension lateral link fasteners may not have been properly atta...)\n\nKey Symptom Evidence from NHTSA Complaints: [CMPLID 2149671 - TESLA MODEL 3 (2019)]: Lower lateral link , and front lower compliance link and upper control arm assembly all broken and needed repair.  Tesla service shop confirmed lower links were broken on both side... [CMPLID 2141432 - TESLA MODEL 3 (2019)]: My car has same symptoms as previous recall and Tesla is denying repair... [CMPLID 2155388 - TESLA MODEL 3 (2020)]: My Tesla Model 3 is experiencing premature suspension failures involving the lower lateral links and stabilizer links. These components were already replaced once, and they are fai...\n\nVerified NHTSA Citations -> CMPLIDs: 2160303, 2158989, 2149671, 2103184, 2154674 | CAMPNOs: 21V912000, 22V895000, 21V835000, 23V235000.",
         "sql_queries": [
           "SELECT COUNT(*) FROM complaints_clean WHERE MAKETXT = 'TESLA' AND vehicle_category = 'passenger_car' AND (MODELTXT LIKE '%MODEL 3%' OR MODELTXT LIKE '%MODEL Y%') AND try_cast(YEARTXT AS INT) BETWEEN 2020 AND 2023 AND COMPDESC LIKE '%SUSPENSION%'",
           "SELECT COUNT(DISTINCT CAMPNO) FROM recalls_clean WHERE MAKETXT = 'TESLA' AND vehicle_category = 'passenger_car' AND (MODELTXT LIKE '%MODEL 3%' OR MODELTXT LIKE '%MODEL Y%')",
-          "SELECT DISTINCT CAMPNO, MODELTXT, RCDATE, substr(DESC_DEFECT, 1, 260)\n                FROM recalls_clean WHERE MAKETXT = 'TESLA' AND vehicle_category = 'passenger_car' AND (MODELTXT LIKE '%MODEL 3%' OR MODELTXT LIKE '%MODEL Y%') AND (upper(DESC_DEFECT) LIKE '%SUSPENSION%')\n                ORDER BY CAMPNO DESC\n                LIMIT 8"
+          "SELECT CAMPNO,\n                       ANY_VALUE(MODELTXT) AS MODELTXT,\n                       ANY_VALUE(RCDATE) AS RCDATE,\n                       substr(ANY_VALUE(DESC_DEFECT), 1, 260) AS DESC_DEFECT,\n                       MAX((CASE WHEN upper(COMPNAME) LIKE '%SUSPENSION%' THEN 3 ELSE 0 END) + ((CASE WHEN upper(DESC_DEFECT) LIKE '%SUSPENSION%' THEN 2 ELSE 0 END)) + (CASE WHEN (try_cast(YEARTXT AS INT) BETWEEN 2020 AND 2023) OR (try_cast(substr(RCDATE, 1, 4) AS INT) BETWEEN 2020 AND 2023) THEN 4 ELSE 0 END)) AS rel_score,\n                       COUNT(*) AS scope_rows\n                FROM recalls_clean WHERE MAKETXT = 'TESLA' AND vehicle_category = 'passenger_car' AND (MODELTXT LIKE '%MODEL 3%' OR MODELTXT LIKE '%MODEL Y%') AND (upper(DESC_DEFECT) LIKE '%SUSPENSION%')\n                GROUP BY CAMPNO\n                ORDER BY rel_score DESC, scope_rows DESC, CAMPNO DESC\n                LIMIT 8"
         ],
         "cited_cmplids": [
+          "2160303",
           "2158989",
-          "2155388",
-          "2154674",
+          "2149671",
           "2103184",
+          "2154674",
           "2155387",
           "2157609",
-          "2160303",
-          "2141432",
-          "2149671"
+          "2155388",
+          "2141432"
         ],
         "cited_campnos": [
           "21V912000",
@@ -2553,7 +2592,7 @@
         "hit_at_5": 1.0,
         "faithfulness": 1.0,
         "has_valid_citation": 1.0,
-        "latency_ms": 287.2
+        "latency_ms": 258.1
       }
     },
     {
@@ -2584,11 +2623,11 @@
           "2156953"
         ],
         "cited_cmplids": [
+          "2152413",
+          "2143487",
           "2146926",
           "2156953",
-          "2159591",
-          "2143487",
-          "2152413"
+          "2159591"
         ],
         "cited_campnos": [],
         "answer_correctness": 0.4,
@@ -2596,43 +2635,43 @@
         "hit_at_5": 1.0,
         "faithfulness": 1.0,
         "has_valid_citation": 1.0,
-        "latency_ms": 239.1
+        "latency_ms": 237.5
       },
       "agentic_rag": {
         "route": "hybrid",
-        "predicted_answer": "DuckDB SQL verified 850 matching complaints for FORD (including 61 reported crashes).\n\nAssociated NHTSA Recall Campaigns: 25V823000 (F-150: Ford Motor Company (Ford) is recalling certain 2025 Lincoln Navigator, F-150, Expedition, Bronco, and Ranger vehicles. The Electronic Brake...) | 25V488000 (F-150: Ford Motor Company (Ford) is recalling certain 2025 Lincoln Navigator, F-150, Expedition, Bronco, and Ranger vehicles. The Electronic Brake...) | 25V438000 (F-150 LIGHTNING BEV: Ford Motor Company (Ford) is recalling certain 2025 F-150 Lightning BEV vehicles. The front brake jounce hose bracket screws may loosen and...)\n\nKey Symptom Evidence from NHTSA Complaints: [CMPLID 2159591 - FORD F-150 (2018)]: Master brake cylinder leaked into brake booster making my brakes not work and almost causing an accident. There is a similar recall on 2018 Ford F150 with eco boost. This appears t... [CMPLID 2146926 - FORD F-150 (2014)]: Bought truck on 2/25,. 7/15/25, wife went to store took truck. When she went to stop truck noticed brake pedal was going down but truck stop. Brake light went on so she turned arou... [CMPLID 2152413 - FORD F-150 (2023)]: The contact's mother owns a 2023 Ford F-150. The contact stated that the owner received notification of NHTSA Campaign Number: 25V512000 (Power Train); however, the part to do the ...\n\nVerified NHTSA Citations -> CMPLIDs: 2143487, 2159757, 2152413, 2158970, 2161681 | CAMPNOs: 22V150000, 25V823000, 25V488000, 23V509000, 25V236000.",
+        "predicted_answer": "DuckDB SQL verified 850 matching consumer complaints (including 61 reported crashes) and 115 distinct recall campaigns for FORD.\n\nAssociated NHTSA Recall Campaigns: 20V332000 (F-150: Ford Motor Company (Ford) is recalling certain 2014-2017 F-150 pickup trucks equipped with 3.5L Ecoboost engines.  The brake master cylinder...) | 25V236000 (F-150: Ford Motor Company (Ford) is recalling certain 2017-2018 F-150, Expedition, and Lincoln Navigator vehicles.  The brake master cylinder may a...) | 22V150000 (F-150: Ford Motor Company (Ford) is recalling certain 2016-2017 Ford Expedition, Lincoln Navigator, and 2016-2018 F-150 vehicles equipped with 3.5L...) | 16V345000 (F-150: Ford Motor Company (Ford) is recalling certain model year 2013-2014 F-150 vehicles manufactured August 1, 2013, to August 31, 2014 equipped...) | 19V805000 (F-150: Ford Motor Company (Ford) is recalling certain 2019-2020 F-150 vehicles. The fastener securing the Power Distribution Box (PDB) 12V cable an...)\n\nKey Symptom Evidence from NHTSA Complaints: [CMPLID 2159591 - FORD F-150 (2018)]: Master brake cylinder leaked into brake booster making my brakes not work and almost causing an accident. There is a similar recall on 2018 Ford F150 with eco boost. This appears t... [CMPLID 2146926 - FORD F-150 (2014)]: Bought truck on 2/25,. 7/15/25, wife went to store took truck. When she went to stop truck noticed brake pedal was going down but truck stop. Brake light went on so she turned arou... [CMPLID 2152413 - FORD F-150 (2023)]: The contact's mother owns a 2023 Ford F-150. The contact stated that the owner received notification of NHTSA Campaign Number: 25V512000 (Power Train); however, the part to do the ...\n\nVerified NHTSA Citations -> CMPLIDs: 2143487, 2146926, 2156953, 2159591, 2152413 | CAMPNOs: 16V345000, 15V614000, 17V053000, 19V805000, 20V332000.",
         "sql_queries": [
           "SELECT COUNT(*) FROM complaints_clean WHERE MAKETXT = 'FORD' AND vehicle_category = 'passenger_car' AND (MODELTXT = 'F-150') AND try_cast(YEARTXT AS INT) BETWEEN 2015 AND 2020 AND COMPDESC LIKE '%BRAKE%'",
           "SELECT COUNT(DISTINCT CAMPNO) FROM recalls_clean WHERE MAKETXT = 'FORD' AND vehicle_category = 'passenger_car' AND (MODELTXT LIKE '%F-150%')",
-          "SELECT DISTINCT CAMPNO, MODELTXT, RCDATE, substr(DESC_DEFECT, 1, 260)\n                FROM recalls_clean WHERE MAKETXT = 'FORD' AND vehicle_category = 'passenger_car' AND (MODELTXT LIKE '%F-150%') AND (upper(DESC_DEFECT) LIKE '%BRAK%')\n                ORDER BY CAMPNO DESC\n                LIMIT 8"
+          "SELECT CAMPNO,\n                       ANY_VALUE(MODELTXT) AS MODELTXT,\n                       ANY_VALUE(RCDATE) AS RCDATE,\n                       substr(ANY_VALUE(DESC_DEFECT), 1, 260) AS DESC_DEFECT,\n                       MAX((CASE WHEN upper(COMPNAME) LIKE '%BRAK%' OR upper(COMPNAME) LIKE '%MASTER CYLINDER%' THEN 3 ELSE 0 END) + ((CASE WHEN upper(DESC_DEFECT) LIKE '%BRAK%' THEN 2 ELSE 0 END) + (CASE WHEN upper(DESC_DEFECT) LIKE '%MASTER CYLINDER%' THEN 2 ELSE 0 END)) + (CASE WHEN (try_cast(YEARTXT AS INT) BETWEEN 2015 AND 2020) OR (try_cast(substr(RCDATE, 1, 4) AS INT) BETWEEN 2015 AND 2020) THEN 4 ELSE 0 END)) AS rel_score,\n                       COUNT(*) AS scope_rows\n                FROM recalls_clean WHERE MAKETXT = 'FORD' AND vehicle_category = 'passenger_car' AND (MODELTXT LIKE '%F-150%') AND (upper(DESC_DEFECT) LIKE '%BRAK%' OR upper(DESC_DEFECT) LIKE '%MASTER CYLINDER%')\n                GROUP BY CAMPNO\n                ORDER BY rel_score DESC, scope_rows DESC, CAMPNO DESC\n                LIMIT 8"
         ],
         "cited_cmplids": [
           "2143487",
-          "2159757",
+          "2146926",
+          "2156953",
+          "2159591",
           "2152413",
           "2158970",
           "2161681",
-          "2160272",
-          "2146926",
-          "2156953",
-          "2159591"
+          "2159757",
+          "2160272"
         ],
         "cited_campnos": [
+          "16V345000",
+          "15V614000",
+          "17V053000",
+          "19V805000",
+          "20V332000",
           "22V150000",
           "25V823000",
-          "25V488000",
-          "23V509000",
-          "25V236000",
-          "25V438000",
-          "22V193000",
-          "25V132000"
+          "25V236000"
         ],
-        "answer_correctness": 0.85,
+        "answer_correctness": 1.0,
         "exact_count_match": 1.0,
         "hit_at_5": 1.0,
         "faithfulness": 1.0,
         "has_valid_citation": 1.0,
-        "latency_ms": 300.3
+        "latency_ms": 279.5
       }
     },
     {
@@ -2664,10 +2703,10 @@
         ],
         "cited_cmplids": [
           "2160562",
-          "1874707",
-          "2160563",
           "1880762",
-          "1904933"
+          "1904933",
+          "2160563",
+          "1874707"
         ],
         "cited_campnos": [],
         "answer_correctness": 0.4,
@@ -2675,39 +2714,39 @@
         "hit_at_5": 1.0,
         "faithfulness": 1.0,
         "has_valid_citation": 1.0,
-        "latency_ms": 225.8
+        "latency_ms": 198.9
       },
       "agentic_rag": {
         "route": "hybrid",
-        "predicted_answer": "DuckDB SQL verified 456 matching complaints for CHEVROLET (including 5 reported crashes).\n\nAssociated NHTSA Recall Campaigns: 24V812000 (BOLT EUV: General Motors, LLC (GM) is recalling certain 2020-2022 Chevrolet Bolt EV and 2022 Bolt EUV vehicles previously repaired under Recall 21V-65...) | 24V481000 (BOLT EV: General Motors, LLC (GM) is recalling certain 2020-2022 Chevrolet Bolt EV and 2022 Chevrolet Bolt EUV vehicles that were previously remedied...) | 21V650000 (BOLT EV: General Motors, LLC (GM) is recalling certain 2020-2022 Chevrolet Bolt EV and 2022 Chevrolet Bolt EUV vehicles.  The high voltage battery co...)\n\nKey Symptom Evidence from NHTSA Complaints: [CMPLID 1880762 - CHEVROLET BOLT EV (2020)]: The high voltage battery has a possible defect that can cause the car to burst into flame without warning.    December 2020 - 2020 Chevy bolt purchased with open recall on Chevy Bo... [CMPLID 1969918 - CHEVROLET BOLT EV (2020)]: I recently purchased a 2020 Chevy Bolt. I was never told that the battery could catch on fire and that they have a range limit. My work has banned this vehicle from their parking l... [CMPLID 2160563 - CHEVROLET BOLT EV (2017)]: I am reporting a safety issue involving the high-voltage battery system of my vehicle. Vehicle: 2017 Chevrolet Bolt EV VIN: [XXX]  Mileage: 87,125 miles The vehicle has generated a...\n\nVerified NHTSA Citations -> CMPLIDs: 1880762, 1969918, 2125328, 2151544, 2160563 | CAMPNOs: 21V650000, 21V560000, 20V701000, 24V481000, 24V812000.",
+        "predicted_answer": "DuckDB SQL verified 456 matching consumer complaints (including 5 reported crashes) and 13 distinct recall campaigns for CHEVROLET.\n\nAssociated NHTSA Recall Campaigns: 21V650000 (BOLT EUV: General Motors, LLC (GM) is recalling certain 2020-2022 Chevrolet Bolt EV and 2022 Chevrolet Bolt EUV vehicles.  The high voltage battery co...) | 21V560000 (BOLT EV: General Motors LLC (GM) is recalling certain 2017-2019 Chevrolet Bolt EV vehicles previously recalled under NHTSA recall number 20V-701.  Th...) | 24V812000 (BOLT EUV: General Motors, LLC (GM) is recalling certain 2020-2022 Chevrolet Bolt EV and 2022 Bolt EUV vehicles previously repaired under Recall 21V-65...) | 20V701000 (BOLT EV: General Motors LLC (GM) is recalling all 2017-2018 and certain 2019 Chevrolet Bolt EV vehicles.  The high voltage battery could catch fire w...) | 24V481000 (BOLT EUV: General Motors, LLC (GM) is recalling certain 2020-2022 Chevrolet Bolt EV and 2022 Chevrolet Bolt EUV vehicles that were previously remedied...)\n\nKey Symptom Evidence from NHTSA Complaints: [CMPLID 1880762 - CHEVROLET BOLT EV (2020)]: The high voltage battery has a possible defect that can cause the car to burst into flame without warning.    December 2020 - 2020 Chevy bolt purchased with open recall on Chevy Bo... [CMPLID 1969918 - CHEVROLET BOLT EV (2020)]: I recently purchased a 2020 Chevy Bolt. I was never told that the battery could catch on fire and that they have a range limit. My work has banned this vehicle from their parking l... [CMPLID 2160563 - CHEVROLET BOLT EV (2017)]: I am reporting a safety issue involving the high-voltage battery system of my vehicle. Vehicle: 2017 Chevrolet Bolt EV VIN: [XXX]  Mileage: 87,125 miles The vehicle has generated a...\n\nVerified NHTSA Citations -> CMPLIDs: 2160562, 1880762, 2125328, 2151544, 1969918 | CAMPNOs: 24V481000, 24V812000, 21V650000, 21V560000, 20V701000.",
         "sql_queries": [
           "SELECT COUNT(*) FROM complaints_clean WHERE MAKETXT = 'CHEVROLET' AND vehicle_category = 'passenger_car' AND (MODELTXT LIKE '%BOLT%') AND (FIRE='Y' OR upper(CDESCR) LIKE '%BATTERY%')",
           "SELECT COUNT(DISTINCT CAMPNO) FROM recalls_clean WHERE MAKETXT = 'CHEVROLET' AND vehicle_category = 'passenger_car' AND (MODELTXT LIKE '%BOLT%')",
-          "SELECT DISTINCT CAMPNO, MODELTXT, RCDATE, substr(DESC_DEFECT, 1, 260)\n                FROM recalls_clean WHERE MAKETXT = 'CHEVROLET' AND vehicle_category = 'passenger_car' AND (MODELTXT LIKE '%BOLT%') AND (upper(DESC_DEFECT) LIKE '%BATTERY%')\n                ORDER BY CAMPNO DESC\n                LIMIT 8"
+          "SELECT CAMPNO,\n                       ANY_VALUE(MODELTXT) AS MODELTXT,\n                       ANY_VALUE(RCDATE) AS RCDATE,\n                       substr(ANY_VALUE(DESC_DEFECT), 1, 260) AS DESC_DEFECT,\n                       MAX((CASE WHEN upper(COMPNAME) LIKE '%BATTERY%' THEN 3 ELSE 0 END) + ((CASE WHEN upper(DESC_DEFECT) LIKE '%BATTERY%' THEN 2 ELSE 0 END)) + (0)) AS rel_score,\n                       COUNT(*) AS scope_rows\n                FROM recalls_clean WHERE MAKETXT = 'CHEVROLET' AND vehicle_category = 'passenger_car' AND (MODELTXT LIKE '%BOLT%') AND (upper(DESC_DEFECT) LIKE '%BATTERY%')\n                GROUP BY CAMPNO\n                ORDER BY rel_score DESC, scope_rows DESC, CAMPNO DESC\n                LIMIT 8"
         ],
         "cited_cmplids": [
+          "2160562",
           "1880762",
-          "1969918",
           "2125328",
           "2151544",
-          "2160563",
-          "2160562",
+          "1969918",
+          "1874707",
           "2149983",
-          "1874707"
+          "2160563"
         ],
         "cited_campnos": [
+          "24V481000",
+          "24V812000",
           "21V650000",
           "21V560000",
-          "20V701000",
-          "24V481000",
-          "24V812000"
+          "20V701000"
         ],
         "answer_correctness": 1.0,
         "exact_count_match": 1.0,
         "hit_at_5": 1.0,
         "faithfulness": 1.0,
         "has_valid_citation": 1.0,
-        "latency_ms": 411.7
+        "latency_ms": 347.5
       }
     },
     {
@@ -2738,11 +2777,11 @@
           "2117964"
         ],
         "cited_cmplids": [
+          "2117964",
+          "2126678",
           "2149333",
           "2150101",
-          "2126678",
-          "2116051",
-          "2117964"
+          "2116051"
         ],
         "cited_campnos": [],
         "answer_correctness": 0.4,
@@ -2750,42 +2789,44 @@
         "hit_at_5": 1.0,
         "faithfulness": 1.0,
         "has_valid_citation": 1.0,
-        "latency_ms": 246.9
+        "latency_ms": 202.7
       },
       "agentic_rag": {
         "route": "hybrid",
-        "predicted_answer": "DuckDB SQL verified 3,296 matching complaints for HYUNDAI (including 18 reported crashes).\n\nAssociated NHTSA Recall Campaigns: 25V549000 (SANTA FE: Hyundai Motor America (Hyundai) is recalling certain 2025-2026 Tucson and Santa Fe vehicles. The connecting rod bolts in the engine may have...) | 23V651000 (SONATA HYBRID: Hyundai Motor America (Hyundai) is recalling certain 2011-2015 Elantra, Genesis Coupe, Sonata Hybrid, 2012-2015 Accent, Azera, Veloster, 201...) | 22V810000 (SANTA FE SPORT: Hyundai Motor America (Hyundai) is recalling certain 2018 Santa Fe Sport vehicles.  The Anti-Lock Brake System (ABS) module could malfunctio...)\n\nKey Symptom Evidence from NHTSA Complaints: [CMPLID 2149333 - HYUNDAI SONATA (2016)]: Engine issue - but no recalls there have been hundreds of this same car yr and model with engine issues out of the blue... [CMPLID 2150101 - HYUNDAI SONATA (2016)]: My 2016 Hyundai Sonata (VIN: [XXX] ) had its engine replaced under recall campaign 20V746000 in March / April 2024 at Hyundai of Round Rock, TX. In October 2025, less than 18 month... [CMPLID 2126678 - HYUNDAI SONATA (2017)]: Excessive amount of oil burning. Was told that this vehicle had a engine recall, and I am trying to see what I can do about it before it blows up....\n\nVerified NHTSA Citations -> CMPLIDs: 2117964, 2160498, 2161346, 2116051, 2161106 | CAMPNOs: 22V056000, 25V549000, 22V810000, 23V651000, 22V197000.",
+        "predicted_answer": "DuckDB SQL verified 3,296 matching consumer complaints (including 18 reported crashes) and 66 distinct recall campaigns for HYUNDAI.\n\nAssociated NHTSA Recall Campaigns: 20V746000 (SONATA HYBRID: Hyundai Motor America (Hyundai) is recalling certain 2015-2016 Veloster, 2012 Santa Fe, 2011-2013 Sonata Hybrid, and 2016 Sonata Hybrid vehi...) | 18V934000 (SONATA: Hyundai Motor America (Hyundai) is recalling certain 2011-2014 Sonata and 2013-2014 Santa Fe Sport vehicles previously repaired under recall...) | 17V226000 (SONATA: Hyundai Motor America (Hyundai) is recalling certain 2013-2014 Sonata and Santa Fe Sport vehicles.  Machining errors during the engine manuf...) | 15V568000 (SONATA: Hyundai Motor America (Hyundai) is recalling certain model year 2011-2012 Sonata vehicles manufactured December 11, 2009, to April 12, 2012...) | 21V727000 (SONATA HYBRID: Hyundai Motor America (Hyundai) is recalling certain 2017 Tucson and Sonata Hybrid vehicles.  The connecting rod bearings inside the engine...)\n\nKey Symptom Evidence from NHTSA Complaints: [CMPLID 2149333 - HYUNDAI SONATA (2016)]: Engine issue - but no recalls there have been hundreds of this same car yr and model with engine issues out of the blue... [CMPLID 2150101 - HYUNDAI SONATA (2016)]: My 2016 Hyundai Sonata (VIN: [XXX] ) had its engine replaced under recall campaign 20V746000 in March / April 2024 at Hyundai of Round Rock, TX. In October 2025, less than 18 month... [CMPLID 2126678 - HYUNDAI SONATA (2017)]: Excessive amount of oil burning. Was told that this vehicle had a engine recall, and I am trying to see what I can do about it before it blows up....\n\nVerified NHTSA Citations -> CMPLIDs: 2117964, 2161106, 2149333, 2150101, 2160498 | CAMPNOs: 17V578000, 18V934000, 15V568000, 17V226000, 20V746000.",
         "sql_queries": [
           "SELECT COUNT(*) FROM complaints_clean WHERE MAKETXT = 'HYUNDAI' AND vehicle_category = 'passenger_car' AND (MODELTXT LIKE '%SONATA%' OR MODELTXT LIKE '%SANTA FE%') AND try_cast(YEARTXT AS INT) BETWEEN 2015 AND 2019 AND COMPDESC LIKE '%ENGINE%'",
           "SELECT COUNT(DISTINCT CAMPNO) FROM recalls_clean WHERE MAKETXT = 'HYUNDAI' AND vehicle_category = 'passenger_car' AND (MODELTXT LIKE '%SONATA%' OR MODELTXT LIKE '%SANTA FE%')",
-          "SELECT DISTINCT CAMPNO, MODELTXT, RCDATE, substr(DESC_DEFECT, 1, 260)\n                FROM recalls_clean WHERE MAKETXT = 'HYUNDAI' AND vehicle_category = 'passenger_car' AND (MODELTXT LIKE '%SONATA%' OR MODELTXT LIKE '%SANTA FE%') AND (upper(DESC_DEFECT) LIKE '%ENGINE%')\n                ORDER BY CAMPNO DESC\n                LIMIT 8"
+          "SELECT CAMPNO,\n                       ANY_VALUE(MODELTXT) AS MODELTXT,\n                       ANY_VALUE(RCDATE) AS RCDATE,\n                       substr(ANY_VALUE(DESC_DEFECT), 1, 260) AS DESC_DEFECT,\n                       MAX((CASE WHEN upper(COMPNAME) LIKE '%ENGINE%' THEN 3 ELSE 0 END) + ((CASE WHEN upper(DESC_DEFECT) LIKE '%ENGINE%' THEN 2 ELSE 0 END)) + (CASE WHEN (try_cast(YEARTXT AS INT) BETWEEN 2015 AND 2019) OR (try_cast(substr(RCDATE, 1, 4) AS INT) BETWEEN 2015 AND 2019) THEN 4 ELSE 0 END)) AS rel_score,\n                       COUNT(*) AS scope_rows\n                FROM recalls_clean WHERE MAKETXT = 'HYUNDAI' AND vehicle_category = 'passenger_car' AND (MODELTXT LIKE '%SONATA%' OR MODELTXT LIKE '%SANTA FE%') AND (upper(DESC_DEFECT) LIKE '%ENGINE%')\n                GROUP BY CAMPNO\n                ORDER BY rel_score DESC, scope_rows DESC, CAMPNO DESC\n                LIMIT 8"
         ],
         "cited_cmplids": [
           "2117964",
+          "2161106",
+          "2149333",
+          "2150101",
           "2160498",
           "2161346",
           "2116051",
-          "2161106",
           "2161250",
           "2161784",
-          "2126678",
-          "2149333",
-          "2150101"
+          "2126678"
         ],
         "cited_campnos": [
-          "22V056000",
-          "25V549000",
-          "22V810000",
+          "17V578000",
+          "18V934000",
+          "15V568000",
+          "17V226000",
+          "20V746000",
           "23V651000",
-          "22V197000",
-          "22V312000"
+          "21V727000",
+          "22V056000"
         ],
-        "answer_correctness": 0.85,
+        "answer_correctness": 1.0,
         "exact_count_match": 1.0,
         "hit_at_5": 1.0,
         "faithfulness": 1.0,
         "has_valid_citation": 1.0,
-        "latency_ms": 303.3
+        "latency_ms": 264.5
       }
     },
     {
@@ -2817,8 +2858,8 @@
         ],
         "cited_cmplids": [
           "2120088",
-          "2103448",
           "2113532",
+          "2103448",
           "2140446",
           "2112972"
         ],
@@ -2828,27 +2869,27 @@
         "hit_at_5": 1.0,
         "faithfulness": 1.0,
         "has_valid_citation": 1.0,
-        "latency_ms": 219.9
+        "latency_ms": 194.3
       },
       "agentic_rag": {
         "route": "hybrid",
-        "predicted_answer": "DuckDB SQL verified 267 matching complaints for TOYOTA (including 10 reported crashes).\n\nAssociated NHTSA Recall Campaigns: 23V734000 (RAV4: Toyota Motor Engineering & Manufacturing (Toyota) is recalling certain 2013-2018 RAV4 vehicles.  Certain replacement 12-volt batteries may n...)\n\nKey Symptom Evidence from NHTSA Complaints: [CMPLID 2120088 - TOYOTA RAV4 (2018)]: I received a recall notice from Toyota in 2023 for battery defect that could case short circuit and risk of fire. as of today aug. 13, 2025 they have been unable to repair/replace.... [CMPLID 2140446 - TOYOTA RAV4 (2024)]: The contact owns a 2024 Toyota Rav4. The contact received notification of NHTSA Campaign Number: 25V595000 (Electrical System); however, the part to do the recall repair was unavai... [CMPLID 2112972 - TOYOTA RAV4 (2015)]: After a battery recall was performed on the vehicle at the dealership, a serious safety issue occurred. A short circuit in the battery cable caused a fire in the engine compartment...\n\nVerified NHTSA Citations -> CMPLIDs: 2120088, 2159967, 2160958, 2160957, 2140446 | CAMPNOs: 23V734000.",
+        "predicted_answer": "DuckDB SQL verified 267 matching consumer complaints (including 10 reported crashes) and 35 distinct recall campaigns for TOYOTA.\n\nAssociated NHTSA Recall Campaigns: 23V734000 (RAV4: Toyota Motor Engineering & Manufacturing (Toyota) is recalling certain 2013-2018 RAV4 vehicles.  Certain replacement 12-volt batteries may n...)\n\nKey Symptom Evidence from NHTSA Complaints: [CMPLID 2120088 - TOYOTA RAV4 (2018)]: I received a recall notice from Toyota in 2023 for battery defect that could case short circuit and risk of fire. as of today aug. 13, 2025 they have been unable to repair/replace.... [CMPLID 2140446 - TOYOTA RAV4 (2024)]: The contact owns a 2024 Toyota Rav4. The contact received notification of NHTSA Campaign Number: 25V595000 (Electrical System); however, the part to do the recall repair was unavai... [CMPLID 2112972 - TOYOTA RAV4 (2015)]: After a battery recall was performed on the vehicle at the dealership, a serious safety issue occurred. A short circuit in the battery cable caused a fire in the engine compartment...\n\nVerified NHTSA Citations -> CMPLIDs: 2159967, 2160958, 2160957, 2103448, 2140446 | CAMPNOs: 23V734000.",
         "sql_queries": [
           "SELECT COUNT(*) FROM complaints_clean WHERE MAKETXT = 'TOYOTA' AND vehicle_category = 'passenger_car' AND (MODELTXT = 'RAV4') AND try_cast(YEARTXT AS INT) BETWEEN 2019 AND 2021 AND (FIRE='Y' OR COMPDESC LIKE '%ELECTRICAL%')",
           "SELECT COUNT(DISTINCT CAMPNO) FROM recalls_clean WHERE MAKETXT = 'TOYOTA' AND vehicle_category = 'passenger_car' AND (MODELTXT LIKE '%RAV4%')",
-          "SELECT DISTINCT CAMPNO, MODELTXT, RCDATE, substr(DESC_DEFECT, 1, 260)\n                FROM recalls_clean WHERE MAKETXT = 'TOYOTA' AND vehicle_category = 'passenger_car' AND (MODELTXT LIKE '%RAV4%') AND (upper(DESC_DEFECT) LIKE '%BATTERY%')\n                ORDER BY CAMPNO DESC\n                LIMIT 8"
+          "SELECT CAMPNO,\n                       ANY_VALUE(MODELTXT) AS MODELTXT,\n                       ANY_VALUE(RCDATE) AS RCDATE,\n                       substr(ANY_VALUE(DESC_DEFECT), 1, 260) AS DESC_DEFECT,\n                       MAX((CASE WHEN upper(COMPNAME) LIKE '%BATTERY%' THEN 3 ELSE 0 END) + ((CASE WHEN upper(DESC_DEFECT) LIKE '%BATTERY%' THEN 2 ELSE 0 END)) + (CASE WHEN (try_cast(YEARTXT AS INT) BETWEEN 2019 AND 2021) OR (try_cast(substr(RCDATE, 1, 4) AS INT) BETWEEN 2019 AND 2021) THEN 4 ELSE 0 END)) AS rel_score,\n                       COUNT(*) AS scope_rows\n                FROM recalls_clean WHERE MAKETXT = 'TOYOTA' AND vehicle_category = 'passenger_car' AND (MODELTXT LIKE '%RAV4%') AND (upper(DESC_DEFECT) LIKE '%BATTERY%')\n                GROUP BY CAMPNO\n                ORDER BY rel_score DESC, scope_rows DESC, CAMPNO DESC\n                LIMIT 8"
         ],
         "cited_cmplids": [
-          "2120088",
           "2159967",
           "2160958",
           "2160957",
+          "2103448",
           "2140446",
           "2156315",
-          "2159704",
+          "2112972",
           "2113532",
-          "2103448",
-          "2112972"
+          "2120088",
+          "2159704"
         ],
         "cited_campnos": [
           "23V734000"
@@ -2858,7 +2899,7 @@
         "hit_at_5": 1.0,
         "faithfulness": 1.0,
         "has_valid_citation": 1.0,
-        "latency_ms": 315.6
+        "latency_ms": 249.5
       }
     },
     {
@@ -2901,38 +2942,38 @@
         "hit_at_5": 1.0,
         "faithfulness": 1.0,
         "has_valid_citation": 1.0,
-        "latency_ms": 230.4
+        "latency_ms": 454.4
       },
       "agentic_rag": {
         "route": "hybrid",
-        "predicted_answer": "DuckDB SQL verified 2,833 matching complaints for JEEP (including 23 reported crashes).\n\nAssociated NHTSA Recall Campaigns: 24V199000 (WRANGLER: Chrysler (FCA US, LLC) (Stellantis) is recalling certain 2023-2024 Ram 1500, Jeep Wrangler, Jeep Wagoneer, Jeep Grand Wagoneer, Chrysler Pac...) | 19V201000 (WRANGLER: Chrysler (FCA US LLC) is recalling certain 2019 Jeep Wrangler and 2019 Ram 1500 vehicles.  These vehicles have improperly machined steering...) | 18V675000 (WRANGLER: Chrysler (FCA US LLC) is recalling certain 2018-2019 Jeep Wrangler vehicles.  The front track bar brackets may be improperly welded, which c...)\n\nKey Symptom Evidence from NHTSA Complaints: [CMPLID 2161253 - JEEP WRANGLER (2018)]: Problem Description (very important): My 2018 Jeep Wrangler experiences a severe and violent front-end shaking commonly referred to as \u201cdeath wobble.\u201d This occurs while driving at ... [CMPLID 2156255 - JEEP WRANGLER (2019)]: Filing this complaint regarding a known safety defect affecting my 2019 Jeep Wrangler Sport - specifically the steering damper column defect commonly referred to as \"Death Wobble.\"... [CMPLID 2161254 - JEEP WRANGLER (2018)]: Problem Description (very important): My 2018 Jeep Wrangler experiences a severe and violent front-end shaking commonly referred to as \u201cdeath wobble.\u201d This occurs while driving at ...\n\nVerified NHTSA Citations -> CMPLIDs: 2149021, 2156255, 2161254, 2161253, 2152440 | CAMPNOs: 18V343000, 18V675000, 19V201000, 24V199000.",
+        "predicted_answer": "DuckDB SQL verified 2,833 matching consumer complaints (including 23 reported crashes) and 53 distinct recall campaigns for JEEP.\n\nAssociated NHTSA Recall Campaigns: 24V199000 (WRANGLER: Chrysler (FCA US, LLC) (Stellantis) is recalling certain 2023-2024 Ram 1500, Jeep Wrangler, Jeep Wagoneer, Jeep Grand Wagoneer, Chrysler Pac...) | 19V201000 (WRANGLER: Chrysler (FCA US LLC) is recalling certain 2019 Jeep Wrangler and 2019 Ram 1500 vehicles.  These vehicles have improperly machined steering...) | 18V343000 (WRANGLER: Chrysler (FCA US LLC) is recalling certain 2018 Jeep Wrangler vehicles.  The intermediate steering shaft may not have been properly welded c...) | 18V675000 (WRANGLER: Chrysler (FCA US LLC) is recalling certain 2018-2019 Jeep Wrangler vehicles.  The front track bar brackets may be improperly welded, which c...)\n\nKey Symptom Evidence from NHTSA Complaints: [CMPLID 2161253 - JEEP WRANGLER (2018)]: Problem Description (very important): My 2018 Jeep Wrangler experiences a severe and violent front-end shaking commonly referred to as \u201cdeath wobble.\u201d This occurs while driving at ... [CMPLID 2156255 - JEEP WRANGLER (2019)]: Filing this complaint regarding a known safety defect affecting my 2019 Jeep Wrangler Sport - specifically the steering damper column defect commonly referred to as \"Death Wobble.\"... [CMPLID 2161254 - JEEP WRANGLER (2018)]: Problem Description (very important): My 2018 Jeep Wrangler experiences a severe and violent front-end shaking commonly referred to as \u201cdeath wobble.\u201d This occurs while driving at ...\n\nVerified NHTSA Citations -> CMPLIDs: 2156255, 2161254, 2149021, 2160971, 2161253 | CAMPNOs: 24V199000, 18V343000, 19V201000, 18V675000.",
         "sql_queries": [
           "SELECT COUNT(*) FROM complaints_clean WHERE MAKETXT = 'JEEP' AND vehicle_category = 'passenger_car' AND (MODELTXT LIKE '%WRANGLER%') AND try_cast(YEARTXT AS INT) BETWEEN 2018 AND 2023 AND (COMPDESC LIKE '%STEERING%' OR COMPDESC LIKE '%SUSPENSION%')",
           "SELECT COUNT(DISTINCT CAMPNO) FROM recalls_clean WHERE MAKETXT = 'JEEP' AND vehicle_category = 'passenger_car' AND (MODELTXT LIKE '%WRANGLER%')",
-          "SELECT DISTINCT CAMPNO, MODELTXT, RCDATE, substr(DESC_DEFECT, 1, 260)\n                FROM recalls_clean WHERE MAKETXT = 'JEEP' AND vehicle_category = 'passenger_car' AND (MODELTXT LIKE '%WRANGLER%') AND (upper(DESC_DEFECT) LIKE '%SUSPENSION%' OR upper(DESC_DEFECT) LIKE '%STEER%')\n                ORDER BY CAMPNO DESC\n                LIMIT 8"
+          "SELECT CAMPNO,\n                       ANY_VALUE(MODELTXT) AS MODELTXT,\n                       ANY_VALUE(RCDATE) AS RCDATE,\n                       substr(ANY_VALUE(DESC_DEFECT), 1, 260) AS DESC_DEFECT,\n                       MAX((CASE WHEN upper(COMPNAME) LIKE '%SUSPENSION%' OR upper(COMPNAME) LIKE '%STEER%' THEN 3 ELSE 0 END) + ((CASE WHEN upper(DESC_DEFECT) LIKE '%SUSPENSION%' THEN 2 ELSE 0 END) + (CASE WHEN upper(DESC_DEFECT) LIKE '%STEER%' THEN 2 ELSE 0 END)) + (CASE WHEN (try_cast(YEARTXT AS INT) BETWEEN 2018 AND 2023) OR (try_cast(substr(RCDATE, 1, 4) AS INT) BETWEEN 2018 AND 2023) THEN 4 ELSE 0 END)) AS rel_score,\n                       COUNT(*) AS scope_rows\n                FROM recalls_clean WHERE MAKETXT = 'JEEP' AND vehicle_category = 'passenger_car' AND (MODELTXT LIKE '%WRANGLER%') AND (upper(DESC_DEFECT) LIKE '%SUSPENSION%' OR upper(DESC_DEFECT) LIKE '%STEER%')\n                GROUP BY CAMPNO\n                ORDER BY rel_score DESC, scope_rows DESC, CAMPNO DESC\n                LIMIT 8"
         ],
         "cited_cmplids": [
-          "2149021",
           "2156255",
           "2161254",
+          "2149021",
+          "2160971",
           "2161253",
           "2152440",
-          "2160971",
           "2160981",
           "2161596"
         ],
         "cited_campnos": [
+          "24V199000",
           "18V343000",
-          "18V675000",
           "19V201000",
-          "24V199000"
+          "18V675000"
         ],
         "answer_correctness": 1.0,
         "exact_count_match": 1.0,
         "hit_at_5": 1.0,
         "faithfulness": 1.0,
         "has_valid_citation": 1.0,
-        "latency_ms": 280.9
+        "latency_ms": 739.8
       }
     },
     {
@@ -2963,11 +3004,11 @@
           "2148134"
         ],
         "cited_cmplids": [
+          "2153203",
           "2153202",
-          "2125360",
-          "2148134",
           "2158810",
-          "2153203"
+          "2148134",
+          "2125360"
         ],
         "cited_campnos": [],
         "answer_correctness": 0.4,
@@ -2975,41 +3016,44 @@
         "hit_at_5": 1.0,
         "faithfulness": 1.0,
         "has_valid_citation": 1.0,
-        "latency_ms": 248.9
+        "latency_ms": 595.1
       },
       "agentic_rag": {
         "route": "hybrid",
-        "predicted_answer": "DuckDB SQL verified 1,101 matching complaints for HONDA (including 15 reported crashes).\n\nAssociated NHTSA Recall Campaigns: 25V858000 (CR-V FUEL CELL EV: Honda (American Honda Motor Co.) is recalling certain 2025 Honda CR-V Fuel Cell EV vehicles. Coolant inside the fuel cell stack may leak int...) | 25V378000 (CR-V HYBRID: Honda (American Honda Motor Co.) is recalling certain 2025 Honda CR-V Hybrid vehicles. The fuel feed hose may have been improperly installed...) | 24V763000 (CR-V HYBRID: Honda (American Honda Motor Co.) is recalling certain 2023-2024 Honda Accord, Accord Hybrid, 2023-2025 Honda CR-V Hybrid, and 2025 Honda Civ...)\n\nKey Symptom Evidence from NHTSA Complaints: [CMPLID 2153203 - HONDA CR-V (2017)]: A 2017 CR-V entering limp mode and showing all dashboard alerts.  I brought it up to Honda America and open case #15734548 to complained about fuel injector recall. After reading t... [CMPLID 2153202 - HONDA CR-V (2017)]: A 2017 CR-V entering limp mode and showing all dashboard alerts.  I brought it up to Honda America and open case #15734548 to complained about fuel injector recall. After reading t... [CMPLID 2158810 - HONDA CR-V (2019)]: Dealer inspected my 2019 Honda CR-V on 12/18/2025 and informed me that 3 of my 4 fuel injectors need to be replaced.  When the problem occurred, my safety was at risk, and others c...\n\nVerified NHTSA Citations -> CMPLIDs: 2158810, 2161668, 2161679, 2153202, 2161162 | CAMPNOs: 25V378000, 23V858000, 25V858000, 24V763000, 24V744000.",
+        "predicted_answer": "DuckDB SQL verified 1,101 matching consumer complaints (including 15 reported crashes) and 51 distinct recall campaigns for HONDA.\n\nAssociated NHTSA Recall Campaigns: 23V858000 (CR-V: Honda (American Honda Motor Co.) is recalling certain 2013-2023 Honda Accord, Civic Coupe, Civic Sedan, Civic Hatchback, Civic Type R, CR-V,...) | 21V215000 (CR-V: Honda (American Honda Motor Co.) is recalling certain 2019-2020 Acura MDX, MDX Sport Hybrid, RDX, TLX, Honda Accord, Civic Hatchback, Insigh...) | 17V305000 (CR-V: Honda (American Honda Motor Co.) is recalling certain 2015-2016 Honda CR-V vehicles that recently received a replacement engine.  The replac...) | 22V380000 (CR-V: Honda (American Honda Motor Co.) is recalling certain 2020 CR-V vehicles.  The clip for the absorber inside the fuel tank was not secured pr...) | 19V569000 (CR-V: Honda (American Honda Motor Co.) is recalling certain 2019 CR-V vehicles. The joint weld between the fuel tank and the vapor return line may...)\n\nKey Symptom Evidence from NHTSA Complaints: [CMPLID 2153203 - HONDA CR-V (2017)]: A 2017 CR-V entering limp mode and showing all dashboard alerts.  I brought it up to Honda America and open case #15734548 to complained about fuel injector recall. After reading t... [CMPLID 2153202 - HONDA CR-V (2017)]: A 2017 CR-V entering limp mode and showing all dashboard alerts.  I brought it up to Honda America and open case #15734548 to complained about fuel injector recall. After reading t... [CMPLID 2158810 - HONDA CR-V (2019)]: Dealer inspected my 2019 Honda CR-V on 12/18/2025 and informed me that 3 of my 4 fuel injectors need to be replaced.  When the problem occurred, my safety was at risk, and others c...\n\nVerified NHTSA Citations -> CMPLIDs: 2158555, 2153203, 2153202, 2161162, 2161360 | CAMPNOs: 17V442000, 25V378000, 19V569000, 22V380000, 24V763000.",
         "sql_queries": [
           "SELECT COUNT(*) FROM complaints_clean WHERE MAKETXT = 'HONDA' AND vehicle_category = 'passenger_car' AND (MODELTXT = 'CR-V') AND try_cast(YEARTXT AS INT) BETWEEN 2017 AND 2020 AND COMPDESC LIKE '%ENGINE%'",
           "SELECT COUNT(DISTINCT CAMPNO) FROM recalls_clean WHERE MAKETXT = 'HONDA' AND vehicle_category = 'passenger_car' AND (MODELTXT LIKE '%CR-V%')",
-          "SELECT DISTINCT CAMPNO, MODELTXT, RCDATE, substr(DESC_DEFECT, 1, 260)\n                FROM recalls_clean WHERE MAKETXT = 'HONDA' AND vehicle_category = 'passenger_car' AND (MODELTXT LIKE '%CR-V%') AND (upper(DESC_DEFECT) LIKE '%FUEL%' OR upper(DESC_DEFECT) LIKE '%ENGINE%')\n                ORDER BY CAMPNO DESC\n                LIMIT 8"
+          "SELECT CAMPNO,\n                       ANY_VALUE(MODELTXT) AS MODELTXT,\n                       ANY_VALUE(RCDATE) AS RCDATE,\n                       substr(ANY_VALUE(DESC_DEFECT), 1, 260) AS DESC_DEFECT,\n                       MAX((CASE WHEN upper(COMPNAME) LIKE '%FUEL%' OR upper(COMPNAME) LIKE '%ENGINE%' THEN 3 ELSE 0 END) + ((CASE WHEN upper(DESC_DEFECT) LIKE '%FUEL%' THEN 2 ELSE 0 END) + (CASE WHEN upper(DESC_DEFECT) LIKE '%ENGINE%' THEN 2 ELSE 0 END)) + (CASE WHEN (try_cast(YEARTXT AS INT) BETWEEN 2017 AND 2020) OR (try_cast(substr(RCDATE, 1, 4) AS INT) BETWEEN 2017 AND 2020) THEN 4 ELSE 0 END)) AS rel_score,\n                       COUNT(*) AS scope_rows\n                FROM recalls_clean WHERE MAKETXT = 'HONDA' AND vehicle_category = 'passenger_car' AND (MODELTXT LIKE '%CR-V%') AND (upper(DESC_DEFECT) LIKE '%FUEL%' OR upper(DESC_DEFECT) LIKE '%ENGINE%')\n                GROUP BY CAMPNO\n                ORDER BY rel_score DESC, scope_rows DESC, CAMPNO DESC\n                LIMIT 8"
         ],
         "cited_cmplids": [
-          "2158810",
-          "2161668",
-          "2161679",
+          "2158555",
+          "2153203",
           "2153202",
           "2161162",
           "2161360",
           "2148134",
-          "2153203",
-          "2158555",
+          "2158810",
+          "2161668",
+          "2161679",
           "2125360"
         ],
         "cited_campnos": [
+          "17V442000",
           "25V378000",
-          "23V858000",
-          "25V858000",
+          "19V569000",
+          "22V380000",
           "24V763000",
-          "24V744000"
+          "23V858000",
+          "17V305000",
+          "21V215000"
         ],
         "answer_correctness": 1.0,
         "exact_count_match": 1.0,
         "hit_at_5": 1.0,
         "faithfulness": 1.0,
         "has_valid_citation": 1.0,
-        "latency_ms": 320.9
+        "latency_ms": 443.6
       }
     },
     {
@@ -3040,11 +3084,11 @@
           "2101806"
         ],
         "cited_cmplids": [
+          "2133983",
           "2108596",
           "2101806",
           "2155924",
-          "2093912",
-          "2133983"
+          "2093912"
         ],
         "cited_campnos": [],
         "answer_correctness": 0.4,
@@ -3052,25 +3096,25 @@
         "hit_at_5": 1.0,
         "faithfulness": 1.0,
         "has_valid_citation": 1.0,
-        "latency_ms": 238.3
+        "latency_ms": 252.7
       },
       "agentic_rag": {
         "route": "hybrid",
-        "predicted_answer": "DuckDB SQL verified 1,514 matching complaints for SUBARU (including 5 reported crashes).\n\nAssociated NHTSA Recall Campaigns: 22V712000 (OUTBACK: Subaru of America, Inc. (Subaru) is recalling certain 2022 Impreza and Outback vehicles.  The incorrect paint clearcoat may have been applie...) | 16V694000 (OUTBACK: Subaru of America, Inc. (Subaru) is recalling certain model year 2010-2014 Legacy vehicles manufactured November 26, 2008, to June 7, 2013,...)\n\nKey Symptom Evidence from NHTSA Complaints: [CMPLID 2155924 - SUBARU OUTBACK (2017)]: My Outback has been through 5 genuine Subaru windshields this year, and 7 since 2019.  Only one was impact damage, the rest developed cracks after installation.  One only lasted 3 ... [CMPLID 2108596 - SUBARU OUTBACK (2019)]: The windshield of my 2019 Subaru Outback Touring Edition has begun to split and crack, starting at the frame. The crack split and spread in a matter of days. My car was sitting unu... [CMPLID 2093912 - SUBARU OUTBACK (2019)]: I have experienced two separate incidents of spontaneous windshield cracking on my 2019 Subaru Outback, with no external impact or road debris involved.  The first windshield crack...\n\nVerified NHTSA Citations -> CMPLIDs: 2101806, 2108930, 2108596, 2155924, 2093912 | CAMPNOs: 16V694000, 22V712000.",
+        "predicted_answer": "DuckDB SQL verified 1,514 matching consumer complaints (including 5 reported crashes) and 42 distinct recall campaigns for SUBARU.\n\nAssociated NHTSA Recall Campaigns: 16V694000 (OUTBACK: Subaru of America, Inc. (Subaru) is recalling certain model year 2010-2014 Legacy vehicles manufactured November 26, 2008, to June 7, 2013,...) | 22V712000 (OUTBACK: Subaru of America, Inc. (Subaru) is recalling certain 2022 Impreza and Outback vehicles.  The incorrect paint clearcoat may have been applie...)\n\nKey Symptom Evidence from NHTSA Complaints: [CMPLID 2155924 - SUBARU OUTBACK (2017)]: My Outback has been through 5 genuine Subaru windshields this year, and 7 since 2019.  Only one was impact damage, the rest developed cracks after installation.  One only lasted 3 ... [CMPLID 2108596 - SUBARU OUTBACK (2019)]: The windshield of my 2019 Subaru Outback Touring Edition has begun to split and crack, starting at the frame. The crack split and spread in a matter of days. My car was sitting unu... [CMPLID 2093912 - SUBARU OUTBACK (2019)]: I have experienced two separate incidents of spontaneous windshield cracking on my 2019 Subaru Outback, with no external impact or road debris involved.  The first windshield crack...\n\nVerified NHTSA Citations -> CMPLIDs: 2142450, 2108596, 2155924, 2093912, 2159371 | CAMPNOs: 16V694000, 22V712000.",
         "sql_queries": [
           "SELECT COUNT(*) FROM complaints_clean WHERE MAKETXT = 'SUBARU' AND vehicle_category = 'passenger_car' AND (MODELTXT = 'OUTBACK') AND try_cast(YEARTXT AS INT) BETWEEN 2015 AND 2020 AND COMPDESC LIKE '%VISIBILITY%'",
           "SELECT COUNT(DISTINCT CAMPNO) FROM recalls_clean WHERE MAKETXT = 'SUBARU' AND vehicle_category = 'passenger_car' AND (MODELTXT LIKE '%OUTBACK%')",
-          "SELECT DISTINCT CAMPNO, MODELTXT, RCDATE, substr(DESC_DEFECT, 1, 260)\n                FROM recalls_clean WHERE MAKETXT = 'SUBARU' AND vehicle_category = 'passenger_car' AND (MODELTXT LIKE '%OUTBACK%') AND (upper(DESC_DEFECT) LIKE '%WINDSHIELD%')\n                ORDER BY CAMPNO DESC\n                LIMIT 8"
+          "SELECT CAMPNO,\n                       ANY_VALUE(MODELTXT) AS MODELTXT,\n                       ANY_VALUE(RCDATE) AS RCDATE,\n                       substr(ANY_VALUE(DESC_DEFECT), 1, 260) AS DESC_DEFECT,\n                       MAX((CASE WHEN upper(COMPNAME) LIKE '%WINDSHIELD%' THEN 3 ELSE 0 END) + ((CASE WHEN upper(DESC_DEFECT) LIKE '%WINDSHIELD%' THEN 2 ELSE 0 END)) + (CASE WHEN (try_cast(YEARTXT AS INT) BETWEEN 2015 AND 2020) OR (try_cast(substr(RCDATE, 1, 4) AS INT) BETWEEN 2015 AND 2020) THEN 4 ELSE 0 END)) AS rel_score,\n                       COUNT(*) AS scope_rows\n                FROM recalls_clean WHERE MAKETXT = 'SUBARU' AND vehicle_category = 'passenger_car' AND (MODELTXT LIKE '%OUTBACK%') AND (upper(DESC_DEFECT) LIKE '%WINDSHIELD%')\n                GROUP BY CAMPNO\n                ORDER BY rel_score DESC, scope_rows DESC, CAMPNO DESC\n                LIMIT 8"
         ],
         "cited_cmplids": [
-          "2101806",
-          "2108930",
+          "2142450",
           "2108596",
           "2155924",
           "2093912",
           "2159371",
-          "2133983",
-          "2142450"
+          "2101806",
+          "2108930",
+          "2133983"
         ],
         "cited_campnos": [
           "16V694000",
@@ -3081,7 +3125,7 @@
         "hit_at_5": 1.0,
         "faithfulness": 1.0,
         "has_valid_citation": 1.0,
-        "latency_ms": 307.7
+        "latency_ms": 273.7
       }
     },
     {
@@ -3114,9 +3158,9 @@
         "cited_cmplids": [
           "2113481",
           "2106652",
+          "2113482",
           "2095410",
-          "2113480",
-          "2113482"
+          "2113480"
         ],
         "cited_campnos": [],
         "answer_correctness": 0.4,
@@ -3124,27 +3168,27 @@
         "hit_at_5": 1.0,
         "faithfulness": 1.0,
         "has_valid_citation": 1.0,
-        "latency_ms": 235.7
+        "latency_ms": 260.3
       },
       "agentic_rag": {
         "route": "hybrid",
-        "predicted_answer": "DuckDB SQL verified 530 matching complaints for VOLKSWAGEN (including 15 reported crashes).\n\nAssociated NHTSA Recall Campaigns: 24V464000 (ATLAS: Volkswagen Group of America, Inc. (Volkswagen) is recalling certain 2021-2024 Atlas and 2020-2024 Atlas Cross Sport vehicles.  The passenger...) | 23V215000 (ATLAS CROSS SPORT: Volkswagen Group of America, Inc. (Volkswagen) is recalling certain 2018-2021 Atlas and 2020 Atlas Cross Sport vehicles.  The passenger occu...) | 22V152000 (ATLAS CROSS SPORT: Volkswagen Group of America, Inc. (Volkswagen) is recalling certain 2019-2020 Atlas, 2020-2023 Atlas Cross Sport, and 2021-2023 Atlas FL veh...)\n\nKey Symptom Evidence from NHTSA Complaints: [CMPLID 2113481 - VOLKSWAGEN ATLAS (2022)]: My atlas forward collision system malfunctioned causing the automatic emergency braking to turn on when there was no one and nothing in front of me. I was then rear ended. Which ul... [CMPLID 2106652 - VOLKSWAGEN ATLAS (2019)]: The contact owns a 2019 Volkswagen Atlas. While the contact's wife was driving at an undisclosed speed, the automatic braking system independently activated. No warning light was i... [CMPLID 2095410 - VOLKSWAGEN ATLAS (2024)]: Automatic Braking engaged with no other traffic in area, also dash display flashes as if electrical problem exists. Info screen also turns to distorted pixels also indicating elect...\n\nVerified NHTSA Citations -> CMPLIDs: 2113481, 2113482, 2156804, 2095410, 2113480 | CAMPNOs: 24V464000, 22V152000, 23V215000.",
+        "predicted_answer": "DuckDB SQL verified 530 matching consumer complaints (including 15 reported crashes) and 46 distinct recall campaigns for VOLKSWAGEN.\n\nAssociated NHTSA Recall Campaigns: 23V215000 (ATLAS: Volkswagen Group of America, Inc. (Volkswagen) is recalling certain 2018-2021 Atlas and 2020 Atlas Cross Sport vehicles.  The passenger occu...) | 24V464000 (ATLAS: Volkswagen Group of America, Inc. (Volkswagen) is recalling certain 2021-2024 Atlas and 2020-2024 Atlas Cross Sport vehicles.  The passenger...) | 22V152000 (ATLAS CROSS SPORT: Volkswagen Group of America, Inc. (Volkswagen) is recalling certain 2019-2020 Atlas, 2020-2023 Atlas Cross Sport, and 2021-2023 Atlas FL veh...)\n\nKey Symptom Evidence from NHTSA Complaints: [CMPLID 2113481 - VOLKSWAGEN ATLAS (2022)]: My atlas forward collision system malfunctioned causing the automatic emergency braking to turn on when there was no one and nothing in front of me. I was then rear ended. Which ul... [CMPLID 2106652 - VOLKSWAGEN ATLAS (2019)]: The contact owns a 2019 Volkswagen Atlas. While the contact's wife was driving at an undisclosed speed, the automatic braking system independently activated. No warning light was i... [CMPLID 2095410 - VOLKSWAGEN ATLAS (2024)]: Automatic Braking engaged with no other traffic in area, also dash display flashes as if electrical problem exists. Info screen also turns to distorted pixels also indicating elect...\n\nVerified NHTSA Citations -> CMPLIDs: 2149071, 2127936, 2133061, 2113482, 2113481 | CAMPNOs: 24V464000, 22V152000, 23V215000.",
         "sql_queries": [
           "SELECT COUNT(*) FROM complaints_clean WHERE MAKETXT = 'VOLKSWAGEN' AND vehicle_category = 'passenger_car' AND (MODELTXT = 'ATLAS') AND try_cast(YEARTXT AS INT) BETWEEN 2018 AND 2022 AND (COMPDESC LIKE '%FORWARD COLLISION%' OR COMPDESC LIKE '%BRAKE%')",
           "SELECT COUNT(DISTINCT CAMPNO) FROM recalls_clean WHERE MAKETXT = 'VOLKSWAGEN' AND vehicle_category = 'passenger_car' AND (MODELTXT LIKE '%ATLAS%')",
-          "SELECT DISTINCT CAMPNO, MODELTXT, RCDATE, substr(DESC_DEFECT, 1, 260)\n                FROM recalls_clean WHERE MAKETXT = 'VOLKSWAGEN' AND vehicle_category = 'passenger_car' AND (MODELTXT LIKE '%ATLAS%') AND (upper(DESC_DEFECT) LIKE '%WIRING%')\n                ORDER BY CAMPNO DESC\n                LIMIT 8"
+          "SELECT CAMPNO,\n                       ANY_VALUE(MODELTXT) AS MODELTXT,\n                       ANY_VALUE(RCDATE) AS RCDATE,\n                       substr(ANY_VALUE(DESC_DEFECT), 1, 260) AS DESC_DEFECT,\n                       MAX((CASE WHEN upper(COMPNAME) LIKE '%WIRING%' OR upper(COMPNAME) LIKE '%COLLISION%' OR upper(COMPNAME) LIKE '%PHANTOM%' THEN 3 ELSE 0 END) + ((CASE WHEN upper(DESC_DEFECT) LIKE '%WIRING%' THEN 2 ELSE 0 END) + (CASE WHEN upper(DESC_DEFECT) LIKE '%COLLISION%' THEN 2 ELSE 0 END) + (CASE WHEN upper(DESC_DEFECT) LIKE '%PHANTOM%' THEN 2 ELSE 0 END)) + (CASE WHEN (try_cast(YEARTXT AS INT) BETWEEN 2018 AND 2022) OR (try_cast(substr(RCDATE, 1, 4) AS INT) BETWEEN 2018 AND 2022) THEN 4 ELSE 0 END)) AS rel_score,\n                       COUNT(*) AS scope_rows\n                FROM recalls_clean WHERE MAKETXT = 'VOLKSWAGEN' AND vehicle_category = 'passenger_car' AND (MODELTXT LIKE '%ATLAS%') AND (upper(DESC_DEFECT) LIKE '%WIRING%' OR upper(DESC_DEFECT) LIKE '%COLLISION%' OR upper(DESC_DEFECT) LIKE '%PHANTOM%')\n                GROUP BY CAMPNO\n                ORDER BY rel_score DESC, scope_rows DESC, CAMPNO DESC\n                LIMIT 8"
         ],
         "cited_cmplids": [
-          "2113481",
+          "2149071",
+          "2127936",
+          "2133061",
           "2113482",
+          "2113481",
+          "2106652",
           "2156804",
           "2095410",
           "2113480",
-          "2127760",
-          "2149071",
-          "2133061",
-          "2127936",
-          "2106652"
+          "2127760"
         ],
         "cited_campnos": [
           "24V464000",
@@ -3156,7 +3200,7 @@
         "hit_at_5": 1.0,
         "faithfulness": 1.0,
         "has_valid_citation": 1.0,
-        "latency_ms": 296.6
+        "latency_ms": 247.3
       }
     }
   ]
